@@ -128,5 +128,15 @@
     "enlace": "",
     "boton": "",
     "imagen": "fotos/evento-concurso-circuitos-ganadores.jpg"
+  },
+  {
+    "fecha": "2026-12-12",
+    "hora": "",
+    "titulo": "Merch CCIESAM · Viste CCIESAM",
+    "lugar": "Entrega en la semana de finales",
+    "descripcion": "Lleva con orgullo lo que nos une: polos que combinan elegancia y durabilidad, y camisas para tus visitas técnicas, talleres y laboratorios. Polo o camisa a S/ 35.00.\n\nBeneficio especial: por la compra de tu polo o camisa recibes los equipos de protección personal (EPP) del CCIESAM gratis durante un mes, válidos para el siguiente ciclo académico.\n\nInscripción hasta el 12/12/2026 · entrega en la semana de finales.",
+    "enlace": "https://forms.gle/cokS2yGg6QB3XnTg9",
+    "boton": "Separar el mío",
+    "imagen": "fotos/evento-merch-cciesam.jpg"
   }
 ]
