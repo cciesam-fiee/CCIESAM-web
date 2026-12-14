@@ -68,5 +68,15 @@
     "enlace": "#materiales",
     "boton": "Ver materiales",
     "imagen": "fotos/evento-drive-academico.jpg"
+  },
+  {
+    "fecha": "2026-09-23",
+    "hora": "7:00 p. m. – 9:00 p. m.",
+    "titulo": "Seminario preparatorio PC1 · Álgebra Lineal",
+    "lugar": "Google Meet (virtual)",
+    "descripcion": "Seminario a cargo de Yasser Pastor. Repasaremos binomio de Newton, inducción matemática, sumatorias y productorias, y matrices.\n\n«Cada problema complejo esconde una estructura simple esperando ser razonada.»",
+    "enlace": "https://meet.google.com/fea-eixs-fvv",
+    "boton": "Entrar a la reunión",
+    "imagen": "fotos/evento-seminario-pc1-algebra.jpg"
   }
 ]
