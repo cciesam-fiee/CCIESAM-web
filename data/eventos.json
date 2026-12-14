@@ -98,5 +98,15 @@
     "enlace": "https://forms.gle/rue55CxnLSXSLjSLA",
     "boton": "Inscribirme",
     "imagen": "fotos/evento-concurso-circuitos.jpg"
+  },
+  {
+    "fecha": "2026-10-21",
+    "hora": "7:00 p. m. – 10:00 p. m.",
+    "titulo": "Seminario preparatorio Examen Parcial · Álgebra Lineal",
+    "lugar": "Google Meet (virtual)",
+    "descripcion": "Maratón de 3 horas full parcial a cargo de Axel Marquina y Yasser Pastor. Repasaremos inducción matemática, matrices, determinantes, sistemas de ecuaciones, espacios y subespacios vectoriales, bases y dimensiones, y producto interno.",
+    "enlace": "https://meet.google.com/jop-vcyi-hkw",
+    "boton": "Entrar a la reunión",
+    "imagen": "fotos/evento-seminario-ep-algebra.jpg"
   }
 ]
