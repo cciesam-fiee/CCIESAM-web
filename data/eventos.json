@@ -2,12 +2,12 @@
   {
     "fecha": "2026-12-05",
     "hora": "",
-    "titulo": "SINELEC 2026 · Feria de Proyectos",
-    "lugar": "FIEE · UNI",
-    "descripcion": "Exposición de los proyectos estudiantiles de ingeniería eléctrica y energía. Organizan IEEE PES UNI, IEEE IAS UNI y CCIESAM.",
-    "enlace": "",
-    "boton": "",
-    "imagen": ""
+    "titulo": "SINELEC 2026 · Feria de Proyectos de Ingeniería Eléctrica",
+    "lugar": "Facultad de Ingeniería Eléctrica y Electrónica · UNI",
+    "descripcion": "IEEE PES UNI e IEEE IAS UNI, junto al CCIESAM, presentan SINELEC 2026: una plataforma para convertir ideas estudiantiles en soluciones reales para la industria eléctrica y energética.\n\nSe buscan proyectos académicos, investigación aplicada, prototipos y retos industriales en 7 ejes: sistemas eléctricos de potencia; protección, medición y calidad; máquinas, electrónica de potencia y drives; automatización, control e instrumentación; renovables, almacenamiento y transición energética; digitalización y sistemas eléctricos inteligentes; electromovilidad, eficiencia y aplicaciones industriales.\n\nPueden postular estudiantes de pregrado de la UNI y otras universidades, en equipos de 2 a 5 integrantes (Eléctrica, Electrónica, Mecatrónica, Energía y afines). La membresía IEEE no es obligatoria. Un jurado de docentes, investigadores y profesionales evaluará los proyectos.\n\nConvocatoria abierta hasta el 30 de septiembre.",
+    "enlace": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAZ__mMJemJURThLVlk0RThOSVJFVFlGT1JFTkI2TDI0VS4u",
+    "boton": "Postula aquí",
+    "imagen": "fotos/evento-sinelec-2026.jpg"
   },
   {
     "fecha": "2026-10-14",
