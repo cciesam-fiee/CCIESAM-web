@@ -1,0 +1,479 @@
+[
+  {
+    "ciclo": 1,
+    "codigo": "BFI01",
+    "nombre": "Física I",
+    "creditos": 5,
+    "requisitos": [],
+    "area": "CB"
+  },
+  {
+    "ciclo": 1,
+    "codigo": "BMA01",
+    "nombre": "Cálculo Diferencial",
+    "creditos": 5,
+    "requisitos": [],
+    "area": "CB"
+  },
+  {
+    "ciclo": 1,
+    "codigo": "BMA03",
+    "nombre": "Álgebra Lineal",
+    "creditos": 4,
+    "requisitos": [],
+    "area": "CB"
+  },
+  {
+    "ciclo": 1,
+    "codigo": "EE250",
+    "nombre": "Dibujo Técnico",
+    "creditos": 3,
+    "requisitos": [],
+    "area": "FG"
+  },
+  {
+    "ciclo": 1,
+    "codigo": "BIC01",
+    "nombre": "Introducción a la Computación",
+    "creditos": 2,
+    "requisitos": [],
+    "area": "CP"
+  },
+  {
+    "ciclo": 1,
+    "codigo": "BRN01",
+    "nombre": "Realidad Nacional, Constitución y Derechos Humanos",
+    "creditos": 3,
+    "requisitos": [],
+    "area": "FG"
+  },
+  {
+    "ciclo": 1,
+    "codigo": "BAE01",
+    "nombre": "Actividades Extracurriculares",
+    "creditos": 1,
+    "requisitos": [],
+    "area": "FG"
+  },
+  {
+    "ciclo": 2,
+    "codigo": "BMA02",
+    "nombre": "Cálculo Integral",
+    "creditos": 5,
+    "requisitos": [
+      "BMA01"
+    ],
+    "area": "CB"
+  },
+  {
+    "ciclo": 2,
+    "codigo": "BMA09",
+    "nombre": "Algoritmos y Estructura de Datos I",
+    "creditos": 3,
+    "requisitos": [
+      "BIC01"
+    ],
+    "area": "CP"
+  },
+  {
+    "ciclo": 2,
+    "codigo": "BFI05",
+    "nombre": "Fundamentos de Ingeniería Térmica y de Fluidos",
+    "creditos": 4,
+    "requisitos": [
+      "BFI01"
+    ],
+    "area": "TC"
+  },
+  {
+    "ciclo": 2,
+    "codigo": "EE152",
+    "nombre": "Fundamentos de Ingeniería del Computador",
+    "creditos": 3,
+    "requisitos": [],
+    "area": "CP"
+  },
+  {
+    "ciclo": 2,
+    "codigo": "BQU01",
+    "nombre": "Química I",
+    "creditos": 5,
+    "requisitos": [],
+    "area": "CB"
+  },
+  {
+    "ciclo": 2,
+    "codigo": "BRC01",
+    "nombre": "Redacción y Comunicación",
+    "creditos": 2,
+    "requisitos": [],
+    "area": "FG"
+  },
+  {
+    "ciclo": 3,
+    "codigo": "BFI03",
+    "nombre": "Fundamentos de Electricidad, Magnetismo y Óptica",
+    "creditos": 5,
+    "requisitos": [
+      "BMA02",
+      "BFI01"
+    ],
+    "area": "CB"
+  },
+  {
+    "ciclo": 3,
+    "codigo": "BMA10",
+    "nombre": "Probabilidades y Estadística",
+    "creditos": 3,
+    "requisitos": [
+      "BMA01",
+      "BMA03"
+    ],
+    "area": "CB"
+  },
+  {
+    "ciclo": 3,
+    "codigo": "EE306",
+    "nombre": "Electrotecnia e Instalación de Redes",
+    "creditos": 3,
+    "requisitos": [
+      "BFI05",
+      "EE250"
+    ],
+    "area": "SP"
+  },
+  {
+    "ciclo": 3,
+    "codigo": "BMA05",
+    "nombre": "Ecuaciones Diferenciales",
+    "creditos": 5,
+    "requisitos": [
+      "BMA02"
+    ],
+    "area": "CB"
+  },
+  {
+    "ciclo": 3,
+    "codigo": "BMA15",
+    "nombre": "Programación Orientada a Objetos",
+    "creditos": 3,
+    "requisitos": [
+      "BMA09"
+    ],
+    "area": "CP"
+  },
+  {
+    "ciclo": 3,
+    "codigo": "BEG01",
+    "nombre": "Economía General",
+    "creditos": 3,
+    "requisitos": [],
+    "area": "FG"
+  },
+  {
+    "ciclo": 4,
+    "codigo": "BFI06",
+    "nombre": "Introducción a la Física Moderna",
+    "creditos": 4,
+    "requisitos": [
+      "BFI03"
+    ],
+    "area": "CB"
+  },
+  {
+    "ciclo": 4,
+    "codigo": "BMA07",
+    "nombre": "Cálculo Vectorial",
+    "creditos": 4,
+    "requisitos": [
+      "BMA02"
+    ],
+    "area": "CB"
+  },
+  {
+    "ciclo": 4,
+    "codigo": "EE320",
+    "nombre": "Circuitos Eléctricos I",
+    "creditos": 5,
+    "requisitos": [
+      "BFI05",
+      "BMA03"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 4,
+    "codigo": "BMA18",
+    "nombre": "Métodos Numéricos",
+    "creditos": 3,
+    "requisitos": [
+      "BMA02",
+      "BMA09"
+    ],
+    "area": "CP"
+  },
+  {
+    "ciclo": 4,
+    "codigo": "EE410",
+    "nombre": "Análisis de Señales y Sistemas",
+    "creditos": 4,
+    "requisitos": [
+      "BMA05"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 4,
+    "codigo": "BEF01",
+    "nombre": "Ética y Filosofía Política",
+    "creditos": 2,
+    "requisitos": [],
+    "area": "FG"
+  },
+  {
+    "ciclo": 4,
+    "codigo": "BIE01",
+    "nombre": "Idioma Extranjero o Lengua Nativa (Intermedio)",
+    "creditos": 2,
+    "requisitos": [],
+    "area": "FG"
+  },
+  {
+    "ciclo": 5,
+    "codigo": "EE418",
+    "nombre": "Dispositivos y Circuitos Electrónicos I",
+    "creditos": 4,
+    "requisitos": [
+      "BFI06",
+      "EE320"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 5,
+    "codigo": "EE522",
+    "nombre": "Electromagnetismo I",
+    "creditos": 4,
+    "requisitos": [
+      "BFI03",
+      "BMA07"
+    ],
+    "area": "EM"
+  },
+  {
+    "ciclo": 5,
+    "codigo": "EE420",
+    "nombre": "Circuitos Eléctricos II",
+    "creditos": 5,
+    "requisitos": [
+      "EE320"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 5,
+    "codigo": "EE428",
+    "nombre": "Laboratorio de Electrónica I",
+    "creditos": 1,
+    "requisitos": [
+      "EE320"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 5,
+    "codigo": "BFM16",
+    "nombre": "Mecánica de Fluidos y Termodinámica",
+    "creditos": 4,
+    "requisitos": [
+      "BFI05"
+    ],
+    "area": "TC"
+  },
+  {
+    "ciclo": 5,
+    "codigo": "EE647",
+    "nombre": "Sistemas de Control I",
+    "creditos": 4,
+    "requisitos": [
+      "BFI05",
+      "EE410"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 6,
+    "codigo": "EE288",
+    "nombre": "Máquinas Eléctricas I",
+    "creditos": 4,
+    "requisitos": [
+      "EE420",
+      "EE522"
+    ],
+    "area": "EM"
+  },
+  {
+    "ciclo": 6,
+    "codigo": "EE238",
+    "nombre": "Medidas Eléctricas I",
+    "creditos": 3,
+    "requisitos": [
+      "EE420"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 6,
+    "codigo": "EE353",
+    "nombre": "Análisis de Sistemas de Potencia I",
+    "creditos": 4,
+    "requisitos": [
+      "BMA18",
+      "EE420"
+    ],
+    "area": "SP"
+  },
+  {
+    "ciclo": 6,
+    "codigo": "BFM17",
+    "nombre": "Fundamentos de Turbomáquinas",
+    "creditos": 3,
+    "requisitos": [
+      "BFM16"
+    ],
+    "area": "TC"
+  },
+  {
+    "ciclo": 7,
+    "codigo": "EE532",
+    "nombre": "Electrónica de Potencia",
+    "creditos": 5,
+    "requisitos": [
+      "EE418"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 7,
+    "codigo": "EE298",
+    "nombre": "Máquinas Eléctricas II",
+    "creditos": 4,
+    "requisitos": [
+      "EE288"
+    ],
+    "area": "EM"
+  },
+  {
+    "ciclo": 7,
+    "codigo": "EE241",
+    "nombre": "Laboratorio de Máquinas Eléctricas I",
+    "creditos": 1,
+    "requisitos": [
+      "EE288"
+    ],
+    "area": "EM"
+  },
+  {
+    "ciclo": 7,
+    "codigo": "EE239",
+    "nombre": "Medidas Eléctricas II",
+    "creditos": 3,
+    "requisitos": [
+      "EE238"
+    ],
+    "area": "CE"
+  },
+  {
+    "ciclo": 7,
+    "codigo": "EE354",
+    "nombre": "Análisis de Sistemas de Potencia II",
+    "creditos": 4,
+    "requisitos": [
+      "EE353"
+    ],
+    "area": "SP"
+  },
+  {
+    "ciclo": 8,
+    "codigo": "EE470",
+    "nombre": "Instalaciones Eléctricas Industriales",
+    "creditos": 4,
+    "requisitos": [
+      "EE298",
+      "EE306"
+    ],
+    "area": "SP"
+  },
+  {
+    "ciclo": 8,
+    "codigo": "EE242",
+    "nombre": "Laboratorio de Máquinas Eléctricas II",
+    "creditos": 1,
+    "requisitos": [
+      "EE241",
+      "EE298"
+    ],
+    "area": "EM"
+  },
+  {
+    "ciclo": 8,
+    "codigo": "EE393",
+    "nombre": "Líneas de Transmisión de Potencia",
+    "creditos": 3,
+    "requisitos": [
+      "EE354"
+    ],
+    "area": "SP"
+  },
+  {
+    "ciclo": 8,
+    "codigo": "BEG06",
+    "nombre": "Formulación y Evaluación de Proyectos",
+    "creditos": 3,
+    "requisitos": [
+      "BEG01"
+    ],
+    "area": "FG"
+  },
+  {
+    "ciclo": 9,
+    "codigo": "EE698",
+    "nombre": "Laboratorio de Sistemas Eléctricos de Potencia",
+    "creditos": 1,
+    "requisitos": [
+      "EE242"
+    ],
+    "area": "SP"
+  },
+  {
+    "ciclo": 9,
+    "codigo": "EE445",
+    "nombre": "Proyecto de Fin de Carrera",
+    "creditos": 4,
+    "requisitos": [
+      "EE354"
+    ],
+    "area": "FG"
+  },
+  {
+    "ciclo": 9,
+    "codigo": "EE676",
+    "nombre": "Centrales Eléctricas I",
+    "creditos": 3,
+    "requisitos": [
+      "BFM17",
+      "EE354"
+    ],
+    "area": "TC"
+  },
+  {
+    "ciclo": 10,
+    "codigo": "EE446",
+    "nombre": "Proyecto de Tesis",
+    "creditos": 4,
+    "requisitos": [
+      "EE445"
+    ],
+    "area": "FG"
+  }
+]

@@ -1,0 +1,166 @@
+// Sitio del CCIESAM. El contenido se edita en la carpeta data/ (archivos .json);
+// este archivo solo los lee y los dibuja en la página.
+(() => {
+const $ = (s) => document.querySelector(s);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+// Enlaces de Google Drive -> imagen directa; solo se aceptan http(s), # y mailto
+const url = (u) => {
+  u = String(u || '').trim();
+  if (!u) return '';
+  const m = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([\w-]+)/);
+  if (m) return 'https://lh3.googleusercontent.com/d/' + m[1] + '=w1000';
+  return /^(https?:|#|mailto:)/.test(u) || /^[\w./-]+\.(png|jpe?g|webp|gif|svg)$/i.test(u) ? u : '';
+};
+const img = (u, alt, fb) => {
+  u = url(u);
+  return u ? `<img src="${esc(u)}" alt="${esc(alt)}" loading="lazy" onerror="this.replaceWith(document.createTextNode(this.dataset.f||''))" data-f="${esc(fb || '')}">` : esc(fb || '');
+};
+const ext = (u) => (u && u[0] !== '#' ? ' target="_blank" rel="noopener"' : '');
+
+const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'dic'];
+const DIA = ['domingo', 'lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado'];
+const parseFecha = (s) => { const m = String(s || '').match(/(\d{4})-(\d{1,2})-(\d{1,2})/); return m ? new Date(+m[1], m[2] - 1, +m[3]) : null; };
+const fmtFecha = (d) => `${DIA[d.getDay()]} ${d.getDate()} ${MES[d.getMonth()]}. ${d.getFullYear()}`;
+const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+
+const AREAS = {
+  CB: ['Ciencias básicas', '#1f5fd6'], CP: ['Computación y programación', '#0e9aa7'],
+  FG: ['Formación general y gestión', '#7a6a58'], CE: ['Circuitos, electrónica y control', '#d4402b'],
+  EM: ['Electromagnetismo y máquinas', '#7b3fc4'], SP: ['Sistemas de potencia', '#0b7a4a'],
+  TC: ['Termofluidos y centrales', '#c77700'],
+};
+const ORD = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto', 'Sexto', 'Séptimo', 'Octavo', 'Noveno', 'Décimo'];
+
+let D = {}, MALLA = [], BY = {}, PRE = {}, POST = {};
+
+/* ---------- Eventos: el estado sale de la fecha, nunca a mano ---------- */
+function evCard(e) {
+  const d = parseFecha(e.fecha), past = d && d < hoy, l = url(e.enlace);
+  const badge = !d ? '<span class="badge">Convocatoria abierta</span>'
+    : past ? '<span class="badge done">Realizado</span>'
+    : +d === +hoy ? '<span class="badge">Hoy</span>' : '<span class="badge">Próximo</span>';
+  return `<article class="ev"><div class="im${url(e.imagen) ? '' : ' noimg'}">${img(e.imagen, e.titulo, e.titulo)}</div><div class="bd">${badge}
+    ${d ? `<div class="dt">${esc(fmtFecha(d))}${e.hora ? ' · ' + esc(e.hora) : ''}</div>` : ''}
+    <h3>${esc(e.titulo)}</h3>${e.lugar ? `<div class="pl">${esc(e.lugar)}</div>` : ''}
+    <div class="ds">${esc(e.descripcion)}</div>
+    ${l && !past ? `<a class="btn" href="${esc(l)}"${ext(l)}>${esc(e.boton || 'Más información')}</a>` : ''}</div></article>`;
+}
+function renderEventos() {
+  const ev = (D.eventos || []).filter((e) => e.publicar !== false).map((e) => ({ ...e, _d: parseFecha(e.fecha) }));
+  const next = ev.filter((e) => !e._d || e._d >= hoy).sort((a, b) => (a._d || 9e15) - (b._d || 9e15));
+  const past = ev.filter((e) => e._d && e._d < hoy).sort((a, b) => b._d - a._d);
+  $('#ev-next').innerHTML = next.map(evCard).join('') || '<div class="empty">Por ahora no hay eventos programados. Síguenos en redes para enterarte primero de lo que viene.</div>';
+  $('#ev-past').innerHTML = past.map(evCard).join('') || '<div class="empty">Aún no hay eventos anteriores.</div>';
+}
+
+/* ---------- Materiales por ciclo ---------- */
+function renderMateriales() {
+  const by = Object.fromEntries((D.materiales || []).map((m) => [+m.ciclo, m]));
+  $('#mat').innerHTML = ORD.map((o, i) => {
+    const n = i + 1, m = by[n], l = url(m?.enlace), cs = MALLA.filter((c) => c.ciclo === n);
+    return `<div class="cy${l ? '' : ' soon'}"><div class="n">${n}.º</div><h3>${o} ciclo</h3>
+      ${m?.descripcion ? `<p>${esc(m.descripcion)}</p>` : `<ul>${cs.slice(0, 5).map((c) => `<li>${esc(c.nombre)}</li>`).join('')}</ul>`}
+      ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>Abrir carpeta en Drive</a>` : '<p><b>Próximamente.</b> ¿Tienes material de este ciclo? Compártelo.</p>'}</div>`;
+  }).join('');
+}
+
+/* ---------- Cursos de carrera (ciclo 5 a 10) ---------- */
+let crArea = '';
+function renderCursos() {
+  const extra = Object.fromEntries((D.cursos || []).map((c) => [String(c.codigo || '').toUpperCase(), c]));
+  const all = MALLA.filter((c) => c.ciclo >= 5);
+  $('#cr-f').innerHTML = `<button class="chip" data-a="" aria-pressed="${!crArea}">Todas</button>` +
+    [...new Set(all.map((c) => c.area))].map((a) => `<button class="chip" data-a="${a}" aria-pressed="${crArea === a}"><i style="background:${AREAS[a][1]}"></i>${AREAS[a][0]}</button>`).join('');
+  $('#cr').innerHTML = all.filter((c) => !crArea || c.area === crArea).map((c) => {
+    const x = extra[c.codigo] || {}, l = url(x.enlace);
+    return `<article class="cr"><div class="top" style="background:${AREAS[c.area][1]}">${url(x.imagen) ? img(x.imagen, '') : ''}<span>${c.codigo}</span></div>
+      <div class="bd"><h3>${esc(c.nombre)}</h3>
+      <p class="meta">${c.ciclo}.º ciclo · ${c.creditos} crédito${c.creditos > 1 ? 's' : ''} · ${AREAS[c.area][0]}</p>
+      <p class="meta">${c.requisitos.length ? 'Requiere: ' + c.requisitos.map((r) => esc(BY[r]?.nombre || r)).join(', ') : 'Sin prerrequisitos'}</p>
+      ${x.descripcion ? `<p class="meta" style="color:var(--ink)">${esc(x.descripcion)}</p>` : ''}
+      ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>Ver material</a>` : '<div class="na">Material en preparación</div>'}</div></article>`;
+  }).join('');
+}
+
+/* ---------- Malla interactiva ---------- */
+let mlArea = '', sel = '';
+const cadena = (code, map) => { const s = new Set(), st = [...(map[code] || [])]; while (st.length) { const x = st.pop(); if (!s.has(x)) { s.add(x); st.push(...(map[x] || [])); } } return s; };
+function renderMalla() {
+  $('#ml-f').innerHTML = `<button class="chip" data-m="" aria-pressed="${!mlArea}">Todas las áreas</button>` +
+    Object.entries(AREAS).map(([k, [n, c]]) => `<button class="chip" data-m="${k}" aria-pressed="${mlArea === k}"><i style="background:${c}"></i>${n}</button>`).join('');
+  const pre = sel ? cadena(sel, PRE) : new Set(), post = sel ? cadena(sel, POST) : new Set();
+  $('#grid').innerHTML = ORD.map((_, i) => {
+    const n = i + 1, cs = MALLA.filter((c) => c.ciclo === n);
+    return `<div class="col"><h4>Ciclo ${n}<small>${cs.reduce((s, c) => s + c.creditos, 0)} créditos</small></h4>${cs.map((c) =>
+      `<button class="cc${c.codigo === sel ? ' on' : ''}${pre.has(c.codigo) ? ' pre' : ''}${post.has(c.codigo) ? ' post' : ''}${mlArea && c.area !== mlArea && !sel ? ' dim' : ''}" data-c="${c.codigo}" style="--c:${AREAS[c.area][1]}">${esc(c.nombre)}<em>${c.codigo} · ${c.creditos} cr</em></button>`).join('')}</div>`;
+  }).join('');
+  $('#mall').classList.toggle('sel', !!sel);
+  if (sel) {
+    const c = BY[sel];
+    $('#info').innerHTML = `<b>${esc(c.nombre)}</b> · ${c.codigo} · ${c.ciclo}.º ciclo · ${c.creditos} créditos<br><span class="meta">${c.requisitos.length ? 'Requiere: ' + c.requisitos.map((r) => esc(BY[r].nombre)).join(', ') : 'Sin prerrequisitos'} · ${post.size ? `Habilita ${post.size} curso${post.size > 1 ? 's' : ''} en cadena` : 'No es requisito de otros cursos obligatorios'}</span>`;
+  } else $('#info').textContent = 'Toca cualquier curso de la malla.';
+}
+
+/* ---------- Junta ---------- */
+function renderJunta() {
+  const card = (p) => {
+    const ini = String(p.nombre || '').split(' ').map((w) => w[0]).slice(0, 2).join(''), l = url(p.linkedin);
+    return `<div class="pp"><div class="av">${img(p.foto, p.nombre, ini)}</div><div class="rl">${esc(p.cargo)}</div><div class="nm">${esc(p.nombre)}</div>${l ? `<a href="${esc(l)}"${ext(l)}>LinkedIn</a>` : ''}</div>`;
+  };
+  const j = D.junta || [];
+  $('#jt').innerHTML = j.slice(0, 4).map(card).join('');
+  $('#jr').innerHTML = j.slice(4).map(card).join('');
+  $('#j-title').textContent = D.config.junta_titulo || 'Junta directiva';
+}
+
+/* ---------- Configuración: redes, correo, textos ---------- */
+const ICON = {
+  canal_whatsapp: '<path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/>',
+  instagram: '<rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3"/>',
+  tiktok: '<path d="M16.5 2h-3.3v13.3a2.9 2.9 0 1 1-2.1-2.8V9.1a6.2 6.2 0 1 0 5.4 6.2V8.6a7.4 7.4 0 0 0 4.3 1.4V6.7a4.3 4.3 0 0 1-4.3-4.7z"/>',
+  facebook: '<path d="M14 8V6.3c0-.8.2-1.3 1.4-1.3H17V2h-2.6C11.5 2 10.6 3.8 10.6 6v2H8v3h2.6v11H14V11h2.7l.4-3z"/>',
+  linkedin: '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.2c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/>',
+};
+const NOMBRES = { canal_whatsapp: 'Canal de WhatsApp', instagram: 'Instagram', tiktok: 'TikTok', facebook: 'Facebook', linkedin: 'LinkedIn' };
+function renderConfig() {
+  const c = D.config;
+  if (c.intro) $('#intro').textContent = c.intro;
+  if (url(c.logo)) { const l = $('#logo'); l.onload = () => (l.hidden = false); l.src = url(c.logo); }
+  $('#soc').innerHTML = Object.keys(NOMBRES).filter((k) => url(c[k])).map((k) =>
+    `<a href="${esc(url(c[k]))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24">${ICON[k]}</svg>${NOMBRES[k]}</a>`).join('');
+  if (c.correo) { $('#mail').textContent = c.correo; $('#mail').href = 'mailto:' + c.correo; }
+  const wa = url(c.canal_whatsapp);
+  if (wa) $('#sld-wa').setAttribute('href', wa);
+  $('#share-acts').innerHTML = (wa ? `<a class="btn" href="${esc(wa)}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>` : '') +
+    (url(c.formulario_material) ? `<a class="btn ghost" href="${esc(url(c.formulario_material))}" target="_blank" rel="noopener">Enviar material</a>` : '') +
+    (c.correo ? `<span>${esc(c.correo)}</span>` : '');
+}
+
+/* ---------- Interacción ---------- */
+$('#menu').addEventListener('click', () => { const o = $('#nav').classList.toggle('open'); $('#menu').setAttribute('aria-expanded', o); });
+document.querySelectorAll('#nav a').forEach((a) => a.addEventListener('click', () => $('#nav').classList.remove('open')));
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-a],[data-m],[data-c]');
+  if (!b) return;
+  if (b.dataset.a !== undefined) { crArea = b.dataset.a; renderCursos(); }
+  else if (b.dataset.m !== undefined) { mlArea = b.dataset.m; sel = ''; renderMalla(); }
+  else if (b.dataset.c) { sel = sel === b.dataset.c ? '' : b.dataset.c; renderMalla(); }
+});
+const spy = new IntersectionObserver((es) => es.forEach((en) => {
+  if (en.isIntersecting) document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
+}), { rootMargin: '-40% 0px -55% 0px' });
+document.querySelectorAll('main section[id]').forEach((s) => spy.observe(s));
+
+/* ---------- Carga de datos ---------- */
+const get = (f) => fetch('data/' + f, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
+Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json'].map(get))
+  .then(([config, eventos, materiales, cursos, junta, malla]) => {
+    D = { config: Array.isArray(config) ? {} : config, eventos, materiales, cursos, junta };
+    MALLA = malla;
+    BY = Object.fromEntries(MALLA.map((c) => [c.codigo, c]));
+    PRE = Object.fromEntries(MALLA.map((c) => [c.codigo, c.requisitos]));
+    POST = {}; MALLA.forEach((c) => c.requisitos.forEach((r) => (POST[r] = POST[r] || []).push(c.codigo)));
+    renderConfig(); renderEventos(); renderMateriales(); renderCursos(); renderMalla(); renderJunta();
+  });
+})();

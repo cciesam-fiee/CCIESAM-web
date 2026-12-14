@@ -1,0 +1,45 @@
+# Sitio web del CCIESAM
+
+Sitio del Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo (FIEE · UNI), publicado con GitHub Pages.
+
+## Cómo editar el contenido
+
+Todo el contenido está en la carpeta **`data/`**. Para cambiar algo, abre el archivo en GitHub, pulsa el lápiz ✏️, edita y pulsa **Commit changes**. La página se actualiza sola en 1 o 2 minutos.
+
+| Archivo | Qué contiene |
+|---|---|
+| `data/eventos.json` | Eventos y anuncios. `fecha` en formato `AAAA-MM-DD`. Los eventos pasados se marcan solos como "Realizado"; sin fecha se muestran como "Convocatoria abierta". |
+| `data/materiales.json` | Una entrada por ciclo con el enlace a su carpeta de Drive. |
+| `data/cursos.json` | Material opcional por curso: `codigo` (ej. `EE288`), `enlace`, `descripcion`, `imagen`. |
+| `data/junta.json` | Junta directiva en orden: las 4 primeras personas salen arriba. |
+| `data/config.json` | Correo, redes sociales, texto de bienvenida, título de la junta y logo. |
+| `data/malla.json` | Malla curricular 2018-2 (49 cursos con prerrequisitos). |
+
+Ejemplo de un evento nuevo (copia el bloque, pégalo dentro de los corchetes `[ ]` y sepáralo de los demás con una coma):
+
+```json
+{
+  "fecha": "2027-04-10",
+  "hora": "6:00 p. m.",
+  "titulo": "Charla: protección de sistemas de potencia",
+  "lugar": "Auditorio FIEE",
+  "descripcion": "Texto corto del evento.",
+  "enlace": "https://forms.gle/...",
+  "boton": "Inscribirme",
+  "imagen": "fotos/charla-proteccion.jpg"
+}
+```
+
+**Imágenes:** súbelas a la carpeta `fotos/` (Add file → Upload files) y escribe `fotos/nombre.jpg` en el campo `imagen` o `foto`. También sirve un enlace de Google Drive compartido como "Cualquier persona con el enlace". Prefiere JPG o WebP de menos de 300 KB para que cargue rápido en celular.
+
+**Cuidado con el formato JSON:** cada texto va entre comillas dobles, los elementos se separan con comas y no debe quedar una coma después del último. Si la página deja de mostrar una sección, revisa ese archivo en https://jsonlint.com.
+
+## Estructura
+
+```
+index.html        estructura y diagrama unifilar
+css/style.css     diseño
+js/script.js      lee data/*.json y dibuja la página
+data/             contenido editable
+fotos/            imágenes del sitio
+```

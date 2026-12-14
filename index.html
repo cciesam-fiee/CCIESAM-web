@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CCIESAM — Centro Cultural de Ingeniería Eléctrica · FIEE UNI</title>
+<meta name="description" content="Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo (CCIESAM), FIEE-UNI. Eventos, materiales de estudio por ciclo, cursos de carrera, malla curricular interactiva y junta directiva.">
+<meta property="og:title" content="CCIESAM · FIEE UNI">
+<meta property="og:description" content="Eventos, materiales de estudio, cursos de carrera y malla curricular interactiva de Ingeniería Eléctrica.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%230b2a5b'/%3E%3Cpath d='M22 6 11 22h8l-2 12 12-17h-8z' fill='%23e8542a'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="top">
+  <a href="#" class="brand"><img id="logo" alt="" hidden><span class="bolt" aria-hidden="true"></span>CCIESAM</a>
+  <button id="menu" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Navegación principal">
+    <a href="#eventos">Eventos</a>
+    <a href="#materiales">Materiales</a>
+    <a href="#cursos">Cursos de carrera</a>
+    <a href="#malla">Malla curricular</a>
+    <a href="#junta">Junta directiva</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="tag">Diagrama unifilar del centro · FIEE UNI · desde 1982</p>
+      <h1>Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo</h1>
+      <p id="intro" class="lead">Nacimos para acompañarte en tu camino como estudiante de Ingeniería Eléctrica.</p>
+      <p class="hint">Toca un elemento del diagrama para ir a su sección.</p>
+    </div>
+    <div class="sld-wrap">
+      <svg class="sld" viewBox="0 0 1000 470" role="img" aria-label="Diagrama unifilar con las secciones del sitio">
+        <text class="bus-l" x="60" y="128">BARRA 220 kV</text>
+        <line class="bus" x1="60" y1="140" x2="940" y2="140"/>
+        <text class="bus-l" x="60" y="338">BARRA 22.9 kV</text>
+        <line class="bus" x1="60" y1="350" x2="460" y2="350"/>
+        <text class="bus-l" x="540" y="338">BARRA 22.9 kV</text>
+        <line class="bus" x1="540" y1="350" x2="940" y2="350"/>
+
+        <!-- generadores -->
+        <a href="#eventos" class="fd"><g>
+          <rect class="hit" x="120" y="0" width="160" height="140"/>
+          <circle class="eq" cx="200" cy="42" r="24"/><path class="eq" d="M188 42 q6 -10 12 0 t12 0"/>
+          <line class="ln" x1="200" y1="66" x2="200" y2="92"/><rect class="br" x="192" y="92" width="16" height="16"/><line class="ln" x1="200" y1="108" x2="200" y2="140"/>
+          <text class="lbl" x="232" y="36">EVENTOS</text><text class="sub" x="232" y="56">generador</text>
+        </g></a>
+        <a href="#materiales" class="fd"><g>
+          <rect class="hit" x="720" y="0" width="200" height="140"/>
+          <circle class="eq" cx="800" cy="42" r="24"/><path class="eq" d="M788 42 q6 -10 12 0 t12 0"/>
+          <line class="ln" x1="800" y1="66" x2="800" y2="92"/><rect class="br" x="792" y="92" width="16" height="16"/><line class="ln" x1="800" y1="108" x2="800" y2="140"/>
+          <text class="lbl" x="832" y="36">MATERIALES</text><text class="sub" x="832" y="56">generador</text>
+        </g></a>
+
+        <!-- transformadores -->
+        <g class="tr"><line class="ln" x1="260" y1="140" x2="260" y2="200"/><circle class="eq" cx="260" cy="220" r="18"/><circle class="eq" cx="260" cy="244" r="18"/><line class="ln" x1="260" y1="262" x2="260" y2="350"/><text class="sub" x="286" y="236">220/22.9 kV</text></g>
+        <g class="tr"><line class="ln" x1="740" y1="140" x2="740" y2="200"/><circle class="eq" cx="740" cy="220" r="18"/><circle class="eq" cx="740" cy="244" r="18"/><line class="ln" x1="740" y1="262" x2="740" y2="350"/><text class="sub" x="766" y="236">220/22.9 kV</text></g>
+
+        <!-- capacitor en barra principal -->
+        <a href="#contacto" class="fd"><g>
+          <rect class="hit" x="440" y="140" width="140" height="150"/>
+          <line class="ln" x1="500" y1="140" x2="500" y2="196"/><rect class="br" x="492" y="164" width="16" height="16"/>
+          <line class="eq" x1="478" y1="200" x2="522" y2="200"/><line class="eq" x1="478" y1="212" x2="522" y2="212"/><line class="ln" x1="500" y1="212" x2="500" y2="236"/>
+          <line class="eq" x1="486" y1="236" x2="514" y2="236"/><line class="eq" x1="491" y1="243" x2="509" y2="243"/><line class="eq" x1="496" y1="250" x2="504" y2="250"/>
+          <text class="lbl" x="500" y="280" text-anchor="middle">CONTACTO</text>
+        </g></a>
+
+        <!-- cargas barra izquierda -->
+        <a href="#cursos" class="fd"><g>
+          <rect class="hit" x="80" y="350" width="170" height="120"/>
+          <line class="ln" x1="140" y1="350" x2="140" y2="372"/><rect class="br" x="132" y="372" width="16" height="16"/><line class="ln" x1="140" y1="388" x2="140" y2="400"/>
+          <circle class="eq" cx="140" cy="424" r="24"/><text class="m" x="140" y="432" text-anchor="middle">M</text>
+          <text class="lbl" x="140" y="466" text-anchor="middle">CURSOS</text>
+        </g></a>
+        <a href="#malla" class="fd"><g>
+          <rect class="hit" x="280" y="350" width="170" height="120"/>
+          <line class="ln" x1="360" y1="350" x2="360" y2="372"/><rect class="br" x="352" y="372" width="16" height="16"/><line class="ln" x1="360" y1="388" x2="360" y2="404"/>
+          <path class="eq" d="M340 404 H380 L360 440 Z"/>
+          <text class="lbl" x="360" y="466" text-anchor="middle">MALLA</text>
+        </g></a>
+        <!-- cargas barra derecha -->
+        <a href="#junta" class="fd"><g>
+          <rect class="hit" x="560" y="350" width="170" height="120"/>
+          <line class="ln" x1="640" y1="350" x2="640" y2="372"/><rect class="br" x="632" y="372" width="16" height="16"/><line class="ln" x1="640" y1="388" x2="640" y2="400"/>
+          <circle class="eq" cx="640" cy="424" r="24"/><text class="m" x="640" y="432" text-anchor="middle">M</text>
+          <text class="lbl" x="640" y="466" text-anchor="middle">JUNTA</text>
+        </g></a>
+        <a id="sld-wa" href="#contacto" class="fd" target="_blank" rel="noopener"><g>
+          <rect class="hit" x="770" y="350" width="170" height="120"/>
+          <line class="ln" x1="860" y1="350" x2="860" y2="372"/><rect class="br" x="852" y="372" width="16" height="16"/><line class="ln" x1="860" y1="388" x2="860" y2="400"/>
+          <path class="eq" d="M860 400 c18 0 18 10 0 10 c18 0 18 10 0 10 c18 0 18 10 0 10 M860 430 V440 M848 440 H872"/>
+          <text class="lbl" x="860" y="466" text-anchor="middle">WHATSAPP</text>
+        </g></a>
+      </svg>
+      <div class="sld-list">
+        <a href="#eventos">Eventos</a><a href="#materiales">Materiales</a><a href="#cursos">Cursos</a><a href="#malla">Malla</a><a href="#junta">Junta</a><a href="#contacto">Contacto</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="eventos" class="sec dark">
+    <div class="head"><p class="tag">Generador · eventos</p><h2>Próximos eventos</h2></div>
+    <div id="ev-next" class="cards"></div>
+    <details class="old"><summary>Eventos anteriores</summary><div id="ev-past" class="cards"></div></details>
+  </section>
+
+  <section id="materiales" class="sec">
+    <div class="head"><p class="tag">Generador · materiales</p><h2>Materiales de estudio</h2>
+      <p class="lead">Aquí nadie estudia solo. Libros, exámenes pasados y laboratorios de ciclos anteriores, compartidos por compañeros que ya pasaron por lo mismo.</p></div>
+    <div id="mat" class="cycles"></div>
+    <div class="share">
+      <div><h3>¿Tienes material que te ayudó?</h3><p>Apuntes, planchas, laboratorios o libros: a alguien más le puede salvar un ciclo. Escríbenos y lo ordenamos en el Drive.</p></div>
+      <div id="share-acts" class="acts"></div>
+    </div>
+  </section>
+
+  <section id="cursos" class="sec soft">
+    <div class="head"><p class="tag">Motor · cursos de carrera</p><h2>Cursos de carrera</h2>
+      <p class="lead">Cursos de especialidad del 5.º al 10.º ciclo del Plan 2018-2, con créditos, prerrequisitos y material cuando lo tenemos.</p></div>
+    <div id="cr-f" class="filters"></div>
+    <div id="cr" class="courses"></div>
+  </section>
+
+  <section id="malla" class="sec">
+    <div class="head"><p class="tag">Carga · malla curricular</p><h2>Malla curricular interactiva</h2>
+      <p class="lead">Plan de Estudios 2018-2, Ingeniería Eléctrica (L1). Toca un curso para ver lo que necesitas antes y lo que te habilita.</p></div>
+    <div class="stats"><div><b>10</b><span>ciclos</span></div><div><b>49</b><span>cursos obligatorios · 167 créditos</span></div><div><b>208</b><span>créditos para egresar</span></div></div>
+    <div id="ml-f" class="filters"></div>
+    <div id="info" class="info">Toca cualquier curso de la malla.</div>
+    <div class="key"><span><i class="k-pre"></i>Lo que necesitas antes</span><span><i class="k-post"></i>Lo que te habilita</span><span class="swipe">Desliza para ver los 10 ciclos →</span></div>
+    <div id="mall" class="mall"><div id="grid" class="grid"></div></div>
+  </section>
+
+  <section id="junta" class="sec soft">
+    <div class="head"><p class="tag">Motor · junta directiva</p><h2 id="j-title">Junta directiva</h2>
+      <p class="lead">Somos estudiantes como tú. Si tienes dudas, ideas o ganas de sumarte, búscanos.</p></div>
+    <div id="jt" class="team top"></div>
+    <div id="jr" class="team"></div>
+  </section>
+
+  <section id="contacto" class="sec dark">
+    <div class="head"><p class="tag">Banco de capacitores · contacto</p><h2>Síguenos y escríbenos</h2></div>
+    <div id="soc" class="soc"></div>
+    <p class="mail">Correo: <a id="mail" href="mailto:cciesam.fiee@uni.edu.pe">cciesam.fiee@uni.edu.pe</a></p>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>CCIESAM — Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo · FIEE · Universidad Nacional de Ingeniería, Lima, Perú.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

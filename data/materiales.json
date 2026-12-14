@@ -1,0 +1,22 @@
+[
+  {
+    "ciclo": 1,
+    "enlace": "https://drive.google.com/drive/folders/1xhqf9rD6nK8mSzvKRverQy0M5ymRZ2Wh?usp=drive_link",
+    "descripcion": "La transición al ritmo de la UNI. Física I pide derivadas e informes de laboratorio desde la primera semana; Cálculo Diferencial se gana resolviendo planchas; Álgebra Lineal va de matrices a espacios vectoriales y geometría en R3."
+  },
+  {
+    "ciclo": 2,
+    "enlace": "https://drive.google.com/drive/folders/1OzNbrKwh2SPQyoQb0ra3h67fS5xFh4_H?usp=drive_link",
+    "descripcion": "Más velocidad y rigor. Física II arranca con M.A.S. y ondas; en Cálculo Integral se desaprueba por lentitud, así que practica con anticipación; en Algoritmos el reto es la lógica para proyectos grandes en C."
+  },
+  {
+    "ciclo": 3,
+    "enlace": "https://drive.google.com/drive/folders/1r5K5fUvxTw69plG1w6tfossHCMSSVRyv?usp=drive_link",
+    "descripcion": "Física III tiene un temario amplio: no faltes y cuida el laboratorio. Ecuaciones Diferenciales exige muchísima práctica. Estadística y Probabilidades y POO completan el ciclo."
+  },
+  {
+    "ciclo": 4,
+    "enlace": "https://drive.google.com/drive/folders/1rjTlQW1GW6Dg0PR4HhDAa25syNgOWnWG?usp=drive_link",
+    "descripcion": "La entrada a la especialidad: Cálculo Vectorial, Circuitos Eléctricos I (el curso pilar de la FIEE), Análisis de Señales y Sistemas e Introducción a la Física Moderna."
+  }
+]
