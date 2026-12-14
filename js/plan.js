@@ -180,7 +180,7 @@ Promise.all([get('malla.json'), get('electivos.json')]).then(([m, el]) => {
   ELE = el.map((c) => ({ ...c, tipo: 'E' }));
   [...OBL, ...ELE].forEach((c) => { ALL[c.codigo] = c; });
   [...OBL, ...ELE].forEach((c) => c.requisitos.forEach((r) => (POST[r] = POST[r] || []).push(c.codigo)));
-  $('#n-elec').textContent = ELE.length;
+  const ne = $('#n-elec'); if (ne) ne.textContent = ELE.length;
   $('#upto').innerHTML += ORD.map((_, i) => `<option value="${i + 1}">${i + 1}.º ciclo</option>`).join('');
   renderComo(); renderObl(); renderEle(); route();
 });

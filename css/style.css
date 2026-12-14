@@ -416,3 +416,49 @@ nav a{font-size:14px;font-weight:400}
 .lns{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
 .ln{font:700 10.5px "B612 Mono",monospace;padding:3px 7px 3px 6px;border-radius:2px;background:color-mix(in srgb,var(--lc) 16%,#fff);color:#10233a;border-left:4px solid var(--lc);white-space:nowrap}
 .lns .since{font:700 11px "B612 Mono",monospace;color:var(--copper);margin-left:auto}
+
+/* ===== Ruta de la carrera (inicio + plan) ===== */
+.ruta{--rt:#14365f;--rm:#56657a;--rl:#c9d3df;--rb:#fff;color:var(--rt)}
+.ruta.dark{--rt:#fff;--rm:#b9cbe3;--rl:#ffffff33;--rb:#ffffff0d}
+.r-eq{display:flex;align-items:stretch;gap:10px;flex-wrap:wrap}
+.r-t{flex:1 1 150px;background:var(--rb);border:1px solid var(--rl);border-top:5px solid var(--tc,#14365f);padding:14px 16px 12px;display:flex;flex-direction:column}
+.r-t b{font:700 clamp(30px,3.6vw,44px)/1 "B612",sans-serif;color:var(--tc)}
+.r-t span{font-weight:700;font-size:15px;margin-top:6px}
+.r-t small{color:var(--rm);font-size:13px;margin-top:2px}
+.r-o{--tc:#2f6fb8}.r-e{--tc:#d9822b}.r-x{--tc:#8a949e}.r-f{--tc:#c9a227;background:#14365f;color:#fff;border-color:#14365f}
+.ruta.dark .r-o{--tc:#7fd3ff}.ruta.dark .r-f{background:#0b1f38;border-color:#c9a227}
+.r-f small{color:#c9d7f2}
+.r-op{align-self:center;font:700 26px "B612 Mono",monospace;font-style:normal;color:var(--rm)}
+.r-ch{position:relative;margin-top:30px;padding-top:34px}
+.r-plot,.r-axis{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:clamp(4px,1vw,12px)}
+.r-plot{position:relative;height:clamp(150px,20vw,210px);align-items:end;border-bottom:2px solid var(--rt)}
+.r-bar{height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:1}
+.r-ob{background:#2f6fb8;display:flex;justify-content:center;align-items:flex-start;padding-top:6px;min-height:22px}
+.ruta.dark .r-ob{background:#7fd3ff}
+.r-ob b{font:700 13px "B612 Mono",monospace;color:#fff}
+.ruta.dark .r-ob b{color:#0b1f38}
+.r-gap{border:2px dashed #d9822b;border-bottom:0;background:repeating-linear-gradient(135deg,#d9822b2e 0 6px,transparent 6px 12px)}
+.r-axis{margin-top:8px}
+.r-cy{text-align:center;font:700 13px "B612 Mono",monospace;padding:4px 0;border-top:5px solid var(--rc)}
+.r-axl{text-align:center;font:400 11.5px "B612 Mono",monospace;color:var(--rm);margin-top:2px}
+.r-load{position:absolute;left:0;right:0;border-top:1px dashed var(--rm);z-index:2;pointer-events:none}
+.r-load span{position:absolute;right:0;top:-19px;font:400 11.5px "B612 Mono",monospace;color:var(--rm);white-space:nowrap}
+.r-note{position:absolute;top:0;left:50%;right:0;text-align:center;pointer-events:none}
+.r-note .hand{font:600 24px "Caveat",cursive;color:#d9822b;white-space:nowrap}
+.r-leg{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:18px;font-size:14px;color:var(--rm);align-items:center}
+.r-leg i{display:inline-block;width:14px;height:14px;vertical-align:-2px;margin-right:6px}
+.k-ob{background:#2f6fb8}.ruta.dark .k-ob{background:#7fd3ff}
+.k-gap{border:2px dashed #d9822b;background:#d9822b22}
+.r-lns em{font-style:normal;font:700 11px "B612 Mono",monospace;padding:2px 7px;margin-left:6px;border-left:4px solid var(--lc);background:color-mix(in srgb,var(--lc) 18%,transparent);color:var(--rt)}
+.r-take{margin:16px 0 0;font-size:16px;max-width:72ch;color:var(--rt)}
+@media(max-width:700px){.r-op{display:none}.r-t{flex:1 1 40%}.r-note{left:auto;right:0;text-align:right}.r-note .hand{font-size:19px}.r-load span{font-size:10px}.r-ob b{font-size:10.5px}}
+
+/* sección Plan de estudios en el inicio */
+.pq{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:34px}
+.pq a{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--navy);background:#fff;border:1px solid #c9d3df;border-left:5px solid var(--qc);padding:16px 18px;transition:transform .15s,box-shadow .15s}
+.pq a:hover{transform:translateY(-2px);box-shadow:0 6px 18px #14365f1f}
+.pq b{font-size:17px}
+.pq span{color:#56657a;font-size:14px}
+.pq em{font:700 12px "B612 Mono",monospace;font-style:normal;color:var(--copper);margin-top:auto;padding-top:6px}
+@media(max-width:900px){.pq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pq{grid-template-columns:1fr}}
