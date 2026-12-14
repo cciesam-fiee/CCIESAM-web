@@ -10,8 +10,8 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=7">
+<link href="https://fonts.googleapis.com/css2?family=B612:ital,wght@0,400;0,700;1,400&family=B612+Mono:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=8">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%230b2a5b'/%3E%3Cpath d='M22 6 11 22h8l-2 12 12-17h-8z' fill='%23e8542a'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -33,12 +33,13 @@
 <main>
   <section class="hero">
     <div class="hero-text">
-      <p class="tag">Plano N.º 01 · FIEE · UNI · desde 1982</p>
-      <h1>Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo</h1>
+      <p class="kicker">FIEE · Universidad Nacional de Ingeniería</p>
+      <h1>Centro Cultural de <span class="mark">Ingeniería Eléctrica</span> Santiago Antúnez de Mayolo</h1>
       <p id="intro" class="lead">Nacimos para acompañarte en tu camino como estudiante de Ingeniería Eléctrica.</p>
       <p class="hint">Toca un aislador de la torre para ir a su sección.</p>
     </div>
     <div class="sld-wrap">
+      <svg class="stamp" viewBox="0 0 160 160" aria-hidden="true"><defs><path id="ring" d="M80 80m-58 0a58 58 0 1 1 116 0a58 58 0 1 1-116 0"/></defs><circle cx="80" cy="80" r="74"/><circle cx="80" cy="80" r="44"/><text><textPath href="#ring">CCIESAM · FIEE · UNI · CCIESAM · FIEE · UNI ·</textPath></text><text class="yr" x="80" y="78" text-anchor="middle">1982</text><text class="yr2" x="80" y="96" text-anchor="middle">LIMA · PERÚ</text></svg>
       <svg class="tower" viewBox="0 0 800 650" role="img" aria-label="Torre de transmisión: cada aislador lleva a una sección del sitio">
 <g class="body"><line class="st thin" x1="385" y1="70" x2="415" y2="70"/>
 <line class="st" x1="385" y1="70" x2="384" y2="120"/>
@@ -180,20 +181,35 @@
 <a id="sld-wa" href="#contacto" class="fd" target="_blank" rel="noopener" aria-label="Canal de WhatsApp"><g><rect class="hit" x="450" y="596" width="170" height="54"/><text class="lbl sm" x="478" y="636">WHATSAPP</text></g></a>
 <line class="dim" x1="250" y1="360" x2="250" y2="600"/><path class="dim" d="M244 370 250 360 256 370M244 590 250 600 256 590"/><text class="sub" transform="rotate(-90 240 480)" x="240" y="480" text-anchor="middle">h = 42,0 m</text>
 </svg>
+      <table class="cajetin" aria-hidden="true"><tr><td colspan="2"><small>Proyecto</small>Centro Cultural de Ingeniería Eléctrica</td></tr><tr><td><small>Lámina</small>Portada</td><td><small>Escala</small>1 : 500</td></tr><tr><td><small>Dibujó</small>Junta 2026-2027</td><td><small>Torre</small>220 kV · doble terna</td></tr></table>
       <div class="sld-list">
         <a href="#eventos">Eventos</a><a href="#materiales">Materiales</a><a href="#cursos">Cursos de carrera</a><a href="#malla">Malla</a><a href="#junta">Junta</a><a href="plan.html">Plan de estudios</a><a href="#contacto">Contacto</a>
       </div>
     </div>
   </section>
 
+
+  <section class="strip" aria-label="Lo que hacemos">
+    <div class="strip-in">
+      <h2 class="hand">Lo que hacemos <span>en la FIEE</span></h2>
+      <div class="pols">
+        <a class="pol" href="#eventos" style="--r:-4deg"><img src="fotos/evento-visita-itesa.jpg" alt="Afiche de la visita técnica a ITESA" loading="lazy"><span>Visitas técnicas</span></a>
+        <a class="pol" href="#eventos" style="--r:3deg"><img src="fotos/evento-smart-grids.jpg" alt="Afiche de la charla Smart Grids" loading="lazy"><span>Charlas con expertos</span></a>
+        <a class="pol" href="#eventos" style="--r:-2deg"><img src="fotos/evento-seminario-pc2-algebra.jpg" alt="Afiche del seminario de Álgebra Lineal" loading="lazy"><span>Seminarios de repaso</span></a>
+        <a class="pol" href="#eventos" style="--r:5deg"><img src="fotos/evento-sinelec-convocatoria.jpg" alt="Afiche de SINELEC" loading="lazy"><span>Feria SINELEC</span></a>
+        <a class="pol" href="#materiales" style="--r:-3deg"><img src="fotos/evento-drive-academico.jpg" alt="Afiche del Drive académico" loading="lazy"><span>Drive académico</span></a>
+      </div>
+    </div>
+  </section>
+
   <section id="eventos" class="sec dark">
-    <div class="head"><p class="tag">Aislador A1 · eventos</p><h2>Próximos eventos</h2></div>
+    <div class="head"><h2>Próximos eventos</h2></div>
     <div id="ev-next" class="cards"></div>
     <details class="old"><summary>Eventos anteriores</summary><div id="ev-past" class="cards"></div></details>
   </section>
 
   <section id="materiales" class="sec">
-    <div class="head"><p class="tag">Aislador A3 · materiales</p><h2>Materiales de estudio</h2>
+    <div class="head"><h2>Materiales de estudio</h2>
       <p class="lead">Los 49 cursos obligatorios, ciclo por ciclo. Cada curso tiene una descripción corta y un botón para ver sus archivos: libros, exámenes pasados y laboratorios compartidos por compañeros.</p></div>
     <div id="mat-f" class="filters"></div>
     <div id="mat"></div>
@@ -204,7 +220,7 @@
   </section>
 
   <section id="cursos" class="sec soft">
-    <div class="head"><p class="tag">Aislador B3 · cursos de carrera</p><h2>Cursos de carrera (electivos)</h2>
+    <div class="head"><h2>Cursos de carrera (electivos)</h2>
       <p class="lead">Los 63 cursos electivos del Plan 2018-II agrupados por área. Necesitas 39 créditos electivos para egresar: elige el área que más te interese y revisa sus prerrequisitos.</p>
       <p style="margin:18px 0 0"><a class="btn ghost" href="plan.html" style="color:var(--navy)">Ver la guía del plan de estudios</a></p></div>
     <div id="cr-f" class="filters"></div>
@@ -212,7 +228,7 @@
   </section>
 
   <section id="malla" class="sec">
-    <div class="head"><p class="tag">Aislador B1 · malla curricular</p><h2>Malla curricular interactiva</h2>
+    <div class="head"><h2>Malla curricular interactiva</h2>
       <p class="lead">Plan de Estudios 2018-2, Ingeniería Eléctrica (L1). Toca un curso para ver lo que necesitas antes y lo que te habilita.</p></div>
     <div class="stats"><div><b>10</b><span>ciclos</span></div><div><b>49</b><span>cursos obligatorios · 167 créditos</span></div><div><b>208</b><span>créditos para egresar</span></div></div>
     <div id="ml-f" class="filters"></div>
@@ -222,14 +238,17 @@
   </section>
 
   <section id="junta" class="sec soft">
-    <div class="head"><p class="tag">Aislador A5 · junta directiva</p><h2 id="j-title">Junta directiva</h2>
+    <div class="head"><h2 id="j-title">Junta directiva</h2>
       <p class="lead">Somos estudiantes como tú. Si tienes dudas, ideas o ganas de sumarte, búscanos.</p></div>
     <div id="jt" class="team top"></div>
     <div id="jr" class="team"></div>
   </section>
 
+
+  <div class="wire" aria-hidden="true"><svg viewBox="0 0 1200 90" preserveAspectRatio="none"><path d="M0 18 Q600 78 1200 18"/><path d="M0 30 Q600 90 1200 30" class="w2"/></svg>
+    <svg class="birds" viewBox="0 0 1200 90" preserveAspectRatio="xMidYMid meet"><g transform="translate(430 36)"><path d="M0 12c2-8 9-11 14-8 4-4 9-3 10 0-3 1-5 2-6 5l2 5h-3l-2-4c-4 2-10 3-15 2z"/><path d="M9 17v6M13 17v6" class="leg"/></g><g transform="translate(468 41) scale(-1 1)"><path d="M0 12c2-8 9-11 14-8 4-4 9-3 10 0-3 1-5 2-6 5l2 5h-3l-2-4c-4 2-10 3-15 2z"/><path d="M9 17v6M13 17v6" class="leg"/></g><g transform="translate(720 39)"><path d="M0 12c2-8 9-11 14-8 4-4 9-3 10 0-3 1-5 2-6 5l2 5h-3l-2-4c-4 2-10 3-15 2z"/><path d="M9 17v6M13 17v6" class="leg"/></g></svg></div>
   <section id="contacto" class="sec dark">
-    <div class="head"><p class="tag">Puesta a tierra · contacto</p><h2>Síguenos y escríbenos</h2></div>
+    <div class="head"><h2>Síguenos y escríbenos</h2></div>
     <div id="soc" class="soc"></div>
     <p class="mail">Correo: <a id="mail" href="mailto:cciesam.fiee@uni.edu.pe">cciesam.fiee@uni.edu.pe</a></p>
   </section>
@@ -239,6 +258,6 @@
   <p>CCIESAM — Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo · FIEE · Universidad Nacional de Ingeniería, Lima, Perú.</p>
 </footer>
 
-<script src="js/script.js?v=7"></script>
+<script src="js/script.js?v=8"></script>
 </body>
 </html>
