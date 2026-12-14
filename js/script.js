@@ -227,3 +227,11 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
     if (location.hash === '#electivos') irElectivos();
   });
 })();
+
+/* barra de energización: avanza con el scroll */
+(() => {
+  const bar = document.getElementById('energ');
+  if (!bar) return;
+  const upd = () => { const h = document.documentElement; const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight); bar.style.transform = `scaleX(${Math.min(1, p)})`; };
+  addEventListener('scroll', upd, { passive: true }); upd();
+})();
