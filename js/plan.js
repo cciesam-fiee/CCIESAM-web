@@ -11,15 +11,14 @@ const AREAS = {
   TC: ['Termofluidos y centrales', '#c77700'],
 };
 const GRUPOS = {
-  SP: ['Sistemas de potencia y alta tensión', '#0b7a4a', 'Operación, protección, estabilidad, fallas, subestaciones y alta tensión. La ruta natural si te interesa el COES, las transmisoras o las distribuidoras.'],
-  GE: ['Generación y energía', '#c77700', 'Centrales, energías renovables, solar y gestión de la energía.'],
-  MQ: ['Máquinas y accionamientos', '#7b3fc4', 'Diseño de máquinas eléctricas, electricidad industrial y automatización de procesos con motores.'],
-  IN: ['Instalaciones y diseño eléctrico', '#d4402b', 'Instalaciones, iluminación, tableros, electrificación rural, mantenimiento y laboratorios de circuitos.'],
-  EC: ['Electrónica, control e ingeniería básica', '#1f5fd6', 'Control, instrumentación, electrónica digital, microcontroladores y cursos de base como Electromagnetismo II.'],
-  CO: ['Computación y datos', '#0e9aa7', 'Algoritmos, aprendizaje de máquina, visión por computador, redes y sistemas de información.'],
-  MG: ['Mercados, gestión y legislación', '#7a6a58', 'Mercado eléctrico, tarifas, regulación, legislación y planeamiento de proyectos.'],
-  AC: ['Prácticas, ayudantías y actividades', '#5b6b84', 'Prácticas preprofesionales, ayudantías académicas, actividades diversas e inglés profesional.'],
+  GU: ['Gestión y utilización de la energía', '#d4a800', 'Mercados, tarifas, regulación, eficiencia, iluminación y diseño de instalaciones. Según el documento de la FIEE suma 41 créditos.'],
+  DI: ['Distribución de la energía', '#5fa12e', 'Instalaciones, redes de distribución, electrificación rural, protección, subestaciones y alta tensión. Según el documento de la FIEE suma 45 créditos.'],
+  TR: ['Transmisión de la energía', '#2f8fe0', 'Operación, estabilidad, protección, transitorios, compensación reactiva y alta tensión. Según el documento de la FIEE suma 46 créditos.'],
+  GE: ['Generación de la energía', '#ee7a1d', 'Centrales, máquinas, renovables, generación distribuida y mercados. Según el documento de la FIEE suma 43 créditos.'],
+  TE: ['Tópicos especiales', '#6b4fb3', 'Computación y datos aplicados: aprendizaje de máquina, sistemas de información y algoritmos.'],
+  OT: ['Otros electivos', '#7a8590', 'Electivos que no forman parte de una línea: electrónica, control, laboratorios, prácticas, ayudantías y otros.'],
 };
+const lineasDe = (c) => (c.lineas && c.lineas.length ? c.lineas : ['OT']);
 const ORD = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto', 'Sexto', 'Séptimo', 'Octavo', 'Noveno', 'Décimo'];
 const REL = [[1, 0, 23], [2, 24, 45], [3, 46, 67], [4, 68, 91], [5, 92, 113], [6, 114, 131], [7, 132, 149], [8, 150, 167], [9, 168, 185], [10, 186, 208]];
 const KEY = 'cciesam-plan-aprobados';
@@ -30,7 +29,7 @@ let done = new Set();
 try { done = new Set(JSON.parse(localStorage.getItem(KEY) || '[]')); } catch (e) {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify([...done])); } catch (e) {} };
 
-const color = (c) => (c.tipo === 'O' ? AREAS[c.area][1] : GRUPOS[c.grupo][1]);
+const color = (c) => (c.tipo === 'O' ? AREAS[c.area][1] : GRUPOS[lineasDe(c)[0]][1]);
 const nombre = (k) => ALL[k]?.nombre || k;
 const cadena = (k) => { const s = new Set(), st = [...(POST[k] || [])]; while (st.length) { const x = st.pop(); if (!s.has(x)) { s.add(x); st.push(...(POST[x] || [])); } } return s; };
 const match = (c) => !q || norm(c.nombre + ' ' + c.codigo).includes(q);
@@ -78,7 +77,7 @@ function renderEle() {
   $('#grp-f').innerHTML = `<button class="chip" data-g="" aria-pressed="${!grp}">Todas las áreas</button>` + Object.entries(GRUPOS).map(([k, [n, c]]) => `<button class="chip" data-g="${k}" aria-pressed="${grp === k}"><i style="background:${c}"></i>${n}</button>`).join('');
   const html = Object.entries(GRUPOS).map(([k, [n, , d]]) => {
     if (grp && grp !== k) return '';
-    const cs = ELE.filter((c) => c.grupo === k && match(c)).sort((a, b) => since(a.codigo) - since(b.codigo) || a.nombre.localeCompare(b.nombre));
+    const cs = ELE.filter((c) => lineasDe(c).includes(k) && match(c)).sort((a, b) => since(a.codigo) - since(b.codigo) || a.nombre.localeCompare(b.nombre));
     if (!cs.length) return '';
     return `<div class="cyc-block grp-h"><div class="cyc-h"><h3>${n}</h3><span>${cs.length} curso${cs.length > 1 ? 's' : ''}</span><p>${d}</p></div><div class="clist">${cs.map(card).join('')}</div></div>`;
   }).join('');
@@ -100,12 +99,14 @@ function renderAvance() {
     <div class="row"><span>Obligatorios <b>${crO} / 167</b></span><div class="tr"><i style="width:${pct(crO, 167)}%"></i></div></div>
     <div class="row"><span>Electivos <b>${crE} / 39</b></span><div class="tr"><i style="width:${pct(crE, 39)}%"></i></div></div>
     <div class="row"><span>Para egresar <b>${tot} / 208</b></span><div class="tr"><i style="width:${pct(tot, 208)}%"></i></div></div>
+    <h4>Créditos por línea de especialización</h4>
+    ${['GU', 'DI', 'TR', 'GE'].map((k) => { const tot = ELE.filter((c) => lineasDe(c).includes(k)).reduce((s, c) => s + c.creditos, 0); const v = ELE.filter((c) => ok(c) && lineasDe(c).includes(k)).reduce((s, c) => s + c.creditos, 0); return `<div class="row"><span>${GRUPOS[k][0].replace(' de la energía', '')} <b>${v} / ${tot}</b></span><div class="tr"><i style="width:${pct(v, tot)}%;background:${GRUPOS[k][1]}"></i></div></div>`; }).join('')}
     <h4>Puedes llevar ahora</h4>
     ${nextO.length ? `<ul>${nextO.map((c) => `<li>${esc(c.nombre)} (${c.ciclo}.º)</li>`).join('')}</ul>` : '<p class="lbl" style="margin:0">Ningún obligatorio pendiente disponible.</p>'}
     <p class="lbl" style="margin:12px 0 0">y ${nextE.length} electivos disponibles (resaltados en la lista).</p>`;
   const row = (c) => `<label class="${ok(c) ? 'ok' : can(c) ? 'can' : ''}"><input type="checkbox" data-d="${c.codigo}"${ok(c) ? ' checked' : ''}>${esc(c.nombre)}<small>${c.codigo} · ${c.creditos}</small></label>`;
   $('#chk').innerHTML = ORD.map((o, i) => `<div class="chk-g"><h3>${o} ciclo</h3><div class="chk-l">${OBL.filter((c) => c.ciclo === i + 1).map(row).join('')}</div></div>`).join('') +
-    Object.entries(GRUPOS).map(([k, [n]]) => `<div class="chk-g"><h3>Electivos · ${n}</h3><div class="chk-l">${ELE.filter((c) => c.grupo === k).map(row).join('')}</div></div>`).join('');
+    `<div class="chk-g"><h3>Electivos</h3><div class="chk-l">${ELE.slice().sort((a, b) => a.nombre.localeCompare(b.nombre)).map(row).join('')}</div></div>`;
 }
 
 /* ---- Ficha ---- */
@@ -121,7 +122,7 @@ function abrir(k) {
   $('#d-b').innerHTML = `<div class="facts"><div><b>${c.creditos}</b><span>créditos</span></div>
     <div><b>${c.tipo === 'O' ? c.ciclo + '.º' : 'desde ' + since(k) + '.º'}</b><span>ciclo</span></div>
     <div><b>${total}</b><span>cursos que dependen de este</span></div></div>
-    <p class="meta">Área: ${esc(c.tipo === 'O' ? AREAS[c.area][0] : GRUPOS[c.grupo][0])}</p>
+    <p class="meta">${c.tipo === 'O' ? 'Área: ' + esc(AREAS[c.area][0]) : 'Línea: ' + lineasDe(c).map((k) => esc(GRUPOS[k][0])).join(' · ')}</p>
     <h4>Necesitas aprobar antes</h4><div class="lnk">${btns(c.requisitos) || '<span class="none">Sin prerrequisitos: lo puedes llevar desde que estés habilitado en su ciclo.</span>'}</div>
     <h4>Te habilita directamente</h4><div class="lnk">${btns(habil) || '<span class="none">No es prerrequisito de otro curso.</span>'}</div>`;
   const d = $('#dlg');

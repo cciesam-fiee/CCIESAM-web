@@ -84,6 +84,24 @@ const GRUPOS = {
   EC: ['Electrónica, control e ingeniería básica', '#1f5fd6'], CO: ['Computación y datos', '#0e9aa7'],
   MG: ['Mercados, gestión y legislación', '#7a6a58'], AC: ['Prácticas, ayudantías y actividades', '#5b6b84'],
 };
+const LINEAS = {
+  GU: ['Gestión y utilización de la energía', '#d4a800', 'Gestión'],
+  DI: ['Distribución de la energía', '#5fa12e', 'Distribución'],
+  TR: ['Transmisión de la energía', '#2f8fe0', 'Transmisión'],
+  GE: ['Generación de la energía', '#ee7a1d', 'Generación'],
+  TE: ['Tópicos especiales', '#6b4fb3', 'Tópicos'],
+  OT: ['Otros electivos', '#7a8590', 'Otros'],
+};
+const lineasDe = (c) => (c.lineas && c.lineas.length ? c.lineas : ['OT']);
+const SINCE = {};
+function desde(k) {
+  if (SINCE[k]) return SINCE[k];
+  const c = BY[k] || EBY[k];
+  if (!c) return 1;
+  if (BY[k]) return (SINCE[k] = c.ciclo);
+  SINCE[k] = Math.min(10, c.requisitos.length ? Math.max(...c.requisitos.map(desde)) + 1 : 1);
+  return SINCE[k];
+}
 const INFO = () => Object.fromEntries((D.cursos || []).map((c) => [String(c.codigo || '').toUpperCase(), c]));
 function cursoCard(c, col, sub, linkFallback) {
   const x = INFO()[c.codigo] || {}, l = url(x.enlace) || linkFallback || '';
@@ -91,6 +109,7 @@ function cursoCard(c, col, sub, linkFallback) {
   return `<article class="mc" style="--c:${col}">
     <div class="mc-top"><span class="code">${c.codigo}</span><span class="cr-p">${c.creditos} crédito${c.creditos > 1 ? 's' : ''}</span></div>
     <h3>${esc(c.nombre)}</h3>
+    ${EBY[c.codigo] ? `<div class="lns">${lineasDe(c).map((k) => `<span class="ln" style="--lc:${LINEAS[k][1]}" title="${LINEAS[k][0]}">${LINEAS[k][2]}</span>`).join('')}<span class="since">desde ${desde(c.codigo)}.º ciclo</span></div>` : ''}
     ${x.descripcion ? `<p class="mc-d">${esc(x.descripcion)}</p>` : ''}
     <p class="meta">${sub ? sub + ' · ' : ''}${req}</p>
     ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>${url(x.enlace) ? 'Ver archivos' : 'Ver archivos del ciclo'}</a>` : '<span class="na">Archivos en preparación · ¿tienes material? compártelo</span>'}
@@ -98,7 +117,7 @@ function cursoCard(c, col, sub, linkFallback) {
 }
 
 /* ---------- Materiales: cursos obligatorios por ciclo ---------- */
-let matCiclo = 1, crArea = 'SP';
+let matCiclo = 1, crArea = 'GU';
 // Código de colores de resistencias: cada ciclo lleva el color de su dígito
 const RCOL = ['#111', '#7a4a2a', '#d23b2c', '#ee7a1d', '#f2c419', '#2f9e44', '#1f5fd6', '#7b3fc4', '#8a949e', '#f4f4f4'];
 const bandas = (n) => String(n).split('').map((d) => RCOL[+d]);
@@ -120,20 +139,21 @@ function renderMateriales() {
   }).join('') + (matCiclo === 0 ? electivosHTML('') : '');
 }
 
-/* Electivos (antes "Cursos de carrera"): dentro de Materiales */
-function electivosHTML(area) {
+/* Electivos por línea de especialización oficial (FIEE) */
+function electivosHTML(linea) {
   const E = D.electivos || [];
-  return `<div class="mat-c elec-intro"><div class="mat-h"><div><h3>Cursos electivos</h3><span>63 cursos · necesitas 39 créditos electivos para egresar</span></div><a class="btn ghost" href="plan.html">Guía del plan de estudios</a></div></div>` +
-    Object.entries(GRUPOS).map(([k, [n, col]]) => {
-      if (area && area !== k) return '';
-      const cs = E.filter((c) => c.grupo === k);
-      return `<div class="mat-c"><div class="mat-h"><div><h3>${n}</h3><span>${cs.length} cursos electivos</span></div></div>
-        <div class="mcs">${cs.map((c) => cursoCard(c, col, '')).join('')}</div></div>`;
-    }).join('');
+  const intro = `<div class="mat-c elec-intro"><div class="mat-h"><div><h3>Cursos electivos</h3><span>Necesitas 39 créditos electivos. Agrupados por las líneas de especialización de la FIEE; un curso puede estar en varias.</span></div><a class="btn ghost" href="plan.html#electivos">Guía del plan de estudios</a></div></div>`;
+  const bloque = (k) => {
+    const cs = E.filter((c) => lineasDe(c).includes(k)).sort((a, b) => desde(a.codigo) - desde(b.codigo));
+    const cr = cs.reduce((s, c) => s + c.creditos, 0);
+    return `<div class="mat-c" style="--cc:${LINEAS[k][1]}"><div class="mat-h cyc-h"><div><h3>${LINEAS[k][0]}</h3><span>${cs.length} cursos · ${cr} créditos</span></div></div>
+      <div class="mcs">${cs.map((c) => cursoCard(c, LINEAS[k][1], '')).join('')}</div></div>`;
+  };
+  return intro + (linea ? bloque(linea) : Object.keys(LINEAS).map(bloque).join(''));
 }
 function renderElectivos() {
-  $('#cr-f').innerHTML = Object.entries(GRUPOS).map(([k, [n, c]]) => `<button class="chip" data-a="${k}" aria-pressed="${crArea === k}"><i style="background:${c}"></i>${n}</button>`).join('') +
-    `<button class="chip" data-a="" aria-pressed="${!crArea}">Todas las áreas</button>`;
+  $('#cr-f').innerHTML = Object.entries(LINEAS).map(([k, [n, c]]) => `<button class="chip" data-a="${k}" aria-pressed="${crArea === k}"><i style="background:${c}"></i>${n}</button>`).join('') +
+    `<button class="chip" data-a="" aria-pressed="${!crArea}">Todas las líneas</button>`;
   $('#mat').innerHTML = electivosHTML(crArea);
 }
 function renderCursos() {}

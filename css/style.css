@@ -411,3 +411,8 @@ nav a{font-size:14px;font-weight:400}
 #mat-f{gap:8px}
 .chip.cyc{padding:8px 12px 8px 8px;gap:6px}
 .chip.cyc .res{width:28px;height:11px}
+
+/* líneas de especialización */
+.lns{display:flex;flex-wrap:wrap;gap:5px;align-items:center}
+.ln{font:700 10.5px "B612 Mono",monospace;padding:3px 7px 3px 6px;border-radius:2px;background:color-mix(in srgb,var(--lc) 16%,#fff);color:#10233a;border-left:4px solid var(--lc);white-space:nowrap}
+.lns .since{font:700 11px "B612 Mono",monospace;color:var(--copper);margin-left:auto}

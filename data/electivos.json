@@ -7,7 +7,11 @@
       "EE354",
       "EE522"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "DI",
+      "TR"
+    ]
   },
   {
     "codigo": "EE356",
@@ -16,7 +20,12 @@
     "requisitos": [
       "EE354"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "GU",
+      "TR",
+      "GE"
+    ]
   },
   {
     "codigo": "EE355",
@@ -25,7 +34,11 @@
     "requisitos": [
       "EE353"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "GU",
+      "TR"
+    ]
   },
   {
     "codigo": "EE375",
@@ -34,7 +47,11 @@
     "requisitos": [
       "EE354"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "TR",
+      "GE"
+    ]
   },
   {
     "codigo": "EE376",
@@ -43,7 +60,12 @@
     "requisitos": [
       "EE354"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "DI",
+      "TR",
+      "GE"
+    ]
   },
   {
     "codigo": "EE361",
@@ -52,7 +74,11 @@
     "requisitos": [
       "EE353"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "DI",
+      "TR"
+    ]
   },
   {
     "codigo": "EE585",
@@ -61,7 +87,10 @@
     "requisitos": [
       "EE354"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "TR"
+    ]
   },
   {
     "codigo": "EE565",
@@ -70,7 +99,11 @@
     "requisitos": [
       "EE354"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "GU",
+      "DI"
+    ]
   },
   {
     "codigo": "EE589",
@@ -79,7 +112,10 @@
     "requisitos": [
       "EE336"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "DI"
+    ]
   },
   {
     "codigo": "EE679",
@@ -89,7 +125,11 @@
       "EE336",
       "EE470"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "DI",
+      "TR"
+    ]
   },
   {
     "codigo": "EE360",
@@ -99,7 +139,10 @@
       "EE354",
       "EE647"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "GE"
+    ]
   },
   {
     "codigo": "EE357",
@@ -108,7 +151,12 @@
     "requisitos": [
       "EE420"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "GU",
+      "DI",
+      "TR"
+    ]
   },
   {
     "codigo": "EE358",
@@ -117,7 +165,10 @@
     "requisitos": [
       "EE353"
     ],
-    "grupo": "SP"
+    "grupo": "SP",
+    "lineas": [
+      "TR"
+    ]
   },
   {
     "codigo": "EE316",
@@ -126,7 +177,10 @@
     "requisitos": [
       "EE676"
     ],
-    "grupo": "GE"
+    "grupo": "GE",
+    "lineas": [
+      "GE"
+    ]
   },
   {
     "codigo": "EE704",
@@ -135,7 +189,10 @@
     "requisitos": [
       "EE532"
     ],
-    "grupo": "GE"
+    "grupo": "GE",
+    "lineas": [
+      "GE"
+    ]
   },
   {
     "codigo": "EE705",
@@ -144,7 +201,8 @@
     "requisitos": [
       "EE532"
     ],
-    "grupo": "GE"
+    "grupo": "GE",
+    "lineas": []
   },
   {
     "codigo": "EE349",
@@ -153,21 +211,26 @@
     "requisitos": [
       "EE239"
     ],
-    "grupo": "GE"
+    "grupo": "GE",
+    "lineas": [
+      "GU"
+    ]
   },
   {
     "codigo": "EM121",
     "nombre": "Máquinas Térmicas",
     "creditos": 2,
     "requisitos": [],
-    "grupo": "GE"
+    "grupo": "GE",
+    "lineas": []
   },
   {
     "codigo": "HH221",
     "nombre": "Dinámica de Fluidos",
     "creditos": 2,
     "requisitos": [],
-    "grupo": "GE"
+    "grupo": "GE",
+    "lineas": []
   },
   {
     "codigo": "EE225",
@@ -177,7 +240,10 @@
       "EE298",
       "EE647"
     ],
-    "grupo": "MQ"
+    "grupo": "MQ",
+    "lineas": [
+      "TR"
+    ]
   },
   {
     "codigo": "EE235",
@@ -186,7 +252,10 @@
     "requisitos": [
       "EE288"
     ],
-    "grupo": "MQ"
+    "grupo": "MQ",
+    "lineas": [
+      "GE"
+    ]
   },
   {
     "codigo": "EE236",
@@ -195,7 +264,8 @@
     "requisitos": [
       "EE298"
     ],
-    "grupo": "MQ"
+    "grupo": "MQ",
+    "lineas": []
   },
   {
     "codigo": "EE362",
@@ -204,7 +274,10 @@
     "requisitos": [
       "EE298"
     ],
-    "grupo": "MQ"
+    "grupo": "MQ",
+    "lineas": [
+      "GU"
+    ]
   },
   {
     "codigo": "EE621",
@@ -214,7 +287,8 @@
       "EE298",
       "EE647"
     ],
-    "grupo": "MQ"
+    "grupo": "MQ",
+    "lineas": []
   },
   {
     "codigo": "EE346",
@@ -223,7 +297,10 @@
     "requisitos": [
       "EE470"
     ],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": [
+      "DI"
+    ]
   },
   {
     "codigo": "EE347",
@@ -232,7 +309,10 @@
     "requisitos": [
       "EE346"
     ],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": [
+      "DI"
+    ]
   },
   {
     "codigo": "EE344",
@@ -241,7 +321,10 @@
     "requisitos": [
       "EE470"
     ],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": [
+      "GU"
+    ]
   },
   {
     "codigo": "EE471",
@@ -250,7 +333,10 @@
     "requisitos": [
       "EE470"
     ],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": [
+      "GU"
+    ]
   },
   {
     "codigo": "EE351",
@@ -259,7 +345,13 @@
     "requisitos": [
       "EE470"
     ],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": [
+      "GU",
+      "DI",
+      "TR",
+      "GE"
+    ]
   },
   {
     "codigo": "EE352",
@@ -268,28 +360,34 @@
     "requisitos": [
       "EE306"
     ],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": [
+      "DI"
+    ]
   },
   {
     "codigo": "EE340",
     "nombre": "Prácticas de Introducción al Diseño Eléctrico",
     "creditos": 1,
     "requisitos": [],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": []
   },
   {
     "codigo": "EE131",
     "nombre": "Laboratorio de Circuitos Eléctricos I",
     "creditos": 1,
     "requisitos": [],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": []
   },
   {
     "codigo": "EE132",
     "nombre": "Laboratorio de Circuitos Eléctricos II",
     "creditos": 1,
     "requisitos": [],
-    "grupo": "IN"
+    "grupo": "IN",
+    "lineas": []
   },
   {
     "codigo": "EE648",
@@ -298,7 +396,8 @@
     "requisitos": [
       "EE647"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE641",
@@ -307,7 +406,8 @@
     "requisitos": [
       "EE648"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE678",
@@ -317,7 +417,8 @@
       "EE418",
       "EE647"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE438",
@@ -326,7 +427,8 @@
     "requisitos": [
       "EE418"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE458",
@@ -335,7 +437,8 @@
     "requisitos": [
       "EE428"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE604",
@@ -345,7 +448,8 @@
       "EE152",
       "EE418"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE644",
@@ -355,7 +459,8 @@
       "EE152",
       "EE418"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE610",
@@ -364,7 +469,8 @@
     "requisitos": [
       "EE320"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE449",
@@ -373,7 +479,8 @@
     "requisitos": [
       "EE418"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "EE588",
@@ -382,7 +489,8 @@
     "requisitos": [
       "EE522"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "BFM12",
@@ -392,7 +500,8 @@
       "BFI01",
       "BMA07"
     ],
-    "grupo": "EC"
+    "grupo": "EC",
+    "lineas": []
   },
   {
     "codigo": "BMA20",
@@ -402,7 +511,10 @@
       "BMA09",
       "BMA18"
     ],
-    "grupo": "CO"
+    "grupo": "CO",
+    "lineas": [
+      "TE"
+    ]
   },
   {
     "codigo": "CIB12",
@@ -411,7 +523,10 @@
     "requisitos": [
       "BMA15"
     ],
-    "grupo": "CO"
+    "grupo": "CO",
+    "lineas": [
+      "TE"
+    ]
   },
   {
     "codigo": "CIB28",
@@ -420,7 +535,8 @@
     "requisitos": [
       "CIB12"
     ],
-    "grupo": "CO"
+    "grupo": "CO",
+    "lineas": []
   },
   {
     "codigo": "CIB50",
@@ -430,14 +546,18 @@
       "BMA20",
       "CIB12"
     ],
-    "grupo": "CO"
+    "grupo": "CO",
+    "lineas": [
+      "TE"
+    ]
   },
   {
     "codigo": "EE467",
     "nombre": "Protocolos de Enrutamiento y Arquitectura de Redes",
     "creditos": 3,
     "requisitos": [],
-    "grupo": "CO"
+    "grupo": "CO",
+    "lineas": []
   },
   {
     "codigo": "EE359",
@@ -447,7 +567,11 @@
       "BEG01",
       "EE420"
     ],
-    "grupo": "MG"
+    "grupo": "MG",
+    "lineas": [
+      "GU",
+      "GE"
+    ]
   },
   {
     "codigo": "EE385",
@@ -456,7 +580,12 @@
     "requisitos": [
       "EE420"
     ],
-    "grupo": "MG"
+    "grupo": "MG",
+    "lineas": [
+      "GU",
+      "DI",
+      "GE"
+    ]
   },
   {
     "codigo": "BRN93",
@@ -465,7 +594,13 @@
     "requisitos": [
       "BEG01"
     ],
-    "grupo": "MG"
+    "grupo": "MG",
+    "lineas": [
+      "GU",
+      "DI",
+      "TR",
+      "GE"
+    ]
   },
   {
     "codigo": "EE350",
@@ -474,14 +609,20 @@
     "requisitos": [
       "BEG01"
     ],
-    "grupo": "MG"
+    "grupo": "MG",
+    "lineas": [
+      "GU",
+      "DI",
+      "GE"
+    ]
   },
   {
     "codigo": "AHD93",
     "nombre": "Legislación Industrial, Laboral y Tributaria",
     "creditos": 2,
     "requisitos": [],
-    "grupo": "MG"
+    "grupo": "MG",
+    "lineas": []
   },
   {
     "codigo": "EE387",
@@ -490,62 +631,75 @@
     "requisitos": [
       "BEG06"
     ],
-    "grupo": "MG"
+    "grupo": "MG",
+    "lineas": [
+      "DI",
+      "TR",
+      "GE"
+    ]
   },
   {
     "codigo": "BMT01",
     "nombre": "Metodología del Trabajo Universitario",
     "creditos": 2,
     "requisitos": [],
-    "grupo": "MG"
+    "grupo": "MG",
+    "lineas": []
   },
   {
     "codigo": "XP100",
     "nombre": "Prácticas Preprofesionales I",
     "creditos": 1,
     "requisitos": [],
-    "grupo": "AC"
+    "grupo": "AC",
+    "lineas": []
   },
   {
     "codigo": "XP200",
     "nombre": "Prácticas Preprofesionales II",
     "creditos": 2,
     "requisitos": [],
-    "grupo": "AC"
+    "grupo": "AC",
+    "lineas": []
   },
   {
     "codigo": "YA100",
     "nombre": "Ayudantía Académica I",
     "creditos": 1,
     "requisitos": [],
-    "grupo": "AC"
+    "grupo": "AC",
+    "lineas": []
   },
   {
     "codigo": "YA200",
     "nombre": "Ayudantía Académica II",
     "creditos": 2,
     "requisitos": [],
-    "grupo": "AC"
+    "grupo": "AC",
+    "lineas": []
   },
   {
     "codigo": "XA100",
     "nombre": "Actividades Diversas I",
     "creditos": 1,
     "requisitos": [],
-    "grupo": "AC"
+    "grupo": "AC",
+    "lineas": []
   },
   {
     "codigo": "XA200",
     "nombre": "Actividades Diversas II",
     "creditos": 2,
     "requisitos": [],
-    "grupo": "AC"
+    "grupo": "AC",
+    "lineas": []
   },
   {
     "codigo": "IP101",
     "nombre": "Inglés Profesional I",
     "creditos": 1,
     "requisitos": [],
-    "grupo": "AC"
+    "grupo": "AC",
+    "lineas": []
   }
 ]
