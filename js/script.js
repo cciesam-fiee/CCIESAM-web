@@ -60,6 +60,7 @@ function abrirNoticia(i) {
     ${filas.length ? `<dl class="nz-ficha">${filas.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
     <div class="nz-txt">${parrafos}</div>
     ${l && (!ev || ev >= hoy) ? `<a class="nz-cta" href="${esc(l)}"${ext(l)}>${esc(e.boton || 'Más información')} <span aria-hidden="true">→</span></a>` : ''}
+    <span class="nz-sello" aria-hidden="true"><b>CCIESAM</b>${pub ? esc(fmtCorta(pub)) : 'FIEE · UNI'}<b>PUBLICADO</b></span>
     <div class="nz-pie"><span>CCIESAM · FIEE · UNI</span><span>desde 1982</span></div>`;
   const d = $('#nz'); try { d.showModal(); } catch (x) { d.setAttribute('open', ''); }
   $('#nz-bd').scrollTop = 0;
@@ -121,6 +122,11 @@ let matCiclo = 1, crArea = 'GU';
 // Código de colores de resistencias: cada ciclo lleva el color de su dígito
 const RCOL = ['#111', '#7a4a2a', '#d23b2c', '#ee7a1d', '#f2c419', '#2f9e44', '#1f5fd6', '#7b3fc4', '#8a949e', '#f4f4f4'];
 const bandas = (n) => String(n).split('').map((d) => RCOL[+d]);
+function resistor(n) {
+  const b = n === 10 ? [RCOL[1], RCOL[0], RCOL[0]] : [RCOL[n], RCOL[0], '#c9a227']; // n Ω: n-0-×0,1 / 1-0-×1
+  return `<span class="res" title="${n} Ω ± 5 %"><svg viewBox="0 0 120 30" aria-hidden="true"><line x1="0" y1="15" x2="22" y2="15"/><line x1="98" y1="15" x2="120" y2="15"/>
+    <rect x="22" y="5" width="76" height="20" rx="9" class="rb"/>${b.map((c, i) => `<rect x="${34 + i * 13}" y="5" width="7" height="20" fill="${c}"/>`).join('')}<rect x="82" y="5" width="6" height="20" fill="#c9a227"/></svg><em>${n} Ω ± 5 %</em></span>`;
+}
 const chipCiclo = (n, on) => { const b = bandas(n); return `<button class="chip cyc" data-mc="${n}" aria-pressed="${on}" style="--b1:${b[0]};--b2:${b[1] || b[0]};--cc:${n === 9 ? '#c9cfd6' : b[0]}"><i class="res" aria-hidden="true"></i>Ciclo ${n}</button>`; };
 function renderMateriales() {
   const by = Object.fromEntries((D.materiales || []).map((m) => [+m.ciclo, m]));
@@ -133,7 +139,7 @@ function renderMateriales() {
     const n = i + 1;
     if (matCiclo && matCiclo !== n) return '';
     const cs = MALLA.filter((c) => c.ciclo === n), fl = url(by[n]?.enlace);
-    return `<div class="mat-c" style="--cc:${n === 9 ? '#c9cfd6' : bandas(n)[0]}"><div class="mat-h cyc-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>
+    return `<div class="mat-c" style="--cc:${n === 9 ? '#c9cfd6' : bandas(n)[0]}"><div class="mat-h cyc-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>${resistor(n)}
       ${fl ? `<a class="btn ghost" href="${esc(fl)}"${ext(fl)}>Carpeta completa del ciclo</a>` : ''}</div>
       <div class="mcs">${cs.map((c) => cursoCard(c, AREAS[c.area][1], '', fl)).join('')}</div></div>`;
   }).join('') + (matCiclo === 0 ? electivosHTML('') : '');
@@ -188,8 +194,9 @@ function renderConfig() {
   const c = D.config;
   if (c.intro) $('#intro').textContent = c.intro;
   if (url(c.logo)) { const l = $('#logo'); l.onload = () => (l.hidden = false); l.src = url(c.logo); }
-  $('#soc').innerHTML = Object.keys(NOMBRES).filter((k) => url(c[k])).map((k) =>
-    `<a href="${esc(url(c[k]))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24">${ICON[k]}</svg>${NOMBRES[k]}</a>`).join('');
+  const BORNE = ['L1', 'L2', 'L3', 'N', 'PE'];
+  $('#soc').innerHTML = Object.keys(NOMBRES).filter((k) => url(c[k])).map((k, i) =>
+    `<a href="${esc(url(c[k]))}" target="_blank" rel="noopener"><span class="bn"><i></i><b>${BORNE[i] || 'X' + (i + 1)}</b></span><svg viewBox="0 0 24 24">${ICON[k]}</svg>${NOMBRES[k]}</a>`).join('');
   if (c.correo) { $('#mail').textContent = c.correo; $('#mail').href = 'mailto:' + c.correo; }
   const wa = url(c.canal_whatsapp);
   if (wa) { $('#sld-wa').setAttribute('href', wa); const h = $('#hero-wa'); if (h) { h.href = wa; h.target = '_blank'; h.rel = 'noopener'; } }

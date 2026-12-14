@@ -550,3 +550,33 @@ nav a{font-size:14px;font-weight:400}
 .brk-l{letter-spacing:1px;color:#56657a}
 ::selection{background:#7fd3ff;color:#0b1f38}
 html{scrollbar-color:#2f6fb8 #0b1f38}
+
+/* ===== Tanda 3 de detalles ===== */
+/* letrero de peligro en la torre */
+.warn .wp{fill:#0f2a4b;stroke:#7fd3ff55;stroke-width:1}
+.warn .wt{fill:#f2c419;stroke:#111;stroke-width:1.5;stroke-linejoin:round}
+.warn .wb{fill:#111}
+.warn .wx{font:700 7px "B612 Mono",monospace;fill:#f2c419;letter-spacing:1px}
+/* resistencia con el código de colores del ciclo */
+.cyc-h{align-items:center}
+.res{display:flex;flex-direction:column;align-items:center;gap:2px;margin-left:auto;margin-right:12px}
+.res svg{width:96px;height:24px}
+.res line{stroke:#8a949e;stroke-width:2.5;stroke-linecap:round}
+.res .rb{fill:#e8d6b0;stroke:#b79e6e;stroke-width:1}
+.res em{font:400 10px "B612 Mono",monospace;font-style:normal;color:#56657a}
+@media(max-width:600px){.res{display:none}}
+/* bornera en redes */
+.soc a{padding-left:8px;gap:12px}
+.bn{display:flex;align-items:center;gap:6px;background:#e9e4d6;color:#1b2738;border-radius:2px;padding:4px 7px 4px 5px;box-shadow:inset 0 -2px 0 #0003}
+.bn i{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle,#777 0 18%,#bfc4cb 22% 70%,#7d838b 74%);position:relative}
+.bn i::after{content:"";position:absolute;left:2px;right:2px;top:50%;height:2px;margin-top:-1px;background:#555;transform:rotate(-35deg)}
+.bn b{font:700 11px "B612 Mono",monospace}
+.soc a:hover .bn{background:#fff}
+/* sello en la ficha de la noticia */
+#nz-bd{position:relative}
+.nz-sello{position:relative;margin:6px 14px -6px auto;width:92px;height:92px;border:2.5px solid #c0563a;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#c0563a;font:700 11px "B612 Mono",monospace;transform:rotate(-14deg);opacity:.75;pointer-events:none;box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 5.5px #c0563a;text-align:center}
+.nz-sello b{font-size:8.5px;letter-spacing:1.5px}
+/* menú: chispa al pasar el mouse */
+#nav a{position:relative}
+#nav a::after{content:"";position:absolute;left:50%;bottom:6px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px 2px #7fd3ffaa;opacity:0;transform:scale(.2);transition:.2s}
+#nav a:hover::after{opacity:1;transform:scale(1)}
