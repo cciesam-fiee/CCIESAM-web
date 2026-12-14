@@ -192,7 +192,7 @@ function renderConfig() {
     `<a href="${esc(url(c[k]))}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24">${ICON[k]}</svg>${NOMBRES[k]}</a>`).join('');
   if (c.correo) { $('#mail').textContent = c.correo; $('#mail').href = 'mailto:' + c.correo; }
   const wa = url(c.canal_whatsapp);
-  if (wa) $('#sld-wa').setAttribute('href', wa);
+  if (wa) { $('#sld-wa').setAttribute('href', wa); const h = $('#hero-wa'); if (h) { h.href = wa; h.target = '_blank'; h.rel = 'noopener'; } }
   $('#share-acts').innerHTML = (wa ? `<a class="btn" href="${esc(wa)}" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>` : '') +
     (url(c.formulario_material) ? `<a class="btn ghost" href="${esc(url(c.formulario_material))}" target="_blank" rel="noopener">Enviar material</a>` : '') +
     (c.correo ? `<span>${esc(c.correo)}</span>` : '');
@@ -222,6 +222,7 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
     BY = Object.fromEntries(MALLA.map((c) => [c.codigo, c]));
     PRE = Object.fromEntries(MALLA.map((c) => [c.codigo, c.requisitos]));
     POST = {}; MALLA.forEach((c) => c.requisitos.forEach((r) => (POST[r] = POST[r] || []).push(c.codigo)));
+    const rn = $('#ro-news'); if (rn) rn.textContent = (D.eventos || []).length;
     renderConfig(); renderEventos(); renderMateriales(); renderJunta();
     if (location.hash === '#electivos') irElectivos();
   });
