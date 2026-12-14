@@ -19,7 +19,7 @@ img{max-width:100%;display:block}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 
 /* cabecera */
-.top{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;display:flex;align-items:center;gap:16px;min-height:64px;padding:0 max(5vw,16px)}
+.hdr{position:sticky;top:0;z-index:20;background:var(--navy);color:#fff;display:flex;align-items:center;gap:16px;min-height:64px;padding:0 max(5vw,16px)}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font:700 21px Outfit,sans-serif;margin-right:auto}
 .brand img{width:40px;height:40px;border-radius:50%;background:#fff;object-fit:cover}
 .bolt{width:36px;height:36px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M22 6 11 22h8l-2 12 12-17h-8z' fill='%23e8542a'/%3E%3C/svg%3E") center/80% no-repeat}
