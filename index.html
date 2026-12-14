@@ -10,8 +10,8 @@
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=6">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=7">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%230b2a5b'/%3E%3Cpath d='M22 6 11 22h8l-2 12 12-17h-8z' fill='%23e8542a'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -33,88 +33,167 @@
 <main>
   <section class="hero">
     <div class="hero-text">
-      <p class="tag">Diagrama unifilar del centro · FIEE UNI · desde 1982</p>
+      <p class="tag">Plano N.º 01 · FIEE · UNI · desde 1982</p>
       <h1>Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo</h1>
       <p id="intro" class="lead">Nacimos para acompañarte en tu camino como estudiante de Ingeniería Eléctrica.</p>
-      <p class="hint">Toca un elemento del diagrama para ir a su sección.</p>
+      <p class="hint">Toca un aislador de la torre para ir a su sección.</p>
     </div>
     <div class="sld-wrap">
-      <svg class="sld" viewBox="0 0 1000 470" role="img" aria-label="Diagrama unifilar con las secciones del sitio">
-        <text class="bus-l" x="60" y="128">BARRA 220 kV</text>
-        <line class="bus" x1="60" y1="140" x2="940" y2="140"/>
-        <text class="bus-l" x="60" y="338">BARRA 22.9 kV</text>
-        <line class="bus" x1="60" y1="350" x2="460" y2="350"/>
-        <text class="bus-l" x="540" y="338">BARRA 22.9 kV</text>
-        <line class="bus" x1="540" y1="350" x2="940" y2="350"/>
-
-        <!-- generadores -->
-        <a href="#eventos" class="fd"><g>
-          <rect class="hit" x="120" y="0" width="160" height="140"/>
-          <circle class="eq" cx="200" cy="42" r="24"/><path class="eq" d="M188 42 q6 -10 12 0 t12 0"/>
-          <line class="ln" x1="200" y1="66" x2="200" y2="92"/><rect class="br" x="192" y="92" width="16" height="16"/><line class="ln" x1="200" y1="108" x2="200" y2="140"/>
-          <text class="lbl" x="232" y="36">EVENTOS</text><text class="sub" x="232" y="56">generador</text>
-        </g></a>
-        <a href="#materiales" class="fd"><g>
-          <rect class="hit" x="720" y="0" width="200" height="140"/>
-          <circle class="eq" cx="800" cy="42" r="24"/><path class="eq" d="M788 42 q6 -10 12 0 t12 0"/>
-          <line class="ln" x1="800" y1="66" x2="800" y2="92"/><rect class="br" x="792" y="92" width="16" height="16"/><line class="ln" x1="800" y1="108" x2="800" y2="140"/>
-          <text class="lbl" x="832" y="36">MATERIALES</text><text class="sub" x="832" y="56">generador</text>
-        </g></a>
-
-        <!-- transformadores -->
-        <g class="tr"><line class="ln" x1="260" y1="140" x2="260" y2="200"/><circle class="eq" cx="260" cy="220" r="18"/><circle class="eq" cx="260" cy="244" r="18"/><line class="ln" x1="260" y1="262" x2="260" y2="350"/><text class="sub" x="286" y="236">220/22.9 kV</text></g>
-        <g class="tr"><line class="ln" x1="740" y1="140" x2="740" y2="200"/><circle class="eq" cx="740" cy="220" r="18"/><circle class="eq" cx="740" cy="244" r="18"/><line class="ln" x1="740" y1="262" x2="740" y2="350"/><text class="sub" x="766" y="236">220/22.9 kV</text></g>
-
-        <!-- capacitor en barra principal -->
-        <a href="#contacto" class="fd"><g>
-          <rect class="hit" x="440" y="140" width="140" height="150"/>
-          <line class="ln" x1="500" y1="140" x2="500" y2="196"/><rect class="br" x="492" y="164" width="16" height="16"/>
-          <line class="eq" x1="478" y1="200" x2="522" y2="200"/><line class="eq" x1="478" y1="212" x2="522" y2="212"/><line class="ln" x1="500" y1="212" x2="500" y2="236"/>
-          <line class="eq" x1="486" y1="236" x2="514" y2="236"/><line class="eq" x1="491" y1="243" x2="509" y2="243"/><line class="eq" x1="496" y1="250" x2="504" y2="250"/>
-          <text class="lbl" x="500" y="280" text-anchor="middle">CONTACTO</text>
-        </g></a>
-
-        <!-- cargas barra izquierda -->
-        <a href="#cursos" class="fd"><g>
-          <rect class="hit" x="80" y="350" width="170" height="120"/>
-          <line class="ln" x1="140" y1="350" x2="140" y2="372"/><rect class="br" x="132" y="372" width="16" height="16"/><line class="ln" x1="140" y1="388" x2="140" y2="400"/>
-          <circle class="eq" cx="140" cy="424" r="24"/><text class="m" x="140" y="432" text-anchor="middle">M</text>
-          <text class="lbl" x="140" y="466" text-anchor="middle">CURSOS</text>
-        </g></a>
-        <a href="#malla" class="fd"><g>
-          <rect class="hit" x="280" y="350" width="170" height="120"/>
-          <line class="ln" x1="360" y1="350" x2="360" y2="372"/><rect class="br" x="352" y="372" width="16" height="16"/><line class="ln" x1="360" y1="388" x2="360" y2="404"/>
-          <path class="eq" d="M340 404 H380 L360 440 Z"/>
-          <text class="lbl" x="360" y="466" text-anchor="middle">MALLA</text>
-        </g></a>
-        <!-- cargas barra derecha -->
-        <a href="#junta" class="fd"><g>
-          <rect class="hit" x="560" y="350" width="170" height="120"/>
-          <line class="ln" x1="640" y1="350" x2="640" y2="372"/><rect class="br" x="632" y="372" width="16" height="16"/><line class="ln" x1="640" y1="388" x2="640" y2="400"/>
-          <circle class="eq" cx="640" cy="424" r="24"/><text class="m" x="640" y="432" text-anchor="middle">M</text>
-          <text class="lbl" x="640" y="466" text-anchor="middle">JUNTA</text>
-        </g></a>
-        <a id="sld-wa" href="#contacto" class="fd" target="_blank" rel="noopener"><g>
-          <rect class="hit" x="770" y="350" width="170" height="120"/>
-          <line class="ln" x1="860" y1="350" x2="860" y2="372"/><rect class="br" x="852" y="372" width="16" height="16"/><line class="ln" x1="860" y1="388" x2="860" y2="400"/>
-          <path class="eq" d="M860 400 c18 0 18 10 0 10 c18 0 18 10 0 10 c18 0 18 10 0 10 M860 430 V440 M848 440 H872"/>
-          <text class="lbl" x="860" y="466" text-anchor="middle">WHATSAPP</text>
-        </g></a>
-      </svg>
+      <svg class="tower" viewBox="0 0 800 650" role="img" aria-label="Torre de transmisión: cada aislador lleva a una sección del sitio">
+<g class="body"><line class="st thin" x1="385" y1="70" x2="415" y2="70"/>
+<line class="st" x1="385" y1="70" x2="384" y2="120"/>
+<line class="st" x1="415" y1="70" x2="416" y2="120"/>
+<line class="st thin" x1="385" y1="70" x2="416" y2="120"/>
+<line class="st thin" x1="415" y1="70" x2="384" y2="120"/>
+<line class="st thin" x1="384" y1="120" x2="416" y2="120"/>
+<line class="st" x1="384" y1="120" x2="382" y2="165"/>
+<line class="st" x1="416" y1="120" x2="418" y2="165"/>
+<line class="st thin" x1="384" y1="120" x2="418" y2="165"/>
+<line class="st thin" x1="416" y1="120" x2="382" y2="165"/>
+<line class="st thin" x1="382" y1="165" x2="418" y2="165"/>
+<line class="st" x1="382" y1="165" x2="381" y2="210"/>
+<line class="st" x1="418" y1="165" x2="419" y2="210"/>
+<line class="st thin" x1="382" y1="165" x2="419" y2="210"/>
+<line class="st thin" x1="418" y1="165" x2="381" y2="210"/>
+<line class="st thin" x1="381" y1="210" x2="419" y2="210"/>
+<line class="st" x1="381" y1="210" x2="380" y2="255"/>
+<line class="st" x1="419" y1="210" x2="420" y2="255"/>
+<line class="st thin" x1="381" y1="210" x2="420" y2="255"/>
+<line class="st thin" x1="419" y1="210" x2="380" y2="255"/>
+<line class="st thin" x1="380" y1="255" x2="420" y2="255"/>
+<line class="st" x1="380" y1="255" x2="379" y2="300"/>
+<line class="st" x1="420" y1="255" x2="421" y2="300"/>
+<line class="st thin" x1="380" y1="255" x2="421" y2="300"/>
+<line class="st thin" x1="420" y1="255" x2="379" y2="300"/>
+<line class="st thin" x1="379" y1="300" x2="421" y2="300"/>
+<line class="st" x1="379" y1="300" x2="378" y2="330"/>
+<line class="st" x1="421" y1="300" x2="422" y2="330"/>
+<line class="st thin" x1="379" y1="300" x2="422" y2="330"/>
+<line class="st thin" x1="421" y1="300" x2="378" y2="330"/>
+<line class="st thin" x1="378" y1="330" x2="422" y2="330"/>
+<line class="st" x1="378" y1="330" x2="368" y2="380"/>
+<line class="st" x1="422" y1="330" x2="432" y2="380"/>
+<line class="st thin" x1="378" y1="330" x2="432" y2="380"/>
+<line class="st thin" x1="422" y1="330" x2="368" y2="380"/>
+<line class="st thin" x1="368" y1="380" x2="432" y2="380"/>
+<line class="st" x1="368" y1="380" x2="357" y2="430"/>
+<line class="st" x1="432" y1="380" x2="443" y2="430"/>
+<line class="st thin" x1="368" y1="380" x2="443" y2="430"/>
+<line class="st thin" x1="432" y1="380" x2="357" y2="430"/>
+<line class="st thin" x1="357" y1="430" x2="443" y2="430"/>
+<line class="st" x1="357" y1="430" x2="347" y2="480"/>
+<line class="st" x1="443" y1="430" x2="453" y2="480"/>
+<line class="st thin" x1="357" y1="430" x2="453" y2="480"/>
+<line class="st thin" x1="443" y1="430" x2="347" y2="480"/>
+<line class="st thin" x1="347" y1="480" x2="453" y2="480"/>
+<line class="st" x1="347" y1="480" x2="334" y2="540"/>
+<line class="st" x1="453" y1="480" x2="466" y2="540"/>
+<line class="st thin" x1="347" y1="480" x2="466" y2="540"/>
+<line class="st thin" x1="453" y1="480" x2="334" y2="540"/>
+<line class="st thin" x1="334" y1="540" x2="466" y2="540"/>
+<line class="st" x1="334" y1="540" x2="322" y2="600"/>
+<line class="st" x1="466" y1="540" x2="478" y2="600"/>
+<line class="st thin" x1="334" y1="540" x2="478" y2="600"/>
+<line class="st thin" x1="466" y1="540" x2="322" y2="600"/>
+<line class="st thin" x1="322" y1="600" x2="478" y2="600"/>
+<line class="st" x1="385" y1="70" x2="400" y2="32"/>
+<line class="st" x1="415" y1="70" x2="400" y2="32"/>
+<line class="st" x1="400" y1="32" x2="400" y2="22"/>
+<line class="st" x1="384" y1="120" x2="200" y2="120"/>
+<line class="st" x1="383" y1="150" x2="200" y2="120"/>
+<line class="st thin" x1="338" y1="120" x2="338" y2="142"/>
+<line class="st thin" x1="338" y1="142" x2="292" y2="120"/>
+<line class="st thin" x1="292" y1="120" x2="292" y2="135"/>
+<line class="st thin" x1="292" y1="135" x2="246" y2="120"/>
+<line class="st thin" x1="246" y1="120" x2="246" y2="128"/>
+<line class="st thin" x1="246" y1="128" x2="200" y2="120"/>
+<line class="st" x1="416" y1="120" x2="600" y2="120"/>
+<line class="st" x1="417" y1="150" x2="600" y2="120"/>
+<line class="st thin" x1="462" y1="120" x2="462" y2="142"/>
+<line class="st thin" x1="462" y1="142" x2="508" y2="120"/>
+<line class="st thin" x1="508" y1="120" x2="508" y2="135"/>
+<line class="st thin" x1="508" y1="135" x2="554" y2="120"/>
+<line class="st thin" x1="554" y1="120" x2="554" y2="128"/>
+<line class="st thin" x1="554" y1="128" x2="600" y2="120"/>
+<line class="st" x1="381" y1="210" x2="150" y2="210"/>
+<line class="st" x1="380" y1="240" x2="150" y2="210"/>
+<line class="st thin" x1="323" y1="210" x2="323" y2="232"/>
+<line class="st thin" x1="323" y1="232" x2="266" y2="210"/>
+<line class="st thin" x1="266" y1="210" x2="266" y2="225"/>
+<line class="st thin" x1="266" y1="225" x2="208" y2="210"/>
+<line class="st thin" x1="208" y1="210" x2="208" y2="218"/>
+<line class="st thin" x1="208" y1="218" x2="150" y2="210"/>
+<line class="st" x1="419" y1="210" x2="650" y2="210"/>
+<line class="st" x1="420" y1="240" x2="650" y2="210"/>
+<line class="st thin" x1="477" y1="210" x2="477" y2="232"/>
+<line class="st thin" x1="477" y1="232" x2="534" y2="210"/>
+<line class="st thin" x1="534" y1="210" x2="534" y2="225"/>
+<line class="st thin" x1="534" y1="225" x2="592" y2="210"/>
+<line class="st thin" x1="592" y1="210" x2="592" y2="218"/>
+<line class="st thin" x1="592" y1="218" x2="650" y2="210"/>
+<line class="st" x1="379" y1="300" x2="185" y2="300"/>
+<line class="st" x1="378" y1="330" x2="185" y2="300"/>
+<line class="st thin" x1="330" y1="300" x2="330" y2="322"/>
+<line class="st thin" x1="330" y1="322" x2="282" y2="300"/>
+<line class="st thin" x1="282" y1="300" x2="282" y2="315"/>
+<line class="st thin" x1="282" y1="315" x2="233" y2="300"/>
+<line class="st thin" x1="233" y1="300" x2="233" y2="308"/>
+<line class="st thin" x1="233" y1="308" x2="185" y2="300"/>
+<line class="st" x1="421" y1="300" x2="615" y2="300"/>
+<line class="st" x1="422" y1="330" x2="615" y2="300"/>
+<line class="st thin" x1="470" y1="300" x2="470" y2="322"/>
+<line class="st thin" x1="470" y1="322" x2="518" y2="300"/>
+<line class="st thin" x1="518" y1="300" x2="518" y2="315"/>
+<line class="st thin" x1="518" y1="315" x2="567" y2="300"/>
+<line class="st thin" x1="567" y1="300" x2="567" y2="308"/>
+<line class="st thin" x1="567" y1="308" x2="615" y2="300"/></g>
+<line class="lead" x1="400" y1="22" x2="460" y2="22"/><circle class="clamp" cx="400" cy="22" r="3"/>
+<text class="sub" x="466" y="26">cable de guarda · CCIESAM 1982</text>
+<a href="#eventos" class="fd" aria-label="Eventos"><g>
+<rect class="hit" x="188" y="76" width="212" height="96"/>
+<path class="cond" d="M200 166 Q100 206 0 188"/><line class="ins" x1="200" y1="120" x2="200" y2="126"/><ellipse class="ins" cx="200" cy="128" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="135" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="142" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="149" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="156" rx="7" ry="2.4"/><line class="ins" x1="200" y1="162" x2="200" y2="166"/><circle class="clamp" cx="200" cy="166" r="3.5"/>
+<text class="sub" x="206" y="92" text-anchor="start">charlas y visitas</text><text class="lbl" x="206" y="112" text-anchor="start">EVENTOS</text>
+</g></a><a href="#malla" class="fd" aria-label="Malla"><g>
+<rect class="hit" x="400" y="76" width="212" height="96"/>
+<path class="cond" d="M600 166 Q700 206 800 188"/><line class="ins" x1="600" y1="120" x2="600" y2="126"/><ellipse class="ins" cx="600" cy="128" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="135" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="142" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="149" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="156" rx="7" ry="2.4"/><line class="ins" x1="600" y1="162" x2="600" y2="166"/><circle class="clamp" cx="600" cy="166" r="3.5"/>
+<text class="sub" x="594" y="92" text-anchor="end">prerrequisitos</text><text class="lbl" x="594" y="112" text-anchor="end">MALLA</text>
+</g></a><a href="#materiales" class="fd" aria-label="Materiales"><g>
+<rect class="hit" x="138" y="166" width="262" height="96"/>
+<path class="cond" d="M150 256 Q75 296 0 278"/><line class="ins" x1="150" y1="210" x2="150" y2="216"/><ellipse class="ins" cx="150" cy="218" rx="7" ry="2.4"/><ellipse class="ins" cx="150" cy="225" rx="7" ry="2.4"/><ellipse class="ins" cx="150" cy="232" rx="7" ry="2.4"/><ellipse class="ins" cx="150" cy="239" rx="7" ry="2.4"/><ellipse class="ins" cx="150" cy="246" rx="7" ry="2.4"/><line class="ins" x1="150" y1="252" x2="150" y2="256"/><circle class="clamp" cx="150" cy="256" r="3.5"/>
+<text class="sub" x="156" y="182" text-anchor="start">49 obligatorios</text><text class="lbl" x="156" y="202" text-anchor="start">MATERIALES</text>
+</g></a><a href="#cursos" class="fd" aria-label="Cursos De Carrera"><g>
+<rect class="hit" x="400" y="166" width="262" height="96"/>
+<path class="cond" d="M650 256 Q725 296 800 278"/><line class="ins" x1="650" y1="210" x2="650" y2="216"/><ellipse class="ins" cx="650" cy="218" rx="7" ry="2.4"/><ellipse class="ins" cx="650" cy="225" rx="7" ry="2.4"/><ellipse class="ins" cx="650" cy="232" rx="7" ry="2.4"/><ellipse class="ins" cx="650" cy="239" rx="7" ry="2.4"/><ellipse class="ins" cx="650" cy="246" rx="7" ry="2.4"/><line class="ins" x1="650" y1="252" x2="650" y2="256"/><circle class="clamp" cx="650" cy="256" r="3.5"/>
+<text class="sub" x="644" y="182" text-anchor="end">63 electivos</text><text class="lbl" x="644" y="202" text-anchor="end">CURSOS DE CARRERA</text>
+</g></a><a href="#junta" class="fd" aria-label="Junta"><g>
+<rect class="hit" x="173" y="256" width="227" height="96"/>
+<path class="cond" d="M185 346 Q92 386 0 368"/><line class="ins" x1="185" y1="300" x2="185" y2="306"/><ellipse class="ins" cx="185" cy="308" rx="7" ry="2.4"/><ellipse class="ins" cx="185" cy="315" rx="7" ry="2.4"/><ellipse class="ins" cx="185" cy="322" rx="7" ry="2.4"/><ellipse class="ins" cx="185" cy="329" rx="7" ry="2.4"/><ellipse class="ins" cx="185" cy="336" rx="7" ry="2.4"/><line class="ins" x1="185" y1="342" x2="185" y2="346"/><circle class="clamp" cx="185" cy="346" r="3.5"/>
+<text class="sub" x="191" y="272" text-anchor="start">directiva 2026-2027</text><text class="lbl" x="191" y="292" text-anchor="start">JUNTA</text>
+</g></a><a href="plan.html" class="fd" aria-label="Plan De Estudios"><g>
+<rect class="hit" x="400" y="256" width="227" height="96"/>
+<path class="cond" d="M615 346 Q708 386 800 368"/><line class="ins" x1="615" y1="300" x2="615" y2="306"/><ellipse class="ins" cx="615" cy="308" rx="7" ry="2.4"/><ellipse class="ins" cx="615" cy="315" rx="7" ry="2.4"/><ellipse class="ins" cx="615" cy="322" rx="7" ry="2.4"/><ellipse class="ins" cx="615" cy="329" rx="7" ry="2.4"/><ellipse class="ins" cx="615" cy="336" rx="7" ry="2.4"/><line class="ins" x1="615" y1="342" x2="615" y2="346"/><circle class="clamp" cx="615" cy="346" r="3.5"/>
+<text class="sub" x="609" y="272" text-anchor="end">guía del plan 2018-II</text><text class="lbl" x="609" y="292" text-anchor="end">PLAN DE ESTUDIOS</text>
+</g></a>
+<line class="gnd" x1="250" y1="600" x2="550" y2="600"/>
+<g class="hatch"><line x1="260" y1="600" x2="252" y2="610"/><line x1="274" y1="600" x2="266" y2="610"/><line x1="288" y1="600" x2="280" y2="610"/><line x1="302" y1="600" x2="294" y2="610"/><line x1="316" y1="600" x2="308" y2="610"/><line x1="330" y1="600" x2="322" y2="610"/><line x1="344" y1="600" x2="336" y2="610"/><line x1="358" y1="600" x2="350" y2="610"/><line x1="372" y1="600" x2="364" y2="610"/><line x1="386" y1="600" x2="378" y2="610"/><line x1="400" y1="600" x2="392" y2="610"/><line x1="414" y1="600" x2="406" y2="610"/><line x1="428" y1="600" x2="420" y2="610"/><line x1="442" y1="600" x2="434" y2="610"/><line x1="456" y1="600" x2="448" y2="610"/><line x1="470" y1="600" x2="462" y2="610"/><line x1="484" y1="600" x2="476" y2="610"/><line x1="498" y1="600" x2="490" y2="610"/><line x1="512" y1="600" x2="504" y2="610"/><line x1="526" y1="600" x2="518" y2="610"/><line x1="540" y1="600" x2="532" y2="610"/></g>
+<a href="#contacto" class="fd" aria-label="Contacto"><g><rect class="hit" x="200" y="596" width="150" height="54"/><text class="lbl sm" x="322" y="636" text-anchor="end">CONTACTO</text></g></a>
+<a id="sld-wa" href="#contacto" class="fd" target="_blank" rel="noopener" aria-label="Canal de WhatsApp"><g><rect class="hit" x="450" y="596" width="170" height="54"/><text class="lbl sm" x="478" y="636">WHATSAPP</text></g></a>
+<line class="dim" x1="250" y1="360" x2="250" y2="600"/><path class="dim" d="M244 370 250 360 256 370M244 590 250 600 256 590"/><text class="sub" transform="rotate(-90 240 480)" x="240" y="480" text-anchor="middle">h = 42,0 m</text>
+</svg>
       <div class="sld-list">
-        <a href="#eventos">Eventos</a><a href="#materiales">Materiales</a><a href="#cursos">Cursos</a><a href="#malla">Malla</a><a href="#junta">Junta</a><a href="#contacto">Contacto</a>
+        <a href="#eventos">Eventos</a><a href="#materiales">Materiales</a><a href="#cursos">Cursos de carrera</a><a href="#malla">Malla</a><a href="#junta">Junta</a><a href="plan.html">Plan de estudios</a><a href="#contacto">Contacto</a>
       </div>
     </div>
   </section>
 
   <section id="eventos" class="sec dark">
-    <div class="head"><p class="tag">Generador · eventos</p><h2>Próximos eventos</h2></div>
+    <div class="head"><p class="tag">Aislador A1 · eventos</p><h2>Próximos eventos</h2></div>
     <div id="ev-next" class="cards"></div>
     <details class="old"><summary>Eventos anteriores</summary><div id="ev-past" class="cards"></div></details>
   </section>
 
   <section id="materiales" class="sec">
-    <div class="head"><p class="tag">Generador · materiales</p><h2>Materiales de estudio</h2>
+    <div class="head"><p class="tag">Aislador A3 · materiales</p><h2>Materiales de estudio</h2>
       <p class="lead">Los 49 cursos obligatorios, ciclo por ciclo. Cada curso tiene una descripción corta y un botón para ver sus archivos: libros, exámenes pasados y laboratorios compartidos por compañeros.</p></div>
     <div id="mat-f" class="filters"></div>
     <div id="mat"></div>
@@ -125,7 +204,7 @@
   </section>
 
   <section id="cursos" class="sec soft">
-    <div class="head"><p class="tag">Motor · cursos de carrera</p><h2>Cursos de carrera (electivos)</h2>
+    <div class="head"><p class="tag">Aislador B3 · cursos de carrera</p><h2>Cursos de carrera (electivos)</h2>
       <p class="lead">Los 63 cursos electivos del Plan 2018-II agrupados por área. Necesitas 39 créditos electivos para egresar: elige el área que más te interese y revisa sus prerrequisitos.</p>
       <p style="margin:18px 0 0"><a class="btn ghost" href="plan.html" style="color:var(--navy)">Ver la guía del plan de estudios</a></p></div>
     <div id="cr-f" class="filters"></div>
@@ -133,7 +212,7 @@
   </section>
 
   <section id="malla" class="sec">
-    <div class="head"><p class="tag">Carga · malla curricular</p><h2>Malla curricular interactiva</h2>
+    <div class="head"><p class="tag">Aislador B1 · malla curricular</p><h2>Malla curricular interactiva</h2>
       <p class="lead">Plan de Estudios 2018-2, Ingeniería Eléctrica (L1). Toca un curso para ver lo que necesitas antes y lo que te habilita.</p></div>
     <div class="stats"><div><b>10</b><span>ciclos</span></div><div><b>49</b><span>cursos obligatorios · 167 créditos</span></div><div><b>208</b><span>créditos para egresar</span></div></div>
     <div id="ml-f" class="filters"></div>
@@ -143,14 +222,14 @@
   </section>
 
   <section id="junta" class="sec soft">
-    <div class="head"><p class="tag">Motor · junta directiva</p><h2 id="j-title">Junta directiva</h2>
+    <div class="head"><p class="tag">Aislador A5 · junta directiva</p><h2 id="j-title">Junta directiva</h2>
       <p class="lead">Somos estudiantes como tú. Si tienes dudas, ideas o ganas de sumarte, búscanos.</p></div>
     <div id="jt" class="team top"></div>
     <div id="jr" class="team"></div>
   </section>
 
   <section id="contacto" class="sec dark">
-    <div class="head"><p class="tag">Banco de capacitores · contacto</p><h2>Síguenos y escríbenos</h2></div>
+    <div class="head"><p class="tag">Puesta a tierra · contacto</p><h2>Síguenos y escríbenos</h2></div>
     <div id="soc" class="soc"></div>
     <p class="mail">Correo: <a id="mail" href="mailto:cciesam.fiee@uni.edu.pe">cciesam.fiee@uni.edu.pe</a></p>
   </section>
@@ -160,6 +239,6 @@
   <p>CCIESAM — Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo · FIEE · Universidad Nacional de Ingeniería, Lima, Perú.</p>
 </footer>
 
-<script src="js/script.js?v=6"></script>
+<script src="js/script.js?v=7"></script>
 </body>
 </html>
