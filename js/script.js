@@ -163,25 +163,6 @@ function irElectivos() {
 }
 addEventListener('hashchange', () => { if (location.hash === '#electivos') irElectivos(); });
 
-/* ---------- Malla interactiva ---------- */
-let mlArea = '', sel = '';
-const cadena = (code, map) => { const s = new Set(), st = [...(map[code] || [])]; while (st.length) { const x = st.pop(); if (!s.has(x)) { s.add(x); st.push(...(map[x] || [])); } } return s; };
-function renderMalla() {
-  $('#ml-f').innerHTML = `<button class="chip" data-m="" aria-pressed="${!mlArea}">Todas las áreas</button>` +
-    Object.entries(AREAS).map(([k, [n, c]]) => `<button class="chip" data-m="${k}" aria-pressed="${mlArea === k}"><i style="background:${c}"></i>${n}</button>`).join('');
-  const pre = sel ? cadena(sel, PRE) : new Set(), post = sel ? cadena(sel, POST) : new Set();
-  $('#grid').innerHTML = ORD.map((_, i) => {
-    const n = i + 1, cs = MALLA.filter((c) => c.ciclo === n);
-    return `<div class="col"><h4>Ciclo ${n}<small>${cs.reduce((s, c) => s + c.creditos, 0)} créditos</small></h4>${cs.map((c) =>
-      `<button class="cc${c.codigo === sel ? ' on' : ''}${pre.has(c.codigo) ? ' pre' : ''}${post.has(c.codigo) ? ' post' : ''}${mlArea && c.area !== mlArea && !sel ? ' dim' : ''}" data-c="${c.codigo}" style="--c:${AREAS[c.area][1]}">${esc(c.nombre)}<em>${c.codigo} · ${c.creditos} cr</em></button>`).join('')}</div>`;
-  }).join('');
-  $('#mall').classList.toggle('sel', !!sel);
-  if (sel) {
-    const c = BY[sel];
-    $('#info').innerHTML = `<b>${esc(c.nombre)}</b> · ${c.codigo} · ${c.ciclo}.º ciclo · ${c.creditos} créditos<br><span class="meta">${c.requisitos.length ? 'Requiere: ' + c.requisitos.map((r) => esc(BY[r].nombre)).join(', ') : 'Sin prerrequisitos'} · ${post.size ? `Habilita ${post.size} curso${post.size > 1 ? 's' : ''} en cadena` : 'No es requisito de otros cursos obligatorios'}</span>`;
-  } else $('#info').textContent = 'Toca cualquier curso de la malla.';
-}
-
 /* ---------- Junta ---------- */
 function renderJunta() {
   const card = (p) => {
@@ -225,8 +206,6 @@ document.addEventListener('click', (e) => {
   if (!b) return;
   if (b.dataset.mc !== undefined) { matCiclo = b.dataset.mc === 'E' ? 'E' : +b.dataset.mc; renderMateriales(); }
   else if (b.dataset.a !== undefined) { crArea = b.dataset.a; renderElectivos(); }
-  else if (b.dataset.m !== undefined) { mlArea = b.dataset.m; sel = ''; renderMalla(); }
-  else if (b.dataset.c) { sel = sel === b.dataset.c ? '' : b.dataset.c; renderMalla(); }
 });
 const spy = new IntersectionObserver((es) => es.forEach((en) => {
   if (en.isIntersecting) document.querySelectorAll('#nav a').forEach((a) => a.classList.toggle('on', a.getAttribute('href') === '#' + en.target.id));
@@ -243,7 +222,7 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
     BY = Object.fromEntries(MALLA.map((c) => [c.codigo, c]));
     PRE = Object.fromEntries(MALLA.map((c) => [c.codigo, c.requisitos]));
     POST = {}; MALLA.forEach((c) => c.requisitos.forEach((r) => (POST[r] = POST[r] || []).push(c.codigo)));
-    renderConfig(); renderEventos(); renderMateriales(); renderMalla(); renderJunta();
+    renderConfig(); renderEventos(); renderMateriales(); renderJunta();
     if (location.hash === '#electivos') irElectivos();
   });
 })();
