@@ -98,11 +98,14 @@ function cursoCard(c, col, sub, linkFallback) {
 }
 
 /* ---------- Materiales: cursos obligatorios por ciclo ---------- */
-let matCiclo = 1;
+let matCiclo = 1, crArea = 'SP';
 function renderMateriales() {
   const by = Object.fromEntries((D.materiales || []).map((m) => [+m.ciclo, m]));
   $('#mat-f').innerHTML = ORD.map((_, i) => `<button class="chip" data-mc="${i + 1}" aria-pressed="${matCiclo === i + 1}">Ciclo ${i + 1}</button>`).join('') +
-    `<button class="chip" data-mc="0" aria-pressed="${!matCiclo}">Todos</button>`;
+    `<button class="chip chip-e" data-mc="E" aria-pressed="${matCiclo === 'E'}">Electivos</button>` +
+    `<button class="chip" data-mc="0" aria-pressed="${matCiclo === 0}">Todos</button>`;
+  $('#cr-f').hidden = matCiclo !== 'E';
+  if (matCiclo === 'E') { renderElectivos(); return; }
   $('#mat').innerHTML = ORD.map((o, i) => {
     const n = i + 1;
     if (matCiclo && matCiclo !== n) return '';
@@ -110,22 +113,31 @@ function renderMateriales() {
     return `<div class="mat-c"><div class="mat-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>
       ${fl ? `<a class="btn ghost" href="${esc(fl)}"${ext(fl)}>Carpeta completa del ciclo</a>` : ''}</div>
       <div class="mcs">${cs.map((c) => cursoCard(c, AREAS[c.area][1], '', fl)).join('')}</div></div>`;
-  }).join('');
+  }).join('') + (matCiclo === 0 ? electivosHTML('') : '');
 }
 
-/* ---------- Cursos de carrera: electivos por área ---------- */
-let crArea = 'SP';
-function renderCursos() {
+/* Electivos (antes "Cursos de carrera"): dentro de Materiales */
+function electivosHTML(area) {
   const E = D.electivos || [];
-  $('#cr-f').innerHTML = Object.entries(GRUPOS).map(([k, [n, c]]) => `<button class="chip" data-a="${k}" aria-pressed="${crArea === k}"><i style="background:${c}"></i>${n}</button>`).join('') +
-    `<button class="chip" data-a="" aria-pressed="${!crArea}">Todas</button>`;
-  $('#cr').innerHTML = Object.entries(GRUPOS).map(([k, [n, col]]) => {
-    if (crArea && crArea !== k) return '';
-    const cs = E.filter((c) => c.grupo === k);
-    return `<div class="mat-c"><div class="mat-h"><div><h3>${n}</h3><span>${cs.length} cursos electivos</span></div></div>
-      <div class="mcs">${cs.map((c) => cursoCard(c, col, '')).join('')}</div></div>`;
-  }).join('');
+  return `<div class="mat-c elec-intro"><div class="mat-h"><div><h3>Cursos electivos</h3><span>63 cursos · necesitas 39 créditos electivos para egresar</span></div><a class="btn ghost" href="plan.html">Guía del plan de estudios</a></div></div>` +
+    Object.entries(GRUPOS).map(([k, [n, col]]) => {
+      if (area && area !== k) return '';
+      const cs = E.filter((c) => c.grupo === k);
+      return `<div class="mat-c"><div class="mat-h"><div><h3>${n}</h3><span>${cs.length} cursos electivos</span></div></div>
+        <div class="mcs">${cs.map((c) => cursoCard(c, col, '')).join('')}</div></div>`;
+    }).join('');
 }
+function renderElectivos() {
+  $('#cr-f').innerHTML = Object.entries(GRUPOS).map(([k, [n, c]]) => `<button class="chip" data-a="${k}" aria-pressed="${crArea === k}"><i style="background:${c}"></i>${n}</button>`).join('') +
+    `<button class="chip" data-a="" aria-pressed="${!crArea}">Todas las áreas</button>`;
+  $('#mat').innerHTML = electivosHTML(crArea);
+}
+function renderCursos() {}
+function irElectivos() {
+  matCiclo = 'E'; renderMateriales();
+  document.getElementById('materiales').scrollIntoView();
+}
+addEventListener('hashchange', () => { if (location.hash === '#electivos') irElectivos(); });
 
 /* ---------- Malla interactiva ---------- */
 let mlArea = '', sel = '';
@@ -187,8 +199,8 @@ document.querySelectorAll('#nav a').forEach((a) => a.addEventListener('click', (
 document.addEventListener('click', (e) => {
   const b = e.target.closest('[data-a],[data-m],[data-c],[data-mc]');
   if (!b) return;
-  if (b.dataset.mc !== undefined) { matCiclo = +b.dataset.mc; renderMateriales(); }
-  else if (b.dataset.a !== undefined) { crArea = b.dataset.a; renderCursos(); }
+  if (b.dataset.mc !== undefined) { matCiclo = b.dataset.mc === 'E' ? 'E' : +b.dataset.mc; renderMateriales(); }
+  else if (b.dataset.a !== undefined) { crArea = b.dataset.a; renderElectivos(); }
   else if (b.dataset.m !== undefined) { mlArea = b.dataset.m; sel = ''; renderMalla(); }
   else if (b.dataset.c) { sel = sel === b.dataset.c ? '' : b.dataset.c; renderMalla(); }
 });
@@ -207,6 +219,7 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
     BY = Object.fromEntries(MALLA.map((c) => [c.codigo, c]));
     PRE = Object.fromEntries(MALLA.map((c) => [c.codigo, c.requisitos]));
     POST = {}; MALLA.forEach((c) => c.requisitos.forEach((r) => (POST[r] = POST[r] || []).push(c.codigo)));
-    renderConfig(); renderEventos(); renderMateriales(); renderCursos(); renderMalla(); renderJunta();
+    renderConfig(); renderEventos(); renderMateriales(); renderMalla(); renderJunta();
+    if (location.hash === '#electivos') irElectivos();
   });
 })();
