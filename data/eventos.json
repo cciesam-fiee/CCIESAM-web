@@ -88,5 +88,15 @@
     "enlace": "https://meet.google.com/aiv-xsip-vyg",
     "boton": "Entrar a la reunión",
     "imagen": "fotos/evento-seminario-pc1-calculo-integral.jpg"
+  },
+  {
+    "fecha": "2026-10-27",
+    "hora": "4:30 p. m.",
+    "titulo": "Primer Concurso de Circuitos I · FIEE",
+    "lugar": "Presencial · Facultad de Ingeniería Eléctrica y Electrónica",
+    "descripcion": "¿Dominas Circuitos Eléctricos I? Pon a prueba tus conocimientos y compite con otros estudiantes de la FIEE.\n\nParticipación gratuita · solo 16 cupos · diplomas para el 1.er y 2.º lugar. Para estudiantes matriculados en la FIEE.\n\nTemario: leyes de Kirchhoff, mallas y nodos, superposición, Thévenin y Norton.\n\nInscripciones hasta el 23 de octubre.",
+    "enlace": "https://forms.gle/rue55CxnLSXSLjSLA",
+    "boton": "Inscribirme",
+    "imagen": "fotos/evento-concurso-circuitos.jpg"
   }
 ]
