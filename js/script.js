@@ -41,7 +41,7 @@ function newsCard(e, i) {
   const pub = parseFecha(e.publicado), ev = parseFecha(e.fecha);
   const tag = ev && ev >= hoy ? '<span class="badge">Próximo</span>' : '';
   return `<button class="nc" type="button" data-n="${i}" aria-label="Abrir: ${esc(e.titulo)}">
-    <span class="nc-im">${img(e.imagen, '', e.titulo)}</span>
+    <span class="code">COM-${String(NEWS.length - i).padStart(3, '0')}</span><span class="nc-im">${img(e.imagen, '', e.titulo)}</span>
     <span class="nc-bd">${tag}${pub ? `<span class="pubd">${esc(fmtCorta(pub))}</span>` : ''}<span class="nc-t">${esc(e.titulo)}</span></span></button>`;
 }
 function abrirNoticia(i) {
@@ -167,7 +167,7 @@ addEventListener('hashchange', () => { if (location.hash === '#electivos') irEle
 function renderJunta() {
   const card = (p) => {
     const ini = String(p.nombre || '').split(' ').map((w) => w[0]).slice(0, 2).join(''), l = url(p.linkedin);
-    return `<div class="pp"><div class="av">${img(p.foto, p.nombre, ini)}</div><div class="rl">${esc(p.cargo)}</div><div class="nm">${esc(p.nombre)}</div>${l ? `<a href="${esc(l)}"${ext(l)}>LinkedIn</a>` : ''}</div>`;
+    return `<div class="pp"><div class="av">${img(p.foto, p.nombre, ini)}</div><div class="rl">${esc(p.cargo)}</div><div class="nm">${esc(p.nombre)}</div><div class="np">N.º CC-26-${String(j.indexOf(p) + 1).padStart(2, '0')}</div>${l ? `<a href="${esc(l)}"${ext(l)}>LinkedIn</a>` : ''}</div>`;
   };
   const j = D.junta || [];
   $('#jt').innerHTML = j.slice(0, 4).map(card).join('');
@@ -234,4 +234,13 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
   if (!bar) return;
   const upd = () => { const h = document.documentElement; const p = h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight); bar.style.transform = `scaleX(${Math.min(1, p)})`; };
   addEventListener('scroll', upd, { passive: true }); upd();
+})();
+
+/* interruptor "subir": aparece al bajar */
+(() => {
+  const b = document.getElementById('brk');
+  if (!b) return;
+  const upd = () => { b.hidden = scrollY < 700; };
+  addEventListener('scroll', upd, { passive: true }); upd();
+  b.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
 })();
