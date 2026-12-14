@@ -9,8 +9,8 @@ Todo el contenido está en la carpeta **`data/`**. Para cambiar algo, abre el ar
 | Archivo | Qué contiene |
 |---|---|
 | `data/eventos.json` | Eventos y anuncios. `fecha` en formato `AAAA-MM-DD`. Los eventos pasados se marcan solos como "Realizado"; sin fecha se muestran como "Convocatoria abierta". |
-| `data/materiales.json` | Una entrada por ciclo con el enlace a su carpeta de Drive. |
-| `data/cursos.json` | Material opcional por curso: `codigo` (ej. `EE288`), `enlace`, `descripcion`, `imagen`. |
+| `data/cursos.json` | **Los 112 cursos** (49 obligatorios + 63 electivos): `codigo`, `descripcion` y `enlace`. Pega en `enlace` la carpeta de Drive del curso y su tarjeta mostrará el botón **Ver archivos**. Los obligatorios en Materiales, los electivos en Cursos de carrera. |
+| `data/materiales.json` | Carpeta de Drive de cada ciclo. Si un curso obligatorio aún no tiene `enlace` propio, su botón abre la carpeta del ciclo. |
 | `data/junta.json` | Junta directiva en orden: las 4 primeras personas salen arriba. |
 | `data/config.json` | Correo, redes sociales, texto de bienvenida, título de la junta y logo. |
 | `data/malla.json` | Malla curricular 2018-II (49 cursos obligatorios con prerrequisitos). |

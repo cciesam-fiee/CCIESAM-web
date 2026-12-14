@@ -32,7 +32,7 @@ const AREAS = {
 };
 const ORD = ['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto', 'Sexto', 'Séptimo', 'Octavo', 'Noveno', 'Décimo'];
 
-let D = {}, MALLA = [], BY = {}, PRE = {}, POST = {};
+let D = {}, MALLA = [], BY = {}, EBY = {}, PRE = {}, POST = {};
 
 /* ---------- Eventos: el estado sale de la fecha, nunca a mano ---------- */
 function evCard(e) {
@@ -54,32 +54,53 @@ function renderEventos() {
   $('#ev-past').innerHTML = past.map(evCard).join('') || '<div class="empty">Aún no hay eventos anteriores.</div>';
 }
 
-/* ---------- Materiales por ciclo ---------- */
+/* ---------- Tarjeta de curso (materiales y electivos) ---------- */
+const GRUPOS = {
+  SP: ['Sistemas de potencia y alta tensión', '#0b7a4a'], GE: ['Generación y energía', '#c77700'],
+  MQ: ['Máquinas y accionamientos', '#7b3fc4'], IN: ['Instalaciones y diseño eléctrico', '#d4402b'],
+  EC: ['Electrónica, control e ingeniería básica', '#1f5fd6'], CO: ['Computación y datos', '#0e9aa7'],
+  MG: ['Mercados, gestión y legislación', '#7a6a58'], AC: ['Prácticas, ayudantías y actividades', '#5b6b84'],
+};
+const INFO = () => Object.fromEntries((D.cursos || []).map((c) => [String(c.codigo || '').toUpperCase(), c]));
+function cursoCard(c, col, sub, linkFallback) {
+  const x = INFO()[c.codigo] || {}, l = url(x.enlace) || linkFallback || '';
+  const req = c.requisitos.length ? 'Requiere: ' + c.requisitos.map((r) => esc(BY[r]?.nombre || EBY[r]?.nombre || r)).join(', ') : 'Sin prerrequisitos';
+  return `<article class="mc" style="--c:${col}">
+    <div class="mc-top"><span class="code">${c.codigo}</span><span class="cr-p">${c.creditos} crédito${c.creditos > 1 ? 's' : ''}</span></div>
+    <h3>${esc(c.nombre)}</h3>
+    ${x.descripcion ? `<p class="mc-d">${esc(x.descripcion)}</p>` : ''}
+    <p class="meta">${sub ? sub + ' · ' : ''}${req}</p>
+    ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>${url(x.enlace) ? 'Ver archivos' : 'Ver archivos del ciclo'}</a>` : '<span class="na">Archivos en preparación · ¿tienes material? compártelo</span>'}
+  </article>`;
+}
+
+/* ---------- Materiales: cursos obligatorios por ciclo ---------- */
+let matCiclo = 1;
 function renderMateriales() {
   const by = Object.fromEntries((D.materiales || []).map((m) => [+m.ciclo, m]));
+  $('#mat-f').innerHTML = ORD.map((_, i) => `<button class="chip" data-mc="${i + 1}" aria-pressed="${matCiclo === i + 1}">Ciclo ${i + 1}</button>`).join('') +
+    `<button class="chip" data-mc="0" aria-pressed="${!matCiclo}">Todos</button>`;
   $('#mat').innerHTML = ORD.map((o, i) => {
-    const n = i + 1, m = by[n], l = url(m?.enlace), cs = MALLA.filter((c) => c.ciclo === n);
-    return `<div class="cy${l ? '' : ' soon'}"><div class="n">${n}.º</div><h3>${o} ciclo</h3>
-      ${m?.descripcion ? `<p>${esc(m.descripcion)}</p>` : `<ul>${cs.slice(0, 5).map((c) => `<li>${esc(c.nombre)}</li>`).join('')}</ul>`}
-      ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>Abrir carpeta en Drive</a>` : '<p><b>Próximamente.</b> ¿Tienes material de este ciclo? Compártelo.</p>'}</div>`;
+    const n = i + 1;
+    if (matCiclo && matCiclo !== n) return '';
+    const cs = MALLA.filter((c) => c.ciclo === n), fl = url(by[n]?.enlace);
+    return `<div class="mat-c"><div class="mat-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>
+      ${fl ? `<a class="btn ghost" href="${esc(fl)}"${ext(fl)}>Carpeta completa del ciclo</a>` : ''}</div>
+      <div class="mcs">${cs.map((c) => cursoCard(c, AREAS[c.area][1], '', fl)).join('')}</div></div>`;
   }).join('');
 }
 
-/* ---------- Cursos de carrera (ciclo 5 a 10) ---------- */
-let crArea = '';
+/* ---------- Cursos de carrera: electivos por área ---------- */
+let crArea = 'SP';
 function renderCursos() {
-  const extra = Object.fromEntries((D.cursos || []).map((c) => [String(c.codigo || '').toUpperCase(), c]));
-  const all = MALLA.filter((c) => c.ciclo >= 5);
-  $('#cr-f').innerHTML = `<button class="chip" data-a="" aria-pressed="${!crArea}">Todas</button>` +
-    [...new Set(all.map((c) => c.area))].map((a) => `<button class="chip" data-a="${a}" aria-pressed="${crArea === a}"><i style="background:${AREAS[a][1]}"></i>${AREAS[a][0]}</button>`).join('');
-  $('#cr').innerHTML = all.filter((c) => !crArea || c.area === crArea).map((c) => {
-    const x = extra[c.codigo] || {}, l = url(x.enlace);
-    return `<article class="cr"><div class="top" style="background:${AREAS[c.area][1]}">${url(x.imagen) ? img(x.imagen, '') : ''}<span>${c.codigo}</span></div>
-      <div class="bd"><h3>${esc(c.nombre)}</h3>
-      <p class="meta">${c.ciclo}.º ciclo · ${c.creditos} crédito${c.creditos > 1 ? 's' : ''} · ${AREAS[c.area][0]}</p>
-      <p class="meta">${c.requisitos.length ? 'Requiere: ' + c.requisitos.map((r) => esc(BY[r]?.nombre || r)).join(', ') : 'Sin prerrequisitos'}</p>
-      ${x.descripcion ? `<p class="meta" style="color:var(--ink)">${esc(x.descripcion)}</p>` : ''}
-      ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>Ver material</a>` : '<div class="na">Material en preparación</div>'}</div></article>`;
+  const E = D.electivos || [];
+  $('#cr-f').innerHTML = Object.entries(GRUPOS).map(([k, [n, c]]) => `<button class="chip" data-a="${k}" aria-pressed="${crArea === k}"><i style="background:${c}"></i>${n}</button>`).join('') +
+    `<button class="chip" data-a="" aria-pressed="${!crArea}">Todas</button>`;
+  $('#cr').innerHTML = Object.entries(GRUPOS).map(([k, [n, col]]) => {
+    if (crArea && crArea !== k) return '';
+    const cs = E.filter((c) => c.grupo === k);
+    return `<div class="mat-c"><div class="mat-h"><div><h3>${n}</h3><span>${cs.length} cursos electivos</span></div></div>
+      <div class="mcs">${cs.map((c) => cursoCard(c, col, '')).join('')}</div></div>`;
   }).join('');
 }
 
@@ -141,9 +162,10 @@ function renderConfig() {
 $('#menu').addEventListener('click', () => { const o = $('#nav').classList.toggle('open'); $('#menu').setAttribute('aria-expanded', o); });
 document.querySelectorAll('#nav a').forEach((a) => a.addEventListener('click', () => $('#nav').classList.remove('open')));
 document.addEventListener('click', (e) => {
-  const b = e.target.closest('[data-a],[data-m],[data-c]');
+  const b = e.target.closest('[data-a],[data-m],[data-c],[data-mc]');
   if (!b) return;
-  if (b.dataset.a !== undefined) { crArea = b.dataset.a; renderCursos(); }
+  if (b.dataset.mc !== undefined) { matCiclo = +b.dataset.mc; renderMateriales(); }
+  else if (b.dataset.a !== undefined) { crArea = b.dataset.a; renderCursos(); }
   else if (b.dataset.m !== undefined) { mlArea = b.dataset.m; sel = ''; renderMalla(); }
   else if (b.dataset.c) { sel = sel === b.dataset.c ? '' : b.dataset.c; renderMalla(); }
 });
@@ -154,9 +176,10 @@ document.querySelectorAll('main section[id]').forEach((s) => spy.observe(s));
 
 /* ---------- Carga de datos ---------- */
 const get = (f) => fetch('data/' + f, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
-Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json'].map(get))
-  .then(([config, eventos, materiales, cursos, junta, malla]) => {
-    D = { config: Array.isArray(config) ? {} : config, eventos, materiales, cursos, junta };
+Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json', 'electivos.json'].map(get))
+  .then(([config, eventos, materiales, cursos, junta, malla, electivos]) => {
+    D = { config: Array.isArray(config) ? {} : config, eventos, materiales, cursos, junta, electivos };
+    EBY = Object.fromEntries(electivos.map((c) => [c.codigo, c]));
     MALLA = malla;
     BY = Object.fromEntries(MALLA.map((c) => [c.codigo, c]));
     PRE = Object.fromEntries(MALLA.map((c) => [c.codigo, c.requisitos]));
