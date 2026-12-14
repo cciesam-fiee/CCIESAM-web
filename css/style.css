@@ -145,14 +145,16 @@ nav a:hover,nav a.on{color:#fff;background:#ffffff1c}
 
 /* junta */
 .team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,44%),1fr));gap:16px}
-.team.top{grid-template-columns:repeat(auto-fit,minmax(min(240px,44%),1fr));margin-bottom:16px}
+.team.top{grid-template-columns:repeat(auto-fit,minmax(min(220px,44%),1fr));margin-bottom:16px}
 .pp{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
-.av{width:112px;height:112px;border-radius:50%;background:linear-gradient(135deg,#16408a,#1f5fd6);color:#fff;display:grid;place-items:center;font:700 34px Outfit,sans-serif;overflow:hidden;margin-bottom:8px}
-.av img{width:100%;height:100%;object-fit:cover}
+.av{width:150px;aspect-ratio:3/4;height:auto;border-radius:16px;background:linear-gradient(135deg,#16408a,#1f5fd6);color:#fff;display:grid;place-items:center;font:700 34px Outfit,sans-serif;overflow:hidden;margin-bottom:8px}
+.av:has(img){background:#fff;box-shadow:0 0 0 1px var(--line)}
+.av img{width:100%;height:100%;object-fit:contain}
+.av:not(:has(img)){border-radius:50%;width:112px;aspect-ratio:1}
 .pp .rl{font:600 14px Outfit,sans-serif;color:var(--copper)}
 .pp .nm{font:600 18px Outfit,sans-serif}
 .pp a{font-size:14px;min-height:32px;display:inline-flex;align-items:center}
-@media(max-width:600px){.av{width:84px;height:84px;font-size:26px}.pp{padding:16px 10px}.pp .nm{font-size:16px}}
+@media(max-width:600px){.av{width:120px;font-size:26px}.pp{padding:16px 10px}.pp .nm{font-size:16px}}
 
 /* contacto */
 .soc{display:flex;gap:12px;flex-wrap:wrap}
