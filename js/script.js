@@ -109,7 +109,7 @@ function cursoCard(c, col, sub, linkFallback) {
   return `<article class="mc" style="--c:${col}">
     <div class="mc-top"><span class="code">${c.codigo}</span><span class="cr-p">${c.creditos} crédito${c.creditos > 1 ? 's' : ''}</span></div>
     <h3>${esc(c.nombre)}</h3>
-    ${EBY[c.codigo] ? `<div class="lns">${lineasDe(c).map((k) => `<span class="ln" style="--lc:${LINEAS[k][1]}" title="${LINEAS[k][0]}">${LINEAS[k][2]}</span>`).join('')}<span class="since">desde ${desde(c.codigo)}.º ciclo</span></div>` : ''}
+    ${EBY[c.codigo] ? `<div class="lns">${lineasDe(c).map((k) => `<span class="ln" style="--lc:${LINEAS[k][1]}" title="${LINEAS[k][0]}">${LINEAS[k][2]}</span>`).join('')}</div>` : ''}
     ${x.descripcion ? `<p class="mc-d">${esc(x.descripcion)}</p>` : ''}
     <p class="meta">${sub ? sub + ' · ' : ''}${req}</p>
     ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>${url(x.enlace) ? 'Ver archivos' : 'Ver archivos del ciclo'}</a>` : '<span class="na">Archivos en preparación · ¿tienes material? compártelo</span>'}
