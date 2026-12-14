@@ -159,5 +159,15 @@
     "enlace": "",
     "boton": "",
     "imagen": "fotos/evento-megachoco-2026.jpg"
+  },
+  {
+    "fecha": "2026-12-10",
+    "hora": "3:00 p. m. – 5:00 p. m.",
+    "titulo": "Ponencia · Funcionamiento del Mercado Eléctrico Peruano: operación, regulación y perspectivas",
+    "lugar": "Virtual · acceso libre",
+    "descripcion": "Ponencia reprogramada a cargo del Ing. José Hermoza, ingeniero electricista con más de 14 años en el sector energético, especializado en mercados eléctricos, regulación, operación del SEIN y modelos de optimización. Trabaja en la Dirección de Operaciones del COES y es docente.\n\nSe expondrán los fundamentos de los mercados eléctricos, el marco regulatorio y operativo, la jerarquía normativa, las particularidades del mercado peruano y las nuevas tendencias (RER, inercia sintética, BESS, entre otras).",
+    "enlace": "https://lnkd.in/eTd2WdBu",
+    "boton": "Entrar a la ponencia",
+    "imagen": "fotos/evento-ponencia-mercado-electrico.jpg"
   }
 ]
