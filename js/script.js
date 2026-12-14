@@ -37,7 +37,7 @@ let D = {}, MALLA = [], BY = {}, EBY = {}, PRE = {}, POST = {};
 /* ---------- Eventos: el estado sale de la fecha, nunca a mano ---------- */
 function evCard(e) {
   const d = parseFecha(e.fecha), past = d && d < hoy, l = url(e.enlace);
-  const badge = !d ? '<span class="badge">Convocatoria abierta</span>'
+  const badge = !d ? `<span class="badge">${e.tipo === 'anuncio' ? 'Anuncio' : 'Convocatoria abierta'}</span>`
     : past ? '<span class="badge done">Realizado</span>'
     : +d === +hoy ? '<span class="badge">Hoy</span>' : '<span class="badge">Próximo</span>';
   return `<article class="ev"><div class="im${url(e.imagen) ? '' : ' noimg'}">${img(e.imagen, e.titulo, e.titulo)}</div><div class="bd">${badge}

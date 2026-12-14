@@ -138,5 +138,16 @@
     "enlace": "https://forms.gle/cokS2yGg6QB3XnTg9",
     "boton": "Separar el mío",
     "imagen": "fotos/evento-merch-cciesam.jpg"
+  },
+  {
+    "fecha": "",
+    "tipo": "anuncio",
+    "hora": "",
+    "titulo": "Nuevo punto de acceso wifi en el centro",
+    "lugar": "Local del CCIESAM",
+    "descripcion": "Habilitamos un nuevo punto de acceso para mejorar la cobertura de internet en el centro. Ya hicimos las pruebas y la conexión está funcionando.\n\nRed: CCIESAM. Pide la contraseña en el centro o a cualquier miembro de la junta.",
+    "enlace": "",
+    "boton": "",
+    "imagen": "fotos/anuncio-wifi.jpg"
   }
 ]
