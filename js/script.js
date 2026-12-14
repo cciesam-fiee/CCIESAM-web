@@ -48,10 +48,19 @@ function abrirNoticia(i) {
   const e = NEWS[i]; if (!e) return;
   const pub = parseFecha(e.publicado), ev = parseFecha(e.fecha), l = url(e.enlace);
   $('#nz-img').innerHTML = url(e.imagen) ? `<img src="${esc(url(e.imagen))}" alt="${esc(e.titulo)}">` : '';
-  $('#nz-bd').innerHTML = `${pub ? `<div class="pubd">Publicado el ${esc(fmtCorta(pub))}</div>` : ''}<h3 id="nz-t">${esc(e.titulo)}</h3>
-    ${ev ? `<div class="dt">${ev >= hoy ? 'Fecha' : 'Fue el'}: ${esc(fmtFecha(ev))}${e.hora ? ' · ' + esc(e.hora) : ''}</div>` : ''}
-    ${e.lugar ? `<div class="pl">${esc(e.lugar)}</div>` : ''}<div class="ds">${esc(e.descripcion)}</div>
-    ${l && (!ev || ev >= hoy) ? `<a class="btn" href="${esc(l)}"${ext(l)}>${esc(e.boton || 'Más información')}</a>` : ''}`;
+  const tipo = ev ? (ev >= hoy ? 'Próximo evento' : 'Evento') : 'Comunicado';
+  const filas = [
+    ev ? ['Fecha', fmtFecha(ev)] : null,
+    e.hora ? ['Hora', e.hora] : null,
+    e.lugar ? ['Lugar', e.lugar] : null,
+  ].filter(Boolean);
+  const parrafos = String(e.descripcion || '').split(/\n{2,}/).map((p) => `<p>${esc(p).replace(/\n/g, '<br>')}</p>`).join('');
+  $('#nz-bd').innerHTML = `<div class="nz-top"><span class="nz-tipo">${tipo}</span>${pub ? `<span class="nz-pub">Publicado el ${esc(fmtCorta(pub))}</span>` : ''}</div>
+    <h3 id="nz-t">${esc(e.titulo)}</h3>
+    ${filas.length ? `<dl class="nz-ficha">${filas.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}</dl>` : ''}
+    <div class="nz-txt">${parrafos}</div>
+    ${l && (!ev || ev >= hoy) ? `<a class="nz-cta" href="${esc(l)}"${ext(l)}>${esc(e.boton || 'Más información')} <span aria-hidden="true">→</span></a>` : ''}
+    <div class="nz-pie"><span>CCIESAM · FIEE · UNI</span><span>desde 1982</span></div>`;
   const d = $('#nz'); try { d.showModal(); } catch (x) { d.setAttribute('open', ''); }
   $('#nz-bd').scrollTop = 0;
 }
