@@ -535,7 +535,7 @@ nav a{font-size:14px;font-weight:400}
 @media(max-width:900px){.mn{display:none}}
 /* código de comunicado en cada noticia */
 .nc{position:relative}
-.code{position:absolute;top:8px;right:8px;font:700 10px "B612 Mono",monospace;letter-spacing:1px;background:#0b1f38e6;color:var(--cyan);padding:3px 6px;border:1px solid #7fd3ff66;z-index:1}
+.nc .code{position:absolute;top:8px;right:8px;font:700 10px "B612 Mono",monospace;letter-spacing:1px;background:#0b1f38e6;color:var(--cyan);padding:3px 6px;border:1px solid #7fd3ff66;z-index:1}
 /* placa de características en la junta */
 .np{margin-top:6px;font:400 10px "B612 Mono",monospace;letter-spacing:1px;color:#56657a;border:1px solid #c9d3df;padding:3px 8px;background:repeating-linear-gradient(90deg,#f4f6f9 0 6px,#fff 6px 7px);position:relative}
 .np::before,.np::after{content:"";position:absolute;top:50%;width:4px;height:4px;margin-top:-2px;border-radius:50%;background:#9aa7b6}
@@ -580,3 +580,18 @@ html{scrollbar-color:#2f6fb8 #0b1f38}
 #nav a{position:relative}
 #nav a::after{content:"";position:absolute;left:50%;bottom:6px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--cyan);box-shadow:0 0 8px 2px #7fd3ffaa;opacity:0;transform:scale(.2);transition:.2s}
 #nav a:hover::after{opacity:1;transform:scale(1)}
+
+/* ===== Tanda 4 de detallitos ===== */
+.ball circle{fill:#fff;stroke:#c4561f;stroke-width:1}
+.ball path{fill:#ee7a1d}
+.led{display:inline-block;width:7px;height:7px;border-radius:50%;background:#46e08a;box-shadow:0 0 6px #46e08a;margin-left:8px;vertical-align:middle;animation:blink 2.4s ease-in-out infinite}
+@keyframes blink{50%{opacity:.35}}
+#clk{font-variant-numeric:tabular-nums}
+.mc{transition:transform .18s,box-shadow .18s}
+.mc:hover{transform:translateY(-3px);box-shadow:0 10px 24px #14365f1f,0 -2px 12px -2px var(--c)}
+.pq a{position:relative}
+.pq-i{position:absolute;right:14px;top:14px;width:30px;height:30px;fill:none;stroke:var(--qc);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.pq b{padding-right:36px}
+.pbtn{gap:10px}
+.pbtn .led{margin:0;background:#ff9f43;box-shadow:0 0 6px #ff9f43}
+@media(prefers-reduced-motion:reduce){.led{animation:none}}

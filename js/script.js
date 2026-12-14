@@ -251,3 +251,12 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
   addEventListener('scroll', upd, { passive: true }); upd();
   b.addEventListener('click', (e) => { e.preventDefault(); scrollTo({ top: 0, behavior: 'smooth' }); });
 })();
+
+/* reloj del cajetín (hora de Lima) */
+(() => {
+  const k = document.getElementById('clk');
+  if (!k) return;
+  const f = new Intl.DateTimeFormat('es-PE', { timeZone: 'America/Lima', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false });
+  const t = () => { k.textContent = f.format(new Date()); };
+  t(); setInterval(t, 1000);
+})();
