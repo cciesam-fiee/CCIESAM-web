@@ -10,6 +10,16 @@
     "imagen": "fotos/evento-sinelec-2026.jpg"
   },
   {
+    "fecha": "2026-09-30",
+    "hora": "",
+    "titulo": "SINELEC 2026 · Modalidades de participación",
+    "lugar": "Facultad de Ingeniería Eléctrica y Electrónica · UNI",
+    "descripcion": "Diferentes ideas, un mismo propósito: puedes postular tu proyecto en la modalidad que mejor se ajuste a tu trabajo.\n\n01 · Proyecto académico: trabajo originado en un curso, laboratorio o actividad académica, con un aporte adicional respecto de una entrega convencional.\n02 · Investigación aplicada: análisis, modelamiento, simulación, experimentación o validación orientados a resolver un problema de ingeniería.\n03 · Prototipo tecnológico: hardware, software, equipo o sistema funcional cuya operación pueda demostrarse con evidencia técnica.\n04 · Proyecto de impacto social: solución técnica segura y viable para una necesidad real de una comunidad, institución o población.\n\nInscripciones abiertas hasta el 30 de septiembre.",
+    "enlace": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=DQSIkWdsW0yxEjajBLZtrQAAAAAAAAAAAAZ__mMJemJURThLVlk0RThOSVJFVFlGT1JFTkI2TDI0VS4u",
+    "boton": "Postula aquí",
+    "imagen": "fotos/evento-sinelec-modalidades.jpg"
+  },
+  {
     "fecha": "2026-10-14",
     "hora": "7:00 p. m. – 9:00 p. m.",
     "titulo": "Seminario preparatorio PC2 · Álgebra Lineal",
