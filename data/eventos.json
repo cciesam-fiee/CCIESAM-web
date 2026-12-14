@@ -108,5 +108,15 @@
     "enlace": "https://meet.google.com/jop-vcyi-hkw",
     "boton": "Entrar a la reunión",
     "imagen": "fotos/evento-seminario-ep-algebra.jpg"
+  },
+  {
+    "fecha": "2026-10-31",
+    "hora": "",
+    "titulo": "Convocatoria · Grupo de investigación en líneas de transmisión e ingeniería de alta tensión",
+    "lugar": "CCIESAM · FIEE",
+    "descripcion": "Un nuevo grupo de investigación para estudiantes de Ingeniería Eléctrica desde el 8.º ciclo, con base en sistemas eléctricos de potencia, interés por investigar, aprendizaje autónomo y compromiso.\n\nLíneas: puesta a tierra en líneas y subestaciones; transitorios electromagnéticos (descargas atmosféricas y maniobras); modelado de líneas de transmisión; modelado eléctrico-térmico de cables hasta 500 kV; conductores HTLS para líneas aéreas; optimización del diseño, análisis y operación de líneas aéreas y subterráneas.\n\nTrabajo: taller inicial de 2 sesiones, equipos por línea, reuniones generales quincenales y proyectos orientados a artículos en congresos y revistas, que pueden ser el punto de partida de tu tesis.\n\nOrientación académica: Prof. Juan Pablo Bautista y M.Sc. Jesus E. Guevara Asorza.\n\nInscripciones hasta el 31 de octubre de 2026.",
+    "enlace": "https://forms.gle/2FJp8TpwZVKvCYDs9",
+    "boton": "Postula aquí",
+    "imagen": "fotos/evento-grupo-investigacion-at.jpg"
   }
 ]
