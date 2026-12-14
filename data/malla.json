@@ -68,7 +68,7 @@
   {
     "ciclo": 2,
     "codigo": "BMA09",
-    "nombre": "Algoritmos y Estructura de Datos I",
+    "nombre": "Algoritmos y Estructuras de Datos I",
     "creditos": 3,
     "requisitos": [
       "BIC01"
@@ -233,7 +233,7 @@
   {
     "ciclo": 4,
     "codigo": "BIE01",
-    "nombre": "Idioma Extranjero o Lengua Nativa (Intermedio)",
+    "nombre": "Idioma Extranjero o Lengua Nativa (nivel intermedio)",
     "creditos": 2,
     "requisitos": [],
     "area": "FG"

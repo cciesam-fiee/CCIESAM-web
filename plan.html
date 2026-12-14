@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plan de estudios 2018-II — CCIESAM · Ingeniería Eléctrica UNI</title>
+<meta name="description" content="Guía didáctica del Plan de Estudios 2018-II de Ingeniería Eléctrica (FIEE-UNI): cursos obligatorios por ciclo, cursos electivos por área, prerrequisitos, ciclo relativo y seguimiento de tu avance.">
+<meta property="og:title" content="Plan de estudios 2018-II · Ingeniería Eléctrica UNI">
+<meta property="og:description" content="Cursos obligatorios y electivos, prerrequisitos y ciclo relativo explicados paso a paso.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/plan.css?v=4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%230b2a5b'/%3E%3Cpath d='M22 6 11 22h8l-2 12 12-17h-8z' fill='%23e8542a'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<header class="hdr">
+  <a href="index.html" class="brand"><img id="logo" src="fotos/logo-cciesam.png" alt="" onerror="this.hidden=true"><span class="bolt" aria-hidden="true"></span>CCIESAM</a>
+  <button id="menu" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Navegación principal">
+    <a href="index.html#eventos">Eventos</a>
+    <a href="index.html#materiales">Materiales</a>
+    <a href="plan.html" class="on" aria-current="page">Plan de estudios</a>
+    <a href="index.html#malla">Malla</a>
+    <a href="index.html#junta">Junta directiva</a>
+    <a href="index.html#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <section class="p-hero">
+    <div class="p-in">
+      <p class="tag">Ingeniería Eléctrica (L1) · FIEE · UNI</p>
+      <h1>Plan de estudios 2018-II, explicado</h1>
+      <p class="lead">Todos los cursos de la carrera en un solo lugar: los obligatorios ciclo por ciclo, los electivos agrupados por área y lo que necesitas aprobar antes de cada uno. Toca cualquier curso para ver su ficha.</p>
+      <div class="p-nums">
+        <div><b>167</b><span>créditos obligatorios<br>49 cursos en 10 ciclos</span></div>
+        <div><b>39</b><span>créditos electivos<br>eliges entre <em id="n-elec" style="font-style:normal">63</em> cursos</span></div>
+        <div><b>2</b><span>créditos por otras<br>actividades</span></div>
+        <div class="tot"><b>208</b><span>créditos para<br>egresar</span></div>
+      </div>
+      <div class="bar" aria-hidden="true"><i style="flex:167;background:#6d9cff"></i><i style="flex:39;background:var(--copper)"></i><i style="flex:2;background:#ffd7b8"></i></div>
+    </div>
+  </section>
+
+  <div class="tabs-wrap">
+    <div class="tabs" role="tablist">
+      <a href="#como" role="tab" data-t="como">Cómo funciona</a>
+      <a href="#obligatorios" role="tab" data-t="obligatorios">Obligatorios</a>
+      <a href="#electivos" role="tab" data-t="electivos">Electivos</a>
+      <a href="#avance" role="tab" data-t="avance">Mi avance</a>
+    </div>
+    <label class="search"><span class="sr">Buscar curso</span><input id="q" type="search" placeholder="Buscar por nombre o código (ej. EE354, potencia)" autocomplete="off"></label>
+  </div>
+
+  <!-- COMO FUNCIONA -->
+  <section id="t-como" class="tab-panel">
+    <div class="p-in">
+      <h2>Cómo se completa la carrera</h2>
+      <div class="steps">
+        <div class="step"><span class="num">1</span><h3>Aprueba los 49 obligatorios</h3><p>Están ordenados en 10 ciclos y suman 167 créditos. Son iguales para todos: forman la base de ciencias, circuitos, máquinas y sistemas de potencia.</p></div>
+        <div class="step"><span class="num">2</span><h3>Elige 39 créditos electivos</h3><p>Tú decides cuáles. Puedes concentrarte en un área (por ejemplo, alta tensión o automatización) o combinar varias. Cada electivo tiene sus propios prerrequisitos.</p></div>
+        <div class="step"><span class="num">3</span><h3>Suma 2 créditos por otras actividades</h3><p>Con eso llegas a los 208 créditos que se necesitan para egresar. El plan incluye prácticas preprofesionales, ayudantías y actividades diversas; confirma con tu escuela cómo se reconocen.</p></div>
+      </div>
+
+      <div class="two">
+        <div>
+          <h2>Tu ciclo relativo</h2>
+          <p class="lead">No depende de cuántos años llevas, sino de cuántos créditos tienes aprobados. Este es el rango de cada ciclo:</p>
+          <div id="rel" class="rel"></div>
+        </div>
+        <div>
+          <h2>Cómo leer un prerrequisito</h2>
+          <p class="lead">Un curso solo se puede llevar cuando ya aprobaste todos sus prerrequisitos. Ejemplo:</p>
+          <div class="ex">
+            <div class="ex-c">Circuitos Eléctricos I<small>EE320 · 4.º ciclo</small></div>
+            <div class="ex-a">→</div>
+            <div class="ex-c on">Circuitos Eléctricos II<small>EE420 · 5.º ciclo</small></div>
+            <div class="ex-a">→</div>
+            <div class="ex-c">Máquinas Eléctricas I<small>EE288 · también pide EE522</small></div>
+          </div>
+          <p class="note">Por eso conviene no atrasar los cursos que abren cadenas largas. En la ficha de cada curso verás cuántos cursos habilita.</p>
+          <h3 class="mt">Cursos llave</h3>
+          <p class="lead">Los obligatorios que, si se desaprueban, retrasan más cursos:</p>
+          <div id="keys" class="keys"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OBLIGATORIOS -->
+  <section id="t-obligatorios" class="tab-panel" hidden>
+    <div class="p-in">
+      <h2>Cursos obligatorios por ciclo</h2>
+      <p class="lead">Elige un ciclo o mira todos. El color indica el área del curso.</p>
+      <div id="cyc-f" class="filters"></div>
+      <div id="obl"></div>
+    </div>
+  </section>
+
+  <!-- ELECTIVOS -->
+  <section id="t-electivos" class="tab-panel" hidden>
+    <div class="p-in">
+      <h2>Cursos electivos por área</h2>
+      <p class="lead">Necesitas 39 créditos electivos. "Desde el ciclo" indica lo más temprano en que podrías llevarlo si vas al día con los obligatorios.</p>
+      <div id="grp-f" class="filters"></div>
+      <div id="elec"></div>
+    </div>
+  </section>
+
+  <!-- MI AVANCE -->
+  <section id="t-avance" class="tab-panel" hidden>
+    <div class="p-in">
+      <h2>Mi avance</h2>
+      <p class="lead">Marca los cursos que ya aprobaste y te diremos tu ciclo relativo y qué puedes llevar el próximo ciclo. Se guarda solo en este navegador: nadie más lo ve.</p>
+      <div class="adv">
+        <aside class="sum" id="sum"></aside>
+        <div>
+          <div class="adv-tools">
+            <label for="upto">Marcar todos los obligatorios hasta el</label>
+            <select id="upto"><option value="">elige ciclo</option></select>
+            <button class="btn ghost sm" id="clear" type="button">Borrar todo</button>
+          </div>
+          <p class="note" style="margin:-8px 0 24px">Los cursos con fondo naranja claro son los que ya puedes llevar.</p>
+          <div id="chk"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg" aria-labelledby="d-t">
+  <div class="d-head"><div><p class="tag" id="d-k"></p><h2 id="d-t"></h2></div><button class="x" id="d-x" aria-label="Cerrar">✕</button></div>
+  <div id="d-b"></div>
+</dialog>
+
+<footer class="foot">
+  <p>Información del Plan de Estudios 2018-II de Ingeniería Eléctrica (L1), FIEE-UNI. Verifica siempre con tu escuela antes de matricularte. · <a href="index.html" style="color:#c9d7f2">Volver al inicio</a></p>
+</footer>
+
+<script src="js/plan.js?v=4"></script>
+</body>
+</html>

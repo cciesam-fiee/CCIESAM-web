@@ -13,7 +13,8 @@ Todo el contenido está en la carpeta **`data/`**. Para cambiar algo, abre el ar
 | `data/cursos.json` | Material opcional por curso: `codigo` (ej. `EE288`), `enlace`, `descripcion`, `imagen`. |
 | `data/junta.json` | Junta directiva en orden: las 4 primeras personas salen arriba. |
 | `data/config.json` | Correo, redes sociales, texto de bienvenida, título de la junta y logo. |
-| `data/malla.json` | Malla curricular 2018-2 (49 cursos con prerrequisitos). |
+| `data/malla.json` | Malla curricular 2018-II (49 cursos obligatorios con prerrequisitos). |
+| `data/electivos.json` | Los 63 cursos electivos del plan, con créditos, prerrequisitos y área (`grupo`). Los usa la pestaña Plan de estudios (`plan.html`). |
 
 Ejemplo de un evento nuevo (copia el bloque, pégalo dentro de los corchetes `[ ]` y sepáralo de los demás con una coma):
 

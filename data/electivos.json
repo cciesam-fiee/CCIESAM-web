@@ -1,0 +1,551 @@
+[
+  {
+    "codigo": "EE336",
+    "nombre": "Ingeniería de Alta Tensión",
+    "creditos": 3,
+    "requisitos": [
+      "EE354",
+      "EE522"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE356",
+    "nombre": "Operación y Control de Sistemas de Potencia",
+    "creditos": 4,
+    "requisitos": [
+      "EE354"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE355",
+    "nombre": "Optimización de Sistemas de Potencia",
+    "creditos": 4,
+    "requisitos": [
+      "EE353"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE375",
+    "nombre": "Estabilidad de Sistemas de Potencia",
+    "creditos": 4,
+    "requisitos": [
+      "EE354"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE376",
+    "nombre": "Protección de Sistemas de Potencia",
+    "creditos": 3,
+    "requisitos": [
+      "EE354"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE361",
+    "nombre": "Análisis de Fallas en Sistemas de Potencia",
+    "creditos": 3,
+    "requisitos": [
+      "EE353"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE585",
+    "nombre": "Transitorios Electromagnéticos en Sistemas de Potencia",
+    "creditos": 3,
+    "requisitos": [
+      "EE354"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE565",
+    "nombre": "Planeamiento y Confiabilidad de Redes Eléctricas",
+    "creditos": 3,
+    "requisitos": [
+      "EE354"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE589",
+    "nombre": "Coordinación de Aislamiento",
+    "creditos": 3,
+    "requisitos": [
+      "EE336"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE679",
+    "nombre": "Subestaciones Eléctricas",
+    "creditos": 3,
+    "requisitos": [
+      "EE336",
+      "EE470"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE360",
+    "nombre": "Generación Distribuida y Redes Inteligentes",
+    "creditos": 4,
+    "requisitos": [
+      "EE354",
+      "EE647"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE357",
+    "nombre": "Calidad de Energía",
+    "creditos": 3,
+    "requisitos": [
+      "EE420"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE358",
+    "nombre": "Compensación Reactiva",
+    "creditos": 3,
+    "requisitos": [
+      "EE353"
+    ],
+    "grupo": "SP"
+  },
+  {
+    "codigo": "EE316",
+    "nombre": "Centrales Eléctricas II",
+    "creditos": 4,
+    "requisitos": [
+      "EE676"
+    ],
+    "grupo": "GE"
+  },
+  {
+    "codigo": "EE704",
+    "nombre": "Generación Eléctrica con Energías Renovables",
+    "creditos": 3,
+    "requisitos": [
+      "EE532"
+    ],
+    "grupo": "GE"
+  },
+  {
+    "codigo": "EE705",
+    "nombre": "Generación Eléctrica con Energía Solar Aplicada",
+    "creditos": 3,
+    "requisitos": [
+      "EE532"
+    ],
+    "grupo": "GE"
+  },
+  {
+    "codigo": "EE349",
+    "nombre": "Gestión de la Energía",
+    "creditos": 3,
+    "requisitos": [
+      "EE239"
+    ],
+    "grupo": "GE"
+  },
+  {
+    "codigo": "EM121",
+    "nombre": "Máquinas Térmicas",
+    "creditos": 2,
+    "requisitos": [],
+    "grupo": "GE"
+  },
+  {
+    "codigo": "HH221",
+    "nombre": "Dinámica de Fluidos",
+    "creditos": 2,
+    "requisitos": [],
+    "grupo": "GE"
+  },
+  {
+    "codigo": "EE225",
+    "nombre": "Máquinas Eléctricas III",
+    "creditos": 3,
+    "requisitos": [
+      "EE298",
+      "EE647"
+    ],
+    "grupo": "MQ"
+  },
+  {
+    "codigo": "EE235",
+    "nombre": "Diseño de Máquinas Eléctricas I",
+    "creditos": 3,
+    "requisitos": [
+      "EE288"
+    ],
+    "grupo": "MQ"
+  },
+  {
+    "codigo": "EE236",
+    "nombre": "Diseño de Máquinas Eléctricas II",
+    "creditos": 4,
+    "requisitos": [
+      "EE298"
+    ],
+    "grupo": "MQ"
+  },
+  {
+    "codigo": "EE362",
+    "nombre": "Electricidad Industrial",
+    "creditos": 3,
+    "requisitos": [
+      "EE298"
+    ],
+    "grupo": "MQ"
+  },
+  {
+    "codigo": "EE621",
+    "nombre": "Controles Eléctricos y Automatización",
+    "creditos": 4,
+    "requisitos": [
+      "EE298",
+      "EE647"
+    ],
+    "grupo": "MQ"
+  },
+  {
+    "codigo": "EE346",
+    "nombre": "Instalaciones Eléctricas II",
+    "creditos": 4,
+    "requisitos": [
+      "EE470"
+    ],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE347",
+    "nombre": "Electrificación Rural",
+    "creditos": 3,
+    "requisitos": [
+      "EE346"
+    ],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE344",
+    "nombre": "Ingeniería de Iluminación",
+    "creditos": 3,
+    "requisitos": [
+      "EE470"
+    ],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE471",
+    "nombre": "Diseño de Tableros Eléctricos",
+    "creditos": 3,
+    "requisitos": [
+      "EE470"
+    ],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE351",
+    "nombre": "Mantenimiento Eléctrico",
+    "creditos": 3,
+    "requisitos": [
+      "EE470"
+    ],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE352",
+    "nombre": "Análisis de Arco Eléctrico",
+    "creditos": 3,
+    "requisitos": [
+      "EE306"
+    ],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE340",
+    "nombre": "Prácticas de Introducción al Diseño Eléctrico",
+    "creditos": 1,
+    "requisitos": [],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE131",
+    "nombre": "Laboratorio de Circuitos Eléctricos I",
+    "creditos": 1,
+    "requisitos": [],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE132",
+    "nombre": "Laboratorio de Circuitos Eléctricos II",
+    "creditos": 1,
+    "requisitos": [],
+    "grupo": "IN"
+  },
+  {
+    "codigo": "EE648",
+    "nombre": "Sistemas de Control II",
+    "creditos": 4,
+    "requisitos": [
+      "EE647"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE641",
+    "nombre": "Laboratorio de Control",
+    "creditos": 1,
+    "requisitos": [
+      "EE648"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE678",
+    "nombre": "Instrumentación y Control de Procesos Industriales",
+    "creditos": 4,
+    "requisitos": [
+      "EE418",
+      "EE647"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE438",
+    "nombre": "Dispositivos y Circuitos Electrónicos II",
+    "creditos": 4,
+    "requisitos": [
+      "EE418"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE458",
+    "nombre": "Laboratorio de Electrónica II",
+    "creditos": 1,
+    "requisitos": [
+      "EE428"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE604",
+    "nombre": "Introducción a Microcontroladores",
+    "creditos": 3,
+    "requisitos": [
+      "EE152",
+      "EE418"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE644",
+    "nombre": "Diseño Lógico Digital",
+    "creditos": 4,
+    "requisitos": [
+      "EE152",
+      "EE418"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE610",
+    "nombre": "Análisis de Señales y de Sistemas",
+    "creditos": 3,
+    "requisitos": [
+      "EE320"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE449",
+    "nombre": "Introducción a la Ingeniería Biomédica",
+    "creditos": 3,
+    "requisitos": [
+      "EE418"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "EE588",
+    "nombre": "Electromagnetismo II",
+    "creditos": 4,
+    "requisitos": [
+      "EE522"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "BFM12",
+    "nombre": "Mecánica de Sólidos",
+    "creditos": 4,
+    "requisitos": [
+      "BFI01",
+      "BMA07"
+    ],
+    "grupo": "EC"
+  },
+  {
+    "codigo": "BMA20",
+    "nombre": "Algoritmos y Estructuras de Datos II",
+    "creditos": 3,
+    "requisitos": [
+      "BMA09",
+      "BMA18"
+    ],
+    "grupo": "CO"
+  },
+  {
+    "codigo": "CIB12",
+    "nombre": "Aprendizaje de Máquina y Minería de Datos",
+    "creditos": 3,
+    "requisitos": [
+      "BMA15"
+    ],
+    "grupo": "CO"
+  },
+  {
+    "codigo": "CIB28",
+    "nombre": "Visión y Análisis de Imágenes por Computador",
+    "creditos": 3,
+    "requisitos": [
+      "CIB12"
+    ],
+    "grupo": "CO"
+  },
+  {
+    "codigo": "CIB50",
+    "nombre": "Sistemas de Información Gerencial",
+    "creditos": 3,
+    "requisitos": [
+      "BMA20",
+      "CIB12"
+    ],
+    "grupo": "CO"
+  },
+  {
+    "codigo": "EE467",
+    "nombre": "Protocolos de Enrutamiento y Arquitectura de Redes",
+    "creditos": 3,
+    "requisitos": [],
+    "grupo": "CO"
+  },
+  {
+    "codigo": "EE359",
+    "nombre": "Mercados Eléctricos",
+    "creditos": 3,
+    "requisitos": [
+      "BEG01",
+      "EE420"
+    ],
+    "grupo": "MG"
+  },
+  {
+    "codigo": "EE385",
+    "nombre": "Valuación y Tarificación de la Energía Eléctrica",
+    "creditos": 3,
+    "requisitos": [
+      "EE420"
+    ],
+    "grupo": "MG"
+  },
+  {
+    "codigo": "BRN93",
+    "nombre": "Regulación y Supervisión del Sector Eléctrico",
+    "creditos": 3,
+    "requisitos": [
+      "BEG01"
+    ],
+    "grupo": "MG"
+  },
+  {
+    "codigo": "EE350",
+    "nombre": "Legislación Eléctrica",
+    "creditos": 3,
+    "requisitos": [
+      "BEG01"
+    ],
+    "grupo": "MG"
+  },
+  {
+    "codigo": "AHD93",
+    "nombre": "Legislación Industrial, Laboral y Tributaria",
+    "creditos": 2,
+    "requisitos": [],
+    "grupo": "MG"
+  },
+  {
+    "codigo": "EE387",
+    "nombre": "Planeamiento de Proyectos de Ingeniería Eléctrica",
+    "creditos": 3,
+    "requisitos": [
+      "BEG06"
+    ],
+    "grupo": "MG"
+  },
+  {
+    "codigo": "BMT01",
+    "nombre": "Metodología del Trabajo Universitario",
+    "creditos": 2,
+    "requisitos": [],
+    "grupo": "MG"
+  },
+  {
+    "codigo": "XP100",
+    "nombre": "Prácticas Preprofesionales I",
+    "creditos": 1,
+    "requisitos": [],
+    "grupo": "AC"
+  },
+  {
+    "codigo": "XP200",
+    "nombre": "Prácticas Preprofesionales II",
+    "creditos": 2,
+    "requisitos": [],
+    "grupo": "AC"
+  },
+  {
+    "codigo": "YA100",
+    "nombre": "Ayudantía Académica I",
+    "creditos": 1,
+    "requisitos": [],
+    "grupo": "AC"
+  },
+  {
+    "codigo": "YA200",
+    "nombre": "Ayudantía Académica II",
+    "creditos": 2,
+    "requisitos": [],
+    "grupo": "AC"
+  },
+  {
+    "codigo": "XA100",
+    "nombre": "Actividades Diversas I",
+    "creditos": 1,
+    "requisitos": [],
+    "grupo": "AC"
+  },
+  {
+    "codigo": "XA200",
+    "nombre": "Actividades Diversas II",
+    "creditos": 2,
+    "requisitos": [],
+    "grupo": "AC"
+  },
+  {
+    "codigo": "IP101",
+    "nombre": "Inglés Profesional I",
+    "creditos": 1,
+    "requisitos": [],
+    "grupo": "AC"
+  }
+]
