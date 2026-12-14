@@ -1,477 +1,477 @@
 [
   {
     "codigo": "BFI01",
-    "descripcion": "Mecánica clásica: cinemática, dinámica, trabajo y energía. Desde la primera semana usarás derivadas e integrales y aprenderás a redactar informes de laboratorio.",
+    "descripcion": "Cinemática, dinámica y energía. Desde la primera semana te piden derivadas e informes de laboratorio, así que no los dejes para el final.",
     "enlace": ""
   },
   {
     "codigo": "BMA01",
-    "descripcion": "Límites, continuidad, derivadas y sus aplicaciones. Es un curso práctico: la clave es resolver muchos ejercicios y planchas de exámenes pasados.",
+    "descripcion": "Límites y derivadas. Es de práctica pura: el que resuelve planchas aprueba.",
     "enlace": ""
   },
   {
     "codigo": "BMA03",
-    "descripcion": "Reúne la antigua Matemática Básica: matrices, determinantes, sistemas de ecuaciones, vectores, espacios vectoriales y geometría analítica en R3.",
+    "descripcion": "Lo que antes era Matemática Básica: matrices, vectores, espacios vectoriales y geometría en R3.",
     "enlace": ""
   },
   {
     "codigo": "EE250",
-    "descripcion": "Normas de dibujo, proyecciones, vistas y planos: la base para leer e interpretar planos eléctricos.",
+    "descripcion": "Vistas, cortes y planos. Te sirve después para leer planos eléctricos sin perderte.",
     "enlace": ""
   },
   {
     "codigo": "BIC01",
-    "descripcion": "Primeros pasos en programación: lógica, algoritmos y estructuras básicas.",
+    "descripcion": "Tu primer curso de programación. Lógica y algoritmos sencillos.",
     "enlace": ""
   },
   {
     "codigo": "BRN01",
-    "descripcion": "Análisis de la realidad del Perú, la Constitución y los derechos fundamentales.",
+    "descripcion": "Perú, la Constitución y los derechos humanos. Curso de lectura y debate.",
     "enlace": ""
   },
   {
     "codigo": "BAE01",
-    "descripcion": "Créditos por actividades culturales, deportivas o de proyección fuera del aula.",
+    "descripcion": "Créditos por deporte, cultura o voluntariado.",
     "enlace": ""
   },
   {
     "codigo": "BMA02",
-    "descripcion": "Integrales, métodos de integración y aplicaciones. Se desaprueba más por falta de velocidad que de comprensión: practica con planchas antes de cada PC.",
+    "descripcion": "Integrales y sus métodos. La gente jala más por lenta que por no entender, así que practica con tiempo antes de cada PC.",
     "enlace": ""
   },
   {
     "codigo": "BMA09",
-    "descripcion": "Programación en C: control de flujo, arreglos, funciones y punteros. El reto es la lógica para proyectos grandes como juegos o simuladores.",
+    "descripcion": "Programación en C. Lo difícil no es la sintaxis sino armar la lógica de proyectos grandes, como un juego o un pupiletras.",
     "enlace": ""
   },
   {
     "codigo": "BFI05",
-    "descripcion": "La antigua Física II: movimiento armónico simple, ondas, fluidos y termodinámica. Practica las demostraciones, que suelen ser lo más difícil.",
+    "descripcion": "La Física II de antes: MAS, ondas, fluidos y termo. Las demostraciones son lo que más cuesta.",
     "enlace": ""
   },
   {
     "codigo": "EE152",
-    "descripcion": "Sistemas de numeración, lógica digital y cómo funciona un computador por dentro.",
+    "descripcion": "Cómo funciona un computador por dentro: números binarios y lógica digital.",
     "enlace": ""
   },
   {
     "codigo": "BQU01",
-    "descripcion": "Estructura de la materia, enlace químico, estequiometría y reacciones.",
+    "descripcion": "Química general de toda la vida: átomos, enlaces, estequiometría y reacciones.",
     "enlace": ""
   },
   {
     "codigo": "BRC01",
-    "descripcion": "Redacción académica y técnica, y comunicación oral eficaz.",
+    "descripcion": "Redactar informes y exponer bien. Te va a servir en todos los cursos que vienen.",
     "enlace": ""
   },
   {
     "codigo": "BFI03",
-    "descripcion": "La antigua Física III: electrostática, corriente, magnetismo, inducción y óptica. El temario es amplio: no faltes y cuida la nota de laboratorio.",
+    "descripcion": "La Física III de antes: electricidad, magnetismo y óptica. Es largo, no faltes y cuida la nota de laboratorio.",
     "enlace": ""
   },
   {
     "codigo": "BMA10",
-    "descripcion": "Estadística descriptiva, probabilidades con variables aleatorias e inferencia estadística.",
+    "descripcion": "Estadística y probabilidades, con algo de integrales en la parte de variables continuas.",
     "enlace": ""
   },
   {
     "codigo": "EE306",
-    "descripcion": "Primer contacto con instalaciones eléctricas: componentes, cálculos básicos y normas para redes de baja tensión.",
+    "descripcion": "Tu primer contacto con instalaciones eléctricas de baja tensión y sus normas.",
     "enlace": ""
   },
   {
     "codigo": "BMA05",
-    "descripcion": "Ecuaciones diferenciales ordinarias, transformada de Laplace y sistemas. Exige práctica intensiva: las soluciones son largas.",
+    "descripcion": "EDOs y Laplace. Los ejercicios son largos, así que hay que resolver muchísimos.",
     "enlace": ""
   },
   {
     "codigo": "BMA15",
-    "descripcion": "Clases, objetos, herencia y polimorfismo. El lenguaje y el enfoque dependen del docente: adáptate rápido.",
+    "descripcion": "Clases, objetos y herencia. El lenguaje cambia según el profe.",
     "enlace": ""
   },
   {
     "codigo": "BEG01",
-    "descripcion": "Fundamentos de microeconomía y macroeconomía: mercado, oferta, demanda y política económica.",
+    "descripcion": "Micro y macro básicas. Más adelante lo vas a necesitar para Mercados Eléctricos y Proyectos.",
     "enlace": ""
   },
   {
     "codigo": "BFI06",
-    "descripcion": "Relatividad especial, física cuántica, ecuación de Schrödinger y nociones de física del estado sólido.",
+    "descripcion": "Relatividad, cuántica y algo de estado sólido. Distinto a todas las físicas anteriores.",
     "enlace": ""
   },
   {
     "codigo": "BMA07",
-    "descripcion": "Funciones de varias variables, derivadas parciales e integrales dobles, triples, de línea y de superficie.",
+    "descripcion": "Cálculo en varias variables: integrales dobles, triples, de línea y de superficie.",
     "enlace": ""
   },
   {
     "codigo": "EE320",
-    "descripcion": "El curso pilar de la FIEE: leyes de Kirchhoff, métodos de análisis, teoremas de redes y transitorios. Entrena la velocidad con prácticas anteriores.",
+    "descripcion": "El curso que define a la FIEE. Kirchhoff, mallas, nodos, Thévenin y transitorios. Entrena la velocidad con prácticas pasadas.",
     "enlace": ""
   },
   {
     "codigo": "BMA18",
-    "descripcion": "Solución numérica de ecuaciones, sistemas lineales, interpolación, integración y ecuaciones diferenciales con programación.",
+    "descripcion": "Resolver ecuaciones y sistemas en la compu. Se programa bastante.",
     "enlace": ""
   },
   {
     "codigo": "EE410",
-    "descripcion": "Variable compleja, series y transformada de Fourier, transformada de Laplace y respuesta de sistemas lineales.",
+    "descripcion": "Variable compleja, Fourier y Laplace aplicadas a señales. Si sigues el orden de las clases, sale.",
     "enlace": ""
   },
   {
     "codigo": "BEF01",
-    "descripcion": "Reflexión ética y política aplicada a la vida profesional y ciudadana.",
+    "descripcion": "Ética y política aplicadas a la vida profesional.",
     "enlace": ""
   },
   {
     "codigo": "BIE01",
-    "descripcion": "Acreditación de un idioma extranjero o lengua nativa en nivel intermedio.",
+    "descripcion": "Acreditar un idioma en nivel intermedio. Mejor tramitarlo temprano.",
     "enlace": ""
   },
   {
     "codigo": "EE418",
-    "descripcion": "Diodos, transistores BJT y MOSFET, polarización y amplificadores básicos.",
+    "descripcion": "Diodos, transistores y amplificadores. Aquí empieza la electrónica en serio.",
     "enlace": ""
   },
   {
     "codigo": "EE522",
-    "descripcion": "Campos eléctricos y magnéticos, ecuaciones de Maxwell y sus aplicaciones en ingeniería eléctrica.",
+    "descripcion": "Campos eléctricos y magnéticos hasta llegar a Maxwell. Te pide estar bien con Cálculo Vectorial.",
     "enlace": ""
   },
   {
     "codigo": "EE420",
-    "descripcion": "Corriente alterna en régimen permanente: fasores, potencia, circuitos trifásicos y acoplamiento magnético.",
+    "descripcion": "Corriente alterna, fasores, potencia y sistemas trifásicos. Abre la puerta a Máquinas y Potencia.",
     "enlace": ""
   },
   {
     "codigo": "EE428",
-    "descripcion": "Experiencias de laboratorio con diodos, transistores y amplificadores.",
+    "descripcion": "Laboratorio de diodos y transistores.",
     "enlace": ""
   },
   {
     "codigo": "BFM16",
-    "descripcion": "Propiedades de los fluidos, ecuaciones de conservación y ciclos termodinámicos aplicados a la energía.",
+    "descripcion": "Fluidos y termodinámica aplicados a máquinas y centrales.",
     "enlace": ""
   },
   {
     "codigo": "EE647",
-    "descripcion": "Modelado de sistemas, función de transferencia, estabilidad, lugar de raíces y respuesta en frecuencia.",
+    "descripcion": "Función de transferencia, estabilidad, lugar de raíces y Bode.",
     "enlace": ""
   },
   {
     "codigo": "EE288",
-    "descripcion": "Circuitos magnéticos, transformadores monofásicos y trifásicos y principios de conversión de energía.",
+    "descripcion": "Transformadores y circuitos magnéticos. Es la base de todo lo que viene en máquinas.",
     "enlace": ""
   },
   {
     "codigo": "EE238",
-    "descripcion": "Instrumentos y métodos de medición de magnitudes eléctricas, errores y patrones.",
+    "descripcion": "Instrumentos y métodos para medir bien, y cómo estimar el error.",
     "enlace": ""
   },
   {
     "codigo": "EE353",
-    "descripcion": "Modelado de líneas, transformadores y generadores; sistema por unidad y flujo de potencia.",
+    "descripcion": "Sistema por unidad, modelos de línea y generador, y tu primer flujo de potencia.",
     "enlace": ""
   },
   {
     "codigo": "BFM17",
-    "descripcion": "Bombas, ventiladores y turbinas hidráulicas, de vapor y de gas.",
+    "descripcion": "Bombas, ventiladores y turbinas.",
     "enlace": ""
   },
   {
     "codigo": "EE532",
-    "descripcion": "Rectificadores, convertidores DC-DC, inversores y control de motores.",
+    "descripcion": "Rectificadores, convertidores e inversores.",
     "enlace": ""
   },
   {
     "codigo": "EE298",
-    "descripcion": "Máquinas de inducción, síncronas y de corriente continua: funcionamiento, ensayos y aplicaciones.",
+    "descripcion": "Motores de inducción, máquinas síncronas y de corriente continua.",
     "enlace": ""
   },
   {
     "codigo": "EE241",
-    "descripcion": "Ensayos de transformadores y circuitos magnéticos en laboratorio.",
+    "descripcion": "Ensayos de transformadores en laboratorio.",
     "enlace": ""
   },
   {
     "codigo": "EE239",
-    "descripcion": "Medición de potencia, energía e impedancias, y uso de transformadores de medida.",
+    "descripcion": "Medición de potencia y energía, y uso de transformadores de medida.",
     "enlace": ""
   },
   {
     "codigo": "EE354",
-    "descripcion": "Cortocircuitos, componentes simétricas y estabilidad de sistemas de potencia.",
+    "descripcion": "Cortocircuitos, componentes simétricas y estabilidad. De este dependen casi todos los electivos de potencia.",
     "enlace": ""
   },
   {
     "codigo": "EE470",
-    "descripcion": "Diseño de instalaciones industriales: cargas, conductores, protección, puesta a tierra y normativa.",
+    "descripcion": "Diseño de instalaciones industriales: cargas, conductores, protecciones y puesta a tierra.",
     "enlace": ""
   },
   {
     "codigo": "EE242",
-    "descripcion": "Ensayos de máquinas de inducción, síncronas y de corriente continua.",
+    "descripcion": "Ensayos de motores y generadores en laboratorio.",
     "enlace": ""
   },
   {
     "codigo": "EE393",
-    "descripcion": "Cálculo eléctrico y mecánico de líneas aéreas de transmisión.",
+    "descripcion": "Cálculo eléctrico y mecánico de líneas aéreas.",
     "enlace": ""
   },
   {
     "codigo": "BEG06",
-    "descripcion": "Estudio de mercado, costos, flujo de caja e indicadores como VAN y TIR.",
+    "descripcion": "Flujo de caja, VAN y TIR para evaluar si un proyecto vale la pena.",
     "enlace": ""
   },
   {
     "codigo": "EE698",
-    "descripcion": "Experiencias de laboratorio y simulación en sistemas eléctricos de potencia.",
+    "descripcion": "Laboratorio y simulación de sistemas de potencia.",
     "enlace": ""
   },
   {
     "codigo": "EE445",
-    "descripcion": "Desarrollo de un proyecto de ingeniería integrador con asesoría docente.",
+    "descripcion": "Un proyecto de ingeniería completo, con asesor.",
     "enlace": ""
   },
   {
     "codigo": "EE676",
-    "descripcion": "Centrales hidráulicas y térmicas: componentes, operación y despacho.",
+    "descripcion": "Centrales hidráulicas y térmicas, y cómo se despachan.",
     "enlace": ""
   },
   {
     "codigo": "EE446",
-    "descripcion": "Elaboración del proyecto de tesis para la titulación.",
+    "descripcion": "Tu proyecto de tesis para titularte.",
     "enlace": ""
   },
   {
     "codigo": "EE336",
-    "descripcion": "Generación y medición de altas tensiones, ruptura dieléctrica y aislamiento.",
+    "descripcion": "Cómo se generan y miden altas tensiones, y cuándo falla un aislamiento.",
     "enlace": ""
   },
   {
     "codigo": "EE356",
-    "descripcion": "Despacho económico, control de frecuencia y tensión, y operación en tiempo real del sistema.",
+    "descripcion": "Despacho económico y control de frecuencia y tensión, como en el COES.",
     "enlace": ""
   },
   {
     "codigo": "EE355",
-    "descripcion": "Técnicas de optimización aplicadas al despacho, al flujo óptimo y al planeamiento.",
+    "descripcion": "Optimización aplicada a despacho y planeamiento.",
     "enlace": ""
   },
   {
     "codigo": "EE375",
-    "descripcion": "Estabilidad transitoria, de pequeña señal y de tensión en sistemas de potencia.",
+    "descripcion": "Estabilidad transitoria, de pequeña señal y de tensión.",
     "enlace": ""
   },
   {
     "codigo": "EE376",
-    "descripcion": "Relés, transformadores de medida y coordinación de protecciones de líneas, transformadores y generadores.",
+    "descripcion": "Relés y coordinación de protecciones de líneas, transformadores y generadores.",
     "enlace": ""
   },
   {
     "codigo": "EE361",
-    "descripcion": "Cálculo de fallas simétricas y asimétricas y su efecto en el sistema.",
+    "descripcion": "Cálculo de fallas y cómo afectan al sistema.",
     "enlace": ""
   },
   {
     "codigo": "EE585",
-    "descripcion": "Sobretensiones, ondas viajeras y simulación de transitorios electromagnéticos.",
+    "descripcion": "Sobretensiones, ondas viajeras y simulación de transitorios.",
     "enlace": ""
   },
   {
     "codigo": "EE565",
-    "descripcion": "Planificación de la expansión de redes e índices de confiabilidad.",
+    "descripcion": "Cómo planificar la expansión de una red y medir su confiabilidad.",
     "enlace": ""
   },
   {
     "codigo": "EE589",
-    "descripcion": "Selección del aislamiento según las sobretensiones esperadas y uso de pararrayos.",
+    "descripcion": "Elegir el aislamiento y los pararrayos según las sobretensiones que se esperan.",
     "enlace": ""
   },
   {
     "codigo": "EE679",
-    "descripcion": "Configuraciones, equipos y diseño de subestaciones eléctricas.",
+    "descripcion": "Equipos, esquemas y diseño de subestaciones.",
     "enlace": ""
   },
   {
     "codigo": "EE360",
-    "descripcion": "Recursos energéticos distribuidos, microrredes y redes inteligentes.",
+    "descripcion": "Generación distribuida, microrredes y redes inteligentes.",
     "enlace": ""
   },
   {
     "codigo": "EE357",
-    "descripcion": "Armónicos, flicker, huecos de tensión y normativa de calidad.",
+    "descripcion": "Armónicos, flicker, huecos de tensión y la norma de calidad.",
     "enlace": ""
   },
   {
     "codigo": "EE358",
-    "descripcion": "Potencia reactiva, bancos de condensadores, SVC y STATCOM.",
+    "descripcion": "Bancos de condensadores, SVC y STATCOM.",
     "enlace": ""
   },
   {
     "codigo": "EE316",
-    "descripcion": "Centrales térmicas, de ciclo combinado e hidráulicas a mayor profundidad: operación y mantenimiento.",
+    "descripcion": "Más sobre centrales: ciclo combinado, operación y mantenimiento.",
     "enlace": ""
   },
   {
     "codigo": "EE704",
-    "descripcion": "Generación eólica, solar, biomasa y otras renovables, y su integración a la red.",
+    "descripcion": "Eólica, solar, biomasa y cómo se conectan a la red.",
     "enlace": ""
   },
   {
     "codigo": "EE705",
-    "descripcion": "Diseño de sistemas fotovoltaicos aislados y conectados a la red.",
+    "descripcion": "Diseño de sistemas fotovoltaicos, aislados y conectados a la red.",
     "enlace": ""
   },
   {
     "codigo": "EE349",
-    "descripcion": "Auditoría energética, eficiencia y uso racional de la energía.",
+    "descripcion": "Auditorías energéticas y ahorro de energía.",
     "enlace": ""
   },
   {
     "codigo": "EM121",
-    "descripcion": "Motores de combustión, turbinas y ciclos de potencia.",
+    "descripcion": "Motores de combustión, turbinas y ciclos.",
     "enlace": ""
   },
   {
     "codigo": "HH221",
-    "descripcion": "Flujo en conductos, pérdidas de carga y aplicaciones hidráulicas.",
+    "descripcion": "Flujo en tuberías y pérdidas de carga.",
     "enlace": ""
   },
   {
     "codigo": "EE225",
-    "descripcion": "Máquinas eléctricas especiales y dinámica de máquinas.",
+    "descripcion": "Máquinas especiales y su comportamiento dinámico.",
     "enlace": ""
   },
   {
     "codigo": "EE235",
-    "descripcion": "Diseño de transformadores: dimensionamiento magnético, eléctrico y térmico.",
+    "descripcion": "Diseño de transformadores, del núcleo al bobinado.",
     "enlace": ""
   },
   {
     "codigo": "EE236",
-    "descripcion": "Diseño de máquinas rotativas de inducción y síncronas.",
+    "descripcion": "Diseño de motores de inducción y máquinas síncronas.",
     "enlace": ""
   },
   {
     "codigo": "EE362",
-    "descripcion": "Accionamientos, arranque de motores y aplicaciones eléctricas en la industria.",
+    "descripcion": "Arranque de motores y accionamientos en la industria.",
     "enlace": ""
   },
   {
     "codigo": "EE621",
-    "descripcion": "Mandos eléctricos, PLC y automatización de procesos.",
+    "descripcion": "Mandos eléctricos y PLC.",
     "enlace": ""
   },
   {
     "codigo": "EE346",
-    "descripcion": "Instalaciones eléctricas de edificaciones y redes de distribución.",
+    "descripcion": "Instalaciones de edificios y redes de distribución.",
     "enlace": ""
   },
   {
     "codigo": "EE347",
-    "descripcion": "Planificación, diseño y normativa de sistemas eléctricos rurales.",
+    "descripcion": "Redes eléctricas para zonas rurales y su normativa.",
     "enlace": ""
   },
   {
     "codigo": "EE344",
-    "descripcion": "Fotometría, fuentes de luz y diseño de alumbrado interior y exterior.",
+    "descripcion": "Diseño de alumbrado interior y exterior.",
     "enlace": ""
   },
   {
     "codigo": "EE471",
-    "descripcion": "Diseño, selección de componentes y fabricación de tableros eléctricos.",
+    "descripcion": "Diseño y armado de tableros eléctricos.",
     "enlace": ""
   },
   {
     "codigo": "EE351",
-    "descripcion": "Mantenimiento predictivo, preventivo y correctivo de equipos eléctricos.",
+    "descripcion": "Mantenimiento preventivo, predictivo y correctivo.",
     "enlace": ""
   },
   {
     "codigo": "EE352",
-    "descripcion": "Riesgo de arco eléctrico, cálculo de energía incidente y medidas de seguridad.",
+    "descripcion": "Riesgo de arco eléctrico y cómo trabajar seguro.",
     "enlace": ""
   },
   {
     "codigo": "EE340",
-    "descripcion": "Prácticas iniciales de diseño eléctrico con planos y normativa.",
+    "descripcion": "Primeros pasos en diseño eléctrico con planos reales.",
     "enlace": ""
   },
   {
     "codigo": "EE131",
-    "descripcion": "Prácticas de laboratorio de Circuitos Eléctricos I.",
+    "descripcion": "Laboratorio de Circuitos I.",
     "enlace": ""
   },
   {
     "codigo": "EE132",
-    "descripcion": "Prácticas de laboratorio de Circuitos Eléctricos II.",
+    "descripcion": "Laboratorio de Circuitos II.",
     "enlace": ""
   },
   {
     "codigo": "EE648",
-    "descripcion": "Control en espacio de estados, control digital y diseño de controladores.",
+    "descripcion": "Espacio de estados y control digital.",
     "enlace": ""
   },
   {
     "codigo": "EE641",
-    "descripcion": "Prácticas de laboratorio de sistemas de control.",
+    "descripcion": "Laboratorio de control.",
     "enlace": ""
   },
   {
     "codigo": "EE678",
-    "descripcion": "Sensores, transmisores, lazos de control y control de procesos industriales.",
+    "descripcion": "Sensores, transmisores y lazos de control en planta.",
     "enlace": ""
   },
   {
     "codigo": "EE438",
-    "descripcion": "Amplificadores multietapa, realimentación, osciladores y amplificadores operacionales.",
+    "descripcion": "Amplificadores operacionales, realimentación y osciladores.",
     "enlace": ""
   },
   {
     "codigo": "EE458",
-    "descripcion": "Prácticas de laboratorio de electrónica analógica.",
+    "descripcion": "Laboratorio de electrónica analógica.",
     "enlace": ""
   },
   {
     "codigo": "EE604",
-    "descripcion": "Arquitectura y programación de microcontroladores para aplicaciones prácticas.",
+    "descripcion": "Programar microcontroladores para proyectos.",
     "enlace": ""
   },
   {
     "codigo": "EE644",
-    "descripcion": "Lógica combinacional y secuencial y diseño de sistemas digitales.",
+    "descripcion": "Lógica combinacional y secuencial.",
     "enlace": ""
   },
   {
     "codigo": "EE610",
-    "descripcion": "Señales y sistemas en tiempo continuo y discreto.",
+    "descripcion": "Señales y sistemas continuos y discretos.",
     "enlace": ""
   },
   {
     "codigo": "EE449",
-    "descripcion": "Electrónica e instrumentación aplicadas a la medicina.",
+    "descripcion": "Electrónica aplicada a la medicina.",
     "enlace": ""
   },
   {
     "codigo": "EE588",
-    "descripcion": "Ondas electromagnéticas, propagación, líneas y guías de onda.",
+    "descripcion": "Ondas electromagnéticas, propagación y guías de onda.",
     "enlace": ""
   },
   {
     "codigo": "BFM12",
-    "descripcion": "Esfuerzos, deformaciones, flexión y torsión en elementos estructurales.",
+    "descripcion": "Esfuerzos y deformaciones en estructuras.",
     "enlace": ""
   },
   {
     "codigo": "BMA20",
-    "descripcion": "Estructuras de datos avanzadas: listas, árboles, grafos y análisis de algoritmos.",
+    "descripcion": "Árboles, grafos y análisis de algoritmos.",
     "enlace": ""
   },
   {
     "codigo": "CIB12",
-    "descripcion": "Modelos de aprendizaje supervisado y no supervisado y minería de datos.",
+    "descripcion": "Machine learning y minería de datos.",
     "enlace": ""
   },
   {
@@ -481,82 +481,82 @@
   },
   {
     "codigo": "CIB50",
-    "descripcion": "Sistemas de información para la gestión y la toma de decisiones en empresas.",
+    "descripcion": "Sistemas de información para empresas.",
     "enlace": ""
   },
   {
     "codigo": "EE467",
-    "descripcion": "Redes de datos, protocolos de enrutamiento y arquitectura de redes.",
+    "descripcion": "Redes de datos y protocolos de enrutamiento.",
     "enlace": ""
   },
   {
     "codigo": "EE359",
-    "descripcion": "Funcionamiento del mercado eléctrico peruano, contratos y formación de precios.",
+    "descripcion": "Cómo funciona el mercado eléctrico peruano y cómo se forman los precios.",
     "enlace": ""
   },
   {
     "codigo": "EE385",
-    "descripcion": "Costos, tarifas reguladas y estructura tarifaria de la electricidad.",
+    "descripcion": "Tarifas eléctricas y cómo se calculan.",
     "enlace": ""
   },
   {
     "codigo": "BRN93",
-    "descripcion": "Marco regulatorio y supervisión de las actividades del sector eléctrico.",
+    "descripcion": "Quién regula y supervisa el sector eléctrico, y con qué reglas.",
     "enlace": ""
   },
   {
     "codigo": "EE350",
-    "descripcion": "Ley de Concesiones Eléctricas, reglamentos y normativa técnica del sector.",
+    "descripcion": "Ley de Concesiones Eléctricas y sus reglamentos.",
     "enlace": ""
   },
   {
     "codigo": "AHD93",
-    "descripcion": "Normas laborales, industriales y tributarias para el ejercicio profesional.",
+    "descripcion": "Lo básico de derecho laboral y tributario para trabajar.",
     "enlace": ""
   },
   {
     "codigo": "EE387",
-    "descripcion": "Planificación, programación y control de proyectos de ingeniería eléctrica.",
+    "descripcion": "Planificar y controlar proyectos eléctricos.",
     "enlace": ""
   },
   {
     "codigo": "BMT01",
-    "descripcion": "Técnicas de estudio, investigación y organización del trabajo universitario.",
+    "descripcion": "Técnicas de estudio e investigación.",
     "enlace": ""
   },
   {
     "codigo": "XP100",
-    "descripcion": "Créditos por prácticas preprofesionales en empresas (primera parte).",
+    "descripcion": "Créditos por prácticas preprofesionales (parte I).",
     "enlace": ""
   },
   {
     "codigo": "XP200",
-    "descripcion": "Créditos por prácticas preprofesionales en empresas (segunda parte).",
+    "descripcion": "Créditos por prácticas preprofesionales (parte II).",
     "enlace": ""
   },
   {
     "codigo": "YA100",
-    "descripcion": "Créditos por apoyar como ayudante en cursos de la facultad (primera parte).",
+    "descripcion": "Créditos por ser ayudante de un curso (parte I).",
     "enlace": ""
   },
   {
     "codigo": "YA200",
-    "descripcion": "Créditos por apoyar como ayudante en cursos de la facultad (segunda parte).",
+    "descripcion": "Créditos por ser ayudante de un curso (parte II).",
     "enlace": ""
   },
   {
     "codigo": "XA100",
-    "descripcion": "Créditos por actividades formativas diversas (primera parte).",
+    "descripcion": "Créditos por actividades diversas (parte I).",
     "enlace": ""
   },
   {
     "codigo": "XA200",
-    "descripcion": "Créditos por actividades formativas diversas (segunda parte).",
+    "descripcion": "Créditos por actividades diversas (parte II).",
     "enlace": ""
   },
   {
     "codigo": "IP101",
-    "descripcion": "Inglés técnico aplicado a la ingeniería.",
+    "descripcion": "Inglés técnico para ingeniería.",
     "enlace": ""
   }
 ]

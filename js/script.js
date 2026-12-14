@@ -99,18 +99,22 @@ function cursoCard(c, col, sub, linkFallback) {
 
 /* ---------- Materiales: cursos obligatorios por ciclo ---------- */
 let matCiclo = 1, crArea = 'SP';
+// Código de colores de resistencias: cada ciclo lleva el color de su dígito
+const RCOL = ['#111', '#7a4a2a', '#d23b2c', '#ee7a1d', '#f2c419', '#2f9e44', '#1f5fd6', '#7b3fc4', '#8a949e', '#f4f4f4'];
+const bandas = (n) => String(n).split('').map((d) => RCOL[+d]);
+const chipCiclo = (n, on) => { const b = bandas(n); return `<button class="chip cyc" data-mc="${n}" aria-pressed="${on}" style="--b1:${b[0]};--b2:${b[1] || b[0]};--cc:${n === 9 ? '#c9cfd6' : b[0]}"><i class="res" aria-hidden="true"></i>Ciclo ${n}</button>`; };
 function renderMateriales() {
   const by = Object.fromEntries((D.materiales || []).map((m) => [+m.ciclo, m]));
-  $('#mat-f').innerHTML = ORD.map((_, i) => `<button class="chip" data-mc="${i + 1}" aria-pressed="${matCiclo === i + 1}">Ciclo ${i + 1}</button>`).join('') +
-    `<button class="chip chip-e" data-mc="E" aria-pressed="${matCiclo === 'E'}">Electivos</button>` +
-    `<button class="chip" data-mc="0" aria-pressed="${matCiclo === 0}">Todos</button>`;
+  $('#mat-f').innerHTML = ORD.map((_, i) => chipCiclo(i + 1, matCiclo === i + 1)).join('') +
+    `<button class="chip cyc" data-mc="E" aria-pressed="${matCiclo === 'E'}" style="--b1:#c9a227;--b2:#c9a227;--cc:#c9a227"><i class="res" aria-hidden="true"></i>Electivos</button>` +
+    `<button class="chip cyc" data-mc="0" aria-pressed="${matCiclo === 0}" style="--b1:#b8c0c8;--b2:#b8c0c8;--cc:#14365f"><i class="res" aria-hidden="true"></i>Todos</button>`;
   $('#cr-f').hidden = matCiclo !== 'E';
   if (matCiclo === 'E') { renderElectivos(); return; }
   $('#mat').innerHTML = ORD.map((o, i) => {
     const n = i + 1;
     if (matCiclo && matCiclo !== n) return '';
     const cs = MALLA.filter((c) => c.ciclo === n), fl = url(by[n]?.enlace);
-    return `<div class="mat-c"><div class="mat-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>
+    return `<div class="mat-c" style="--cc:${n === 9 ? '#c9cfd6' : bandas(n)[0]}"><div class="mat-h cyc-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>
       ${fl ? `<a class="btn ghost" href="${esc(fl)}"${ext(fl)}>Carpeta completa del ciclo</a>` : ''}</div>
       <div class="mcs">${cs.map((c) => cursoCard(c, AREAS[c.area][1], '', fl)).join('')}</div></div>`;
   }).join('') + (matCiclo === 0 ? electivosHTML('') : '');
