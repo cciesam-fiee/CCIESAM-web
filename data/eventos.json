@@ -149,5 +149,15 @@
     "enlace": "",
     "boton": "",
     "imagen": "fotos/anuncio-wifi.jpg"
+  },
+  {
+    "fecha": "2026-12-18",
+    "hora": "4:00 p. m.",
+    "titulo": "Megachoco FIEE 2026 · Chocolatada navideña",
+    "lugar": "La Jaula · FIEE",
+    "descripcion": "¡Estudiantes FIEE! Este año celebramos la Navidad todos juntos: todas las agrupaciones de la facultad nos unimos para organizar la chocolatada más grande del año, y estás invitado.\n\nTe espera chocolate calientito con panetón, sorteo de canastas navideñas, juegos y premios, y un show navideño. Trae a tus amigos y compañeros de ciclo y ven a cerrar el año con buena vibra.\n\nOrganizan: CCIESAM · CCPP · CCT · CCC · CCRM · CEFIEE · IEEE Student Branch UNI y sus capítulos.",
+    "enlace": "",
+    "boton": "",
+    "imagen": "fotos/evento-megachoco-2026.jpg"
   }
 ]
