@@ -36,27 +36,37 @@ let D = {}, MALLA = [], BY = {}, EBY = {}, PRE = {}, POST = {};
 
 /* ---------- Noticias: ordenadas por fecha de publicación ---------- */
 const fmtCorta = (d) => `${d.getDate()} ${MES[d.getMonth()]}. ${d.getFullYear()}`;
-function newsCard(e) {
-  const pub = parseFecha(e.publicado), ev = parseFecha(e.fecha), l = url(e.enlace);
-  const vigente = !ev || ev >= hoy;
-  return `<article class="ev"><div class="im${url(e.imagen) ? '' : ' noimg'}">${img(e.imagen, e.titulo, e.titulo)}</div><div class="bd">
-    ${pub ? `<div class="pubd">${esc(fmtCorta(pub))}</div>` : ''}
-    <h3>${esc(e.titulo)}</h3>
-    ${ev ? `<div class="dt">${ev >= hoy ? 'Fecha' : 'Fue el'}: ${esc(fmtFecha(ev))}${e.hora ? ' · ' + esc(e.hora) : ''}</div>` : ''}
-    ${e.lugar ? `<div class="pl">${esc(e.lugar)}</div>` : ''}
-    <div class="ds">${esc(e.descripcion)}</div>
-    ${String(e.descripcion || '').length > 220 ? '<button class="rm" type="button">Leer más</button>' : ''}
-    ${l && vigente ? `<a class="btn" href="${esc(l)}"${ext(l)}>${esc(e.boton || 'Más información')}</a>` : ''}</div></article>`;
+let NEWS = [];
+function newsCard(e, i) {
+  const pub = parseFecha(e.publicado), ev = parseFecha(e.fecha);
+  const tag = ev && ev >= hoy ? '<span class="badge">Próximo</span>' : '';
+  return `<button class="nc" type="button" data-n="${i}" aria-label="Abrir: ${esc(e.titulo)}">
+    <span class="nc-im">${img(e.imagen, '', e.titulo)}</span>
+    <span class="nc-bd">${tag}${pub ? `<span class="pubd">${esc(fmtCorta(pub))}</span>` : ''}<span class="nc-t">${esc(e.titulo)}</span></span></button>`;
 }
-let newsN = 6;
+function abrirNoticia(i) {
+  const e = NEWS[i]; if (!e) return;
+  const pub = parseFecha(e.publicado), ev = parseFecha(e.fecha), l = url(e.enlace);
+  $('#nz-img').innerHTML = url(e.imagen) ? `<img src="${esc(url(e.imagen))}" alt="${esc(e.titulo)}">` : '';
+  $('#nz-bd').innerHTML = `${pub ? `<div class="pubd">Publicado el ${esc(fmtCorta(pub))}</div>` : ''}<h3 id="nz-t">${esc(e.titulo)}</h3>
+    ${ev ? `<div class="dt">${ev >= hoy ? 'Fecha' : 'Fue el'}: ${esc(fmtFecha(ev))}${e.hora ? ' · ' + esc(e.hora) : ''}</div>` : ''}
+    ${e.lugar ? `<div class="pl">${esc(e.lugar)}</div>` : ''}<div class="ds">${esc(e.descripcion)}</div>
+    ${l && (!ev || ev >= hoy) ? `<a class="btn" href="${esc(l)}"${ext(l)}>${esc(e.boton || 'Más información')}</a>` : ''}`;
+  const d = $('#nz'); try { d.showModal(); } catch (x) { d.setAttribute('open', ''); }
+  $('#nz-bd').scrollTop = 0;
+}
+let newsN = 10;
 function renderEventos() {
   const ev = (D.eventos || []).filter((e) => e.publicar !== false)
     .sort((a, b) => String(b.publicado || b.fecha || '').localeCompare(String(a.publicado || a.fecha || '')));
-  $('#news').innerHTML = ev.slice(0, newsN).map(newsCard).join('') || '<div class="empty">Pronto publicaremos novedades.</div>';
+  NEWS = ev;
+  $('#news').innerHTML = ev.slice(0, newsN).map((e, i) => newsCard(e, i)).join('') || '<div class="empty">Pronto publicaremos novedades.</div>';
   $('#more').hidden = ev.length <= newsN;
 }
-$('#more').addEventListener('click', () => { newsN += 6; renderEventos(); });
-$('#news').addEventListener('click', (e) => { const b = e.target.closest('.rm'); if (!b) return; const o = b.closest('.ev').classList.toggle('open'); b.textContent = o ? 'Leer menos' : 'Leer más'; });
+$('#more').addEventListener('click', () => { newsN += 10; renderEventos(); });
+$('#news').addEventListener('click', (e) => { const b = e.target.closest('[data-n]'); if (b) abrirNoticia(+b.dataset.n); });
+$('#nz-x').addEventListener('click', () => $('#nz').close());
+$('#nz').addEventListener('click', (e) => { if (e.target === $('#nz')) $('#nz').close(); });
 
 /* ---------- Tarjeta de curso (materiales y electivos) ---------- */
 const GRUPOS = {
