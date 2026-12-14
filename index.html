@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=B612:ital,wght@0,400;0,700;1,400&family=B612+Mono:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=8">
+<link rel="stylesheet" href="css/style.css?v=10">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='20' fill='%230b2a5b'/%3E%3Cpath d='M22 6 11 22h8l-2 12 12-17h-8z' fill='%23e8542a'/%3E%3C/svg%3E">
 </head>
 <body>
@@ -20,7 +20,7 @@
   <a href="#" class="brand"><img id="logo" alt="" hidden><span class="bolt" aria-hidden="true"></span>CCIESAM</a>
   <button id="menu" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
   <nav id="nav" aria-label="Navegación principal">
-    <a href="#eventos">Eventos</a>
+    <a href="#eventos">Noticias</a>
     <a href="#materiales">Materiales</a>
     <a href="plan.html">Plan de estudios</a>
     <a href="#cursos">Cursos de carrera</a>
@@ -150,10 +150,10 @@
 <line class="st thin" x1="567" y1="308" x2="615" y2="300"/></g>
 <line class="lead" x1="400" y1="22" x2="460" y2="22"/><circle class="clamp" cx="400" cy="22" r="3"/>
 <text class="sub" x="466" y="26">cable de guarda · CCIESAM 1982</text>
-<a href="#eventos" class="fd" aria-label="Eventos"><g>
+<a href="#eventos" class="fd" aria-label="Noticias"><g>
 <rect class="hit" x="188" y="76" width="212" height="96"/>
 <path class="cond" d="M200 166 Q100 206 0 188"/><line class="ins" x1="200" y1="120" x2="200" y2="126"/><ellipse class="ins" cx="200" cy="128" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="135" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="142" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="149" rx="7" ry="2.4"/><ellipse class="ins" cx="200" cy="156" rx="7" ry="2.4"/><line class="ins" x1="200" y1="162" x2="200" y2="166"/><circle class="clamp" cx="200" cy="166" r="3.5"/>
-<text class="sub" x="206" y="92" text-anchor="start">charlas y visitas</text><text class="lbl" x="206" y="112" text-anchor="start">EVENTOS</text>
+<text class="sub" x="206" y="92" text-anchor="start">comunicados y eventos</text><text class="lbl" x="206" y="112" text-anchor="start">NOTICIAS</text>
 </g></a><a href="#malla" class="fd" aria-label="Malla"><g>
 <rect class="hit" x="400" y="76" width="212" height="96"/>
 <path class="cond" d="M600 166 Q700 206 800 188"/><line class="ins" x1="600" y1="120" x2="600" y2="126"/><ellipse class="ins" cx="600" cy="128" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="135" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="142" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="149" rx="7" ry="2.4"/><ellipse class="ins" cx="600" cy="156" rx="7" ry="2.4"/><line class="ins" x1="600" y1="162" x2="600" y2="166"/><circle class="clamp" cx="600" cy="166" r="3.5"/>
@@ -183,7 +183,7 @@
 </svg>
       <table class="cajetin" aria-hidden="true"><tr><td colspan="2"><small>Proyecto</small>Centro Cultural de Ingeniería Eléctrica</td></tr><tr><td><small>Lámina</small>Portada</td><td><small>Escala</small>1 : 500</td></tr><tr><td><small>Dibujó</small>Junta 2026-2027</td><td><small>Torre</small>220 kV · doble terna</td></tr></table>
       <div class="sld-list">
-        <a href="#eventos">Eventos</a><a href="#materiales">Materiales</a><a href="#cursos">Cursos de carrera</a><a href="#malla">Malla</a><a href="#junta">Junta</a><a href="plan.html">Plan de estudios</a><a href="#contacto">Contacto</a>
+        <a href="#eventos">Noticias</a><a href="#materiales">Materiales</a><a href="#cursos">Cursos de carrera</a><a href="#malla">Malla</a><a href="#junta">Junta</a><a href="plan.html">Plan de estudios</a><a href="#contacto">Contacto</a>
       </div>
     </div>
   </section>
@@ -203,9 +203,10 @@
   </section>
 
   <section id="eventos" class="sec dark">
-    <div class="head"><h2>Próximos eventos</h2></div>
-    <div id="ev-next" class="cards"></div>
-    <details class="old"><summary>Eventos anteriores</summary><div id="ev-past" class="cards"></div></details>
+    <div class="head"><h2>Noticias</h2>
+      <p class="lead">Comunicados, convocatorias y eventos del CCIESAM, del más reciente al más antiguo.</p></div>
+    <div id="news" class="cards"></div>
+    <p class="more-w"><button id="more" class="btn ghost" type="button" hidden>Ver noticias anteriores</button></p>
   </section>
 
   <section id="materiales" class="sec">
@@ -258,6 +259,6 @@
   <p>CCIESAM — Centro Cultural de Ingeniería Eléctrica Santiago Antúnez de Mayolo · FIEE · Universidad Nacional de Ingeniería, Lima, Perú.</p>
 </footer>
 
-<script src="js/script.js?v=9"></script>
+<script src="js/script.js?v=10"></script>
 </body>
 </html>

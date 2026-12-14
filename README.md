@@ -8,7 +8,7 @@ Todo el contenido está en la carpeta **`data/`**. Para cambiar algo, abre el ar
 
 | Archivo | Qué contiene |
 |---|---|
-| `data/eventos.json` | Eventos y anuncios. `fecha` en formato `AAAA-MM-DD`. Los eventos pasados se marcan solos como "Realizado"; sin fecha se muestran como "Convocatoria abierta". |
+| `data/eventos.json` | Noticias (comunicados y eventos). `publicado` = fecha en que se publicó (`AAAA-MM-DD`); ordena la lista. `fecha` y `hora` = cuándo es el evento (opcional); cuando ese día pasa, el botón de inscripción o reunión se oculta solo. |
 | `data/cursos.json` | **Los 112 cursos** (49 obligatorios + 63 electivos): `codigo`, `descripcion` y `enlace`. Pega en `enlace` la carpeta de Drive del curso y su tarjeta mostrará el botón **Ver archivos**. Los obligatorios en Materiales, los electivos en Cursos de carrera. |
 | `data/materiales.json` | Carpeta de Drive de cada ciclo. Si un curso obligatorio aún no tiene `enlace` propio, su botón abre la carpeta del ciclo. |
 | `data/junta.json` | Junta directiva en orden: las 4 primeras personas salen arriba. |
@@ -20,6 +20,7 @@ Ejemplo de un evento nuevo (copia el bloque, pégalo dentro de los corchetes `[ 
 
 ```json
 {
+  "publicado": "2027-03-28",
   "fecha": "2027-04-10",
   "hora": "6:00 p. m.",
   "titulo": "Charla: protección de sistemas de potencia",
