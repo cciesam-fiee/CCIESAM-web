@@ -60,3 +60,9 @@ fotos/            imágenes del sitio
 
 ## Software (`data/software.json`)
 Cada programa: `nombre`, `cat` (CAL, POT, TRA, ELE, CAD), `uso`, `licencia` (LIB = libre, EST = gratis para estudiantes, COM = comercial), `lic_txt`, `web` (sitio oficial), `color`, `archivos` (enlace a la carpeta de Drive con instalador y guía; vacío = "próximamente") y `guia`.
+
+## Mapa del SEIN (`data/sein.json`)
+- `centrales`: `nombre`, `tipo` (HID, TER, SOL, EOL), `mw`, `empresa`, `region`, `lat`, `lon`, `dato`.
+- `subestaciones`: `id`, `nombre`, `lat`, `lon` (500 kV).
+- `lineas`: `nombre`, `via` (lista de ids de subestaciones en orden), `desc`.
+- El contorno del Perú está en `data/peru.geo.json` (Natural Earth, dominio público) y Leaflet en `vendor/leaflet/` (licencia BSD-2).

@@ -1,0 +1,293 @@
+{
+  "actualizado": "2026-12-17",
+  "nota": "Mapa esquemático con fines educativos: las ubicaciones son aproximadas y las líneas se dibujan en trazo recto entre subestaciones, no siguen su recorrido real. Las potencias son cifras publicadas por el Minem, las empresas y la prensa especializada.",
+  "tipos": {
+    "HID": [
+      "Hidroeléctrica",
+      "#3ba7ff"
+    ],
+    "TER": [
+      "Térmica a gas",
+      "#ff8a3d"
+    ],
+    "SOL": [
+      "Solar",
+      "#ffd23f"
+    ],
+    "EOL": [
+      "Eólica",
+      "#4fd18b"
+    ]
+  },
+  "centrales": [
+    {
+      "nombre": "Complejo Mantaro (C.H. Santiago Antúnez de Mayolo + Restitución)",
+      "tipo": "HID",
+      "mw": 1008,
+      "empresa": "Electroperú",
+      "region": "Huancavelica",
+      "lat": -12.31,
+      "lon": -74.57,
+      "dato": "La central hidroeléctrica más grande del Perú. Lleva el nombre del ingeniero que da nombre a nuestro centro: Santiago Antúnez de Mayolo (798 MW) y, aguas abajo, Restitución (210 MW)."
+    },
+    {
+      "nombre": "C.H. Cerro del Águila",
+      "tipo": "HID",
+      "mw": 583,
+      "empresa": "Kallpa Generación",
+      "region": "Huancavelica",
+      "lat": -12.4,
+      "lon": -74.7,
+      "dato": "Aprovecha el mismo río Mantaro, aguas abajo del complejo de Electroperú."
+    },
+    {
+      "nombre": "C.H. Chaglla",
+      "tipo": "HID",
+      "mw": 468,
+      "empresa": "Empresa de Generación Huallaga",
+      "region": "Huánuco",
+      "lat": -9.8,
+      "lon": -75.92,
+      "dato": "Una de las hidroeléctricas más grandes del país, sobre el río Huallaga."
+    },
+    {
+      "nombre": "C.H. Cañón del Pato",
+      "tipo": "HID",
+      "mw": 266,
+      "empresa": "Kallpa Generación",
+      "region": "Áncash",
+      "lat": -8.82,
+      "lon": -77.85,
+      "dato": "Diseñada por Santiago Antúnez de Mayolo; sus túneles atraviesan la roca del cañón del río Santa."
+    },
+    {
+      "nombre": "C.H. Huinco",
+      "tipo": "HID",
+      "mw": 258,
+      "empresa": "Orygen",
+      "region": "Lima",
+      "lat": -11.77,
+      "lon": -76.48,
+      "dato": "Central subterránea en la cuenca del río Santa Eulalia, clave para el suministro de Lima."
+    },
+    {
+      "nombre": "C.H. Cheves",
+      "tipo": "HID",
+      "mw": 176,
+      "empresa": "Statkraft",
+      "region": "Lima",
+      "lat": -10.92,
+      "lon": -76.82,
+      "dato": "Central de pasada en las cuencas de los ríos Huaura y Checras; opera desde 2015."
+    },
+    {
+      "nombre": "C.T. Chilca 1",
+      "tipo": "TER",
+      "mw": 963,
+      "empresa": "ENGIE Energía Perú",
+      "region": "Lima",
+      "lat": -12.51,
+      "lon": -76.72,
+      "dato": "Ciclo combinado a gas natural de Camisea, en el polo térmico de Chilca."
+    },
+    {
+      "nombre": "C.T. Kallpa",
+      "tipo": "TER",
+      "mw": 908,
+      "empresa": "Kallpa Generación",
+      "region": "Lima",
+      "lat": -12.5,
+      "lon": -76.74,
+      "dato": "Ciclo combinado a gas natural; una de las centrales que más energía produce en el país."
+    },
+    {
+      "nombre": "C.T. Fénix",
+      "tipo": "TER",
+      "mw": 565,
+      "empresa": "Fénix Power Perú",
+      "region": "Lima",
+      "lat": -12.54,
+      "lon": -76.77,
+      "dato": "Ciclo combinado a gas natural en Chilca."
+    },
+    {
+      "nombre": "C.T. Ventanilla",
+      "tipo": "TER",
+      "mw": 485,
+      "empresa": "Orygen",
+      "region": "Callao",
+      "lat": -11.87,
+      "lon": -77.12,
+      "dato": "Ciclo combinado a gas natural al norte de Lima."
+    },
+    {
+      "nombre": "C.T. Puerto Bravo (Nodo Energético del Sur)",
+      "tipo": "TER",
+      "mw": 616,
+      "empresa": "Samay I (grupo Kallpa)",
+      "region": "Arequipa",
+      "lat": -17.02,
+      "lon": -72.0,
+      "dato": "Central de reserva del Nodo Energético del Sur, en Mollendo; opera con turbinas duales."
+    },
+    {
+      "nombre": "C.T. Ilo 31 e Ilo 41 (Nodo Energético)",
+      "tipo": "TER",
+      "mw": 1290,
+      "empresa": "ENGIE Energía Perú",
+      "region": "Moquegua",
+      "lat": -17.6,
+      "lon": -71.35,
+      "dato": "Centrales duales de reserva en Ilo; hoy queman diésel a la espera del gas del sur."
+    },
+    {
+      "nombre": "C.S. Rubí",
+      "tipo": "SOL",
+      "mw": 144,
+      "empresa": "Orygen",
+      "region": "Moquegua",
+      "lat": -17.06,
+      "lon": -71.1,
+      "dato": "Una de las centrales solares más grandes del Perú, en el desierto de Moquegua."
+    },
+    {
+      "nombre": "C.S. Clemesí",
+      "tipo": "SOL",
+      "mw": 115,
+      "empresa": "Orygen",
+      "region": "Moquegua",
+      "lat": -17.12,
+      "lon": -71.22,
+      "dato": "La otra gran planta solar de Orygen en Moquegua."
+    },
+    {
+      "nombre": "C.E. Punta Lomitas",
+      "tipo": "EOL",
+      "mw": 296,
+      "empresa": "ENGIE Energía Perú",
+      "region": "Ica",
+      "lat": -14.65,
+      "lon": -75.9,
+      "dato": "El parque eólico más grande del Perú al entrar en operación en 2023 (260 MW + ampliación de 36,4 MW); abastece a la mina Quellaveco."
+    },
+    {
+      "nombre": "C.E. Wayra I y Wayra Extensión",
+      "tipo": "EOL",
+      "mw": 309,
+      "empresa": "Orygen",
+      "region": "Ica",
+      "lat": -15.3,
+      "lon": -75.1,
+      "dato": "Complejo eólico en Marcona (132 MW + 177 MW); junto a Wayra Solar formará un complejo híbrido."
+    }
+  ],
+  "subestaciones": [
+    {
+      "id": "chilca",
+      "nombre": "S.E. Chilca",
+      "lat": -12.52,
+      "lon": -76.73
+    },
+    {
+      "id": "carab",
+      "nombre": "S.E. Carabayllo",
+      "lat": -11.86,
+      "lon": -77.03
+    },
+    {
+      "id": "chimb",
+      "nombre": "S.E. Chimbote",
+      "lat": -9.1,
+      "lon": -78.52
+    },
+    {
+      "id": "truj",
+      "nombre": "S.E. Trujillo",
+      "lat": -8.08,
+      "lon": -79.0
+    },
+    {
+      "id": "nina",
+      "nombre": "S.E. La Niña",
+      "lat": -6.17,
+      "lon": -80.05
+    },
+    {
+      "id": "piura",
+      "nombre": "S.E. Piura",
+      "lat": -5.22,
+      "lon": -80.62
+    },
+    {
+      "id": "poroma",
+      "nombre": "S.E. Poroma",
+      "lat": -14.85,
+      "lon": -74.95
+    },
+    {
+      "id": "ocona",
+      "nombre": "S.E. Ocoña",
+      "lat": -16.43,
+      "lon": -72.9
+    },
+    {
+      "id": "sanjose",
+      "nombre": "S.E. San José",
+      "lat": -16.55,
+      "lon": -71.85
+    },
+    {
+      "id": "montalvo",
+      "nombre": "S.E. Montalvo",
+      "lat": -17.15,
+      "lon": -70.95
+    },
+    {
+      "id": "colca",
+      "nombre": "S.E. Colcabamba (Mantaro)",
+      "lat": -12.36,
+      "lon": -74.62
+    },
+    {
+      "id": "yara",
+      "nombre": "S.E. Yarabamba",
+      "lat": -16.56,
+      "lon": -71.47
+    }
+  ],
+  "lineas": [
+    {
+      "nombre": "Corredor norte 500 kV",
+      "via": [
+        "chilca",
+        "carab",
+        "chimb",
+        "truj",
+        "nina",
+        "piura"
+      ],
+      "desc": "Lleva la energía del polo de Chilca y Lima hacia el norte del país."
+    },
+    {
+      "nombre": "Corredor sur costero 500 kV",
+      "via": [
+        "chilca",
+        "poroma",
+        "ocona",
+        "sanjose",
+        "montalvo"
+      ],
+      "desc": "Une Lima con Arequipa y Moquegua por la costa; recibe la energía eólica y solar del sur."
+    },
+    {
+      "nombre": "Mantaro – Marcona – Socabaya – Montalvo 500 kV",
+      "via": [
+        "colca",
+        "poroma",
+        "yara",
+        "montalvo"
+      ],
+      "desc": "Unos 917 km entre Huancavelica, Ica, Arequipa y Moquegua."
+    }
+  ]
+}
