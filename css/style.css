@@ -595,3 +595,21 @@ html{scrollbar-color:#2f6fb8 #0b1f38}
 .pbtn{gap:10px}
 .pbtn .led{margin:0;background:#ff9f43;box-shadow:0 0 6px #ff9f43}
 @media(prefers-reduced-motion:reduce){.led{animation:none}}
+
+/* ===== Tanda 5 ===== */
+.strip .rot{color:var(--copper)}
+/* flujo de potencia permanente en los conductores */
+.tower .flow{fill:none;stroke:#bfe9ff;stroke-width:2.2;stroke-linecap:round;stroke-dasharray:2 22;opacity:.8;animation:flow2 2.2s linear infinite;pointer-events:none}
+@keyframes flow2{to{stroke-dashoffset:-48}}
+@media(prefers-reduced-motion:reduce){.tower .flow{animation:none;opacity:0}}
+/* leyenda de simbología en el cajetín */
+.cj-ley{grid-column:1/-1}
+.cj-ley ul{list-style:none;margin:6px 0 0;padding:0;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.cj-ley li{display:grid;grid-template-columns:30px 1fr;column-gap:8px;align-items:center}
+.cj-ley svg{grid-row:span 2;width:28px;height:28px;fill:none;stroke:var(--cyan);stroke-width:1.8;stroke-linecap:round}
+.cj-ley li b{font-size:12px}
+.cj-ley em{font-style:normal;font-size:10.5px;color:#8fb0d4}
+@media(max-width:900px){.cj-ley ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* noticias: pulsador al pasar el mouse */
+.nc::after{content:"ABRIR ⚡";position:absolute;left:50%;bottom:12px;transform:translate(-50%,8px);font:700 10.5px "B612 Mono",monospace;letter-spacing:1.5px;background:var(--cyan);color:#0b1f38;padding:5px 10px;border-radius:2px;opacity:0;transition:.18s;pointer-events:none;box-shadow:0 0 14px #7fd3ff88}
+.nc:hover::after,.nc:focus-visible::after{opacity:1;transform:translate(-50%,0)}

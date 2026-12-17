@@ -260,3 +260,9 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
   const t = () => { k.textContent = f.format(new Date()); };
   t(); setInterval(t, 1000);
 })();
+
+/* puntos de corriente recorriendo los conductores */
+document.querySelectorAll('.tower .cond').forEach((p, i) => {
+  const f = p.cloneNode(); f.setAttribute('class', 'flow'); f.style.animationDelay = `${-i * 0.37}s`;
+  p.after(f);
+});
