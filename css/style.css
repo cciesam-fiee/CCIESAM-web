@@ -613,3 +613,49 @@ html{scrollbar-color:#2f6fb8 #0b1f38}
 /* noticias: pulsador al pasar el mouse */
 .nc::after{content:"ABRIR ⚡";position:absolute;left:50%;bottom:12px;transform:translate(-50%,8px);font:700 10.5px "B612 Mono",monospace;letter-spacing:1.5px;background:var(--cyan);color:#0b1f38;padding:5px 10px;border-radius:2px;opacity:0;transition:.18s;pointer-events:none;box-shadow:0 0 14px #7fd3ff88}
 .nc:hover::after,.nc:focus-visible::after{opacity:1;transform:translate(-50%,0)}
+
+/* ===== Prácticas y empleo ===== */
+.pr-flow{width:100%;height:auto;margin:10px 0 26px;overflow:visible}
+.pf-l path{stroke:var(--navy);stroke-width:2.5;fill:none}
+.pf-dots path{stroke:var(--copper);stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:2 26;animation:flow2 2.4s linear infinite}
+.pf-n circle,.pf-n path{fill:#fff;stroke:var(--navy);stroke-width:2.2;stroke-linejoin:round}
+.pf-n:first-of-type path{fill:none}
+.pf-n text{font:700 13px B612,sans-serif;fill:var(--navy);text-anchor:middle}
+.pf-n .kv{font:400 11px "B612 Mono",monospace;fill:var(--copper)}
+@media(prefers-reduced-motion:reduce){.pf-dots path{animation:none}}
+@media(max-width:700px){.pr-flow{display:none}}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.sg{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:9px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--sc);padding:16px 18px;transition:transform .15s,box-shadow .15s}
+.sg:hover{transform:translateY(-2px);box-shadow:0 8px 20px #14365f1a}
+.sg:focus-visible{outline:3px solid var(--sc);outline-offset:2px}
+.sg.on{background:color-mix(in srgb,var(--sc) 10%,#fff);box-shadow:0 0 0 2px var(--sc)}
+.sg-t{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.sg-t b{font-size:18px;color:var(--navy)}
+.sg-t em{font:700 11px "B612 Mono",monospace;font-style:normal;background:var(--sc);color:#fff;padding:3px 8px;border-radius:2px;white-space:nowrap}
+.sg-r{font-size:15px;line-height:1.45;color:#1b2b40}
+.sg-w{font-size:13.5px;color:#56657a;line-height:1.45}
+.sg-w small{display:block;font:700 10.5px "B612 Mono",monospace;letter-spacing:1px;text-transform:uppercase;color:var(--sc);margin-bottom:2px}
+.sg-e{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto}
+.sg-e i{font-style:normal;font:400 11.5px "B612 Mono",monospace;padding:3px 7px;border:1px solid var(--line);background:#f6f8fb;color:#33445c}
+@media(max-width:900px){.seg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.seg{grid-template-columns:1fr}}
+.conv-h{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-top:40px;border-bottom:2px solid var(--navy);padding-bottom:8px}
+.conv-h h3{margin:0;font-size:22px}
+.conv-h span{font:400 12.5px "B612 Mono",monospace;color:var(--copper)}
+.conv-h span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#46e08a;box-shadow:0 0 6px #46e08a;margin-right:7px;vertical-align:1px}
+.conv-n{font-size:13.5px;color:#56657a;margin:10px 0 14px}
+.conv{display:grid;gap:10px}
+.cv{display:grid;grid-template-columns:200px 1fr auto;gap:18px;align-items:center;background:#fff;border:1px solid var(--line);border-left:5px solid var(--sc);padding:14px 18px}
+.cv-a{display:flex;flex-direction:column;gap:3px}
+.cv-s{font:700 10.5px "B612 Mono",monospace;letter-spacing:1px;text-transform:uppercase;color:var(--sc)}
+.cv-a b{font-size:17px;color:var(--navy)}
+.cv-b h4{margin:0 0 3px;font-size:16px;line-height:1.35}
+.cv-b span{font-size:14px;color:#56657a}
+.cv-c{display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.cv-c small{font:400 11px "B612 Mono",monospace;color:#7a8797}
+.cv-0{padding:18px;background:#fff;border:1px dashed var(--line);color:#56657a;margin:0}
+.cv-all{justify-self:start}
+.conv-f{font-size:13px;color:#56657a;margin-top:14px}
+.conv-f a{color:var(--copper)}
+@media(max-width:760px){.cv{grid-template-columns:1fr;gap:8px}.cv-c{align-items:flex-start;flex-direction:row;justify-content:space-between;align-items:center}}
+.conv-n{margin:10px 0 14px!important;padding:0!important;max-width:none}

@@ -45,3 +45,9 @@ js/script.js      lee data/*.json y dibuja la página
 data/             contenido editable
 fotos/            imágenes del sitio
 ```
+
+## Prácticas y empleo (`data/practicas.json`)
+- `actualizado`: fecha de la última revisión (AAAA-MM-DD).
+- `segmentos`: rol de cada parte del sistema eléctrico y empresas de referencia (GEN, TRA, DIS, OPE, REG, FAB).
+- `convocatorias`: avisos abiertos. Campos: `empresa`, `segmento` (id), `puesto`, `para` (ciclo o egresado), `lugar`, `enlace`, `visto` (AAAA-MM-DD).
+- Una tarea programada de Claude revisa las fuentes cada 2 días y actualiza este archivo.

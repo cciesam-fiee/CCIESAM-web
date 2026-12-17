@@ -221,8 +221,9 @@ document.querySelectorAll('main section[id]').forEach((s) => spy.observe(s));
 
 /* ---------- Carga de datos ---------- */
 const get = (f) => fetch('data/' + f, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
-Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json', 'electivos.json'].map(get))
-  .then(([config, eventos, materiales, cursos, junta, malla, electivos]) => {
+Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json', 'electivos.json', 'practicas.json'].map(get))
+  .then(([config, eventos, materiales, cursos, junta, malla, electivos, practicas]) => {
+    try { renderPracticas(Array.isArray(practicas) ? {} : practicas); } catch (e) { console.error(e); }
     D = { config: Array.isArray(config) ? {} : config, eventos, materiales, cursos, junta, electivos };
     EBY = Object.fromEntries(electivos.map((c) => [c.codigo, c]));
     MALLA = malla;
@@ -233,6 +234,42 @@ Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'j
     renderConfig(); renderEventos(); renderMateriales(); renderJunta();
     if (location.hash === '#electivos') irElectivos();
   });
+/* ---------- Prácticas y empleo ---------- */
+const fd = (s) => fmtCorta(new Date(s + 'T12:00:00'));
+const SEGC = { GEN: '#ee7a1d', TRA: '#2f8fe0', DIS: '#5fa12e', OPE: '#c9a227', REG: '#7b3fc4', FAB: '#6d7c91' };
+let segSel = '';
+function renderPracticas(P) {
+  const S = P.segmentos || [], C = P.convocatorias || [];
+  if (!S.length) return;
+  const cuenta = (id) => C.filter((c) => c.segmento === id).length;
+  const segs = () => {
+    $('#seg').innerHTML = S.map((s) => `<button class="sg${segSel === s.id ? ' on' : ''}" type="button" data-sg="${s.id}" style="--sc:${SEGC[s.id] || '#6d7c91'}">
+      <span class="sg-t"><b>${esc(s.nombre)}</b>${cuenta(s.id) ? `<em>${cuenta(s.id)} abierta${cuenta(s.id) > 1 ? 's' : ''}</em>` : ''}</span>
+      <span class="sg-r">${esc(s.rol)}</span>
+      <span class="sg-w"><small>Qué harías ahí</small>${esc(s.trabajo)}</span>
+      <span class="sg-e">${s.empresas.map((e) => `<i>${esc(e)}</i>`).join('')}</span></button>`).join('');
+  };
+  const lista = () => {
+    const L = C.filter((c) => !segSel || c.segmento === segSel);
+    const nom = (id) => (S.find((s) => s.id === id) || {}).nombre || '';
+    $('#conv').innerHTML = L.length ? L.map((c) => `<article class="cv" style="--sc:${SEGC[c.segmento] || '#6d7c91'}">
+        <div class="cv-a"><span class="cv-s">${esc(nom(c.segmento))}</span><b>${esc(c.empresa)}</b></div>
+        <div class="cv-b"><h4>${esc(c.puesto)}</h4><span>${esc(c.para)}${c.lugar ? ' · ' + esc(c.lugar) : ''}</span></div>
+        <div class="cv-c">${c.visto ? `<small>visto el ${esc(fd(c.visto))}</small>` : ''}${url(c.enlace) ? `<a class="btn" href="${esc(url(c.enlace))}" target="_blank" rel="noopener">Ver aviso</a>` : ''}</div></article>`).join('')
+      : `<p class="cv-0">${segSel ? `Ahora no hay convocatorias abiertas en ${esc(nom(segSel))}.` : 'Ahora no hay convocatorias abiertas.'} Revisamos cada 2 días.</p>`;
+    if (segSel) $('#conv').insertAdjacentHTML('afterbegin', `<button class="btn ghost cv-all" type="button" data-sg="">Ver todas las convocatorias</button>`);
+  };
+  segs(); lista();
+  $('#pr-upd').textContent = P.actualizado ? `Revisado el ${fd(P.actualizado)} · se actualiza cada 2 días` : '';
+  $('#pr-nota').textContent = P.nota || '';
+  $('#pr-fuentes').innerHTML = (P.fuentes || []).length ? 'Fuentes: ' + P.fuentes.map((f) => `<a href="${esc(url(f.url))}" target="_blank" rel="noopener">${esc(f.nombre)}</a>`).join(' · ') : '';
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-sg]');
+    if (!b) return;
+    segSel = segSel === b.dataset.sg ? '' : b.dataset.sg;
+    segs(); lista();
+  });
+}
 })();
 
 /* barra de energización: avanza con el scroll */
