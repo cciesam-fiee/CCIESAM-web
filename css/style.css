@@ -909,3 +909,34 @@ nav a[aria-current],nav a.on{color:#fff}
 .np{border-radius:999px;background:#eef4ff;border-color:var(--line);color:var(--royal);font:700 10px Montserrat,sans-serif}
 .np::before,.np::after{content:none}
 .share{background:linear-gradient(135deg,#0b2a6b,#1557d6);border-radius:22px}
+
+/* ===== Ajustes: cuadrícula, junta y tarjetas de curso ===== */
+:root{--gridb:linear-gradient(#1557d612 1px,transparent 1px),linear-gradient(90deg,#1557d612 1px,transparent 1px);--gridw:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px)}
+.hero{background-image:var(--gridb),linear-gradient(160deg,#e9f2ff 0%,#f7fbff 55%,#dcebff 100%);background-size:24px 24px,24px 24px,100% 100%}
+.sec:not(.dark):not(.soft){background-color:#fff;background-image:var(--gridb);background-size:24px 24px}
+.soft,.strip{background-color:var(--soft);background-image:var(--gridb);background-size:24px 24px}
+.dark{background-image:var(--gridw),linear-gradient(135deg,#0b2a6b 0%,#1146b3 100%);background-size:24px 24px,24px 24px,100% 100%}
+.wire{background-color:var(--soft);background-image:var(--gridb);background-size:24px 24px}
+/* junta: retrato completo (sin recortar la cara) con marco azul */
+.pp .av,.pp .av:has(img){width:140px;height:auto;aspect-ratio:3/4;border-radius:16px;box-shadow:0 0 0 4px #fff,0 0 0 7px var(--royal),0 8px 18px #0b2a6b33;margin:8px 0 18px;background:#fff}
+.pp .av img{object-fit:cover;object-position:50% 30%}
+.pp .av:not(:has(img)){border-radius:16px}
+/* tarjeta de curso */
+.mc{padding:0;gap:0;border:2px solid #cfe0fb;border-radius:18px;overflow:hidden;background:#fff;box-shadow:0 8px 20px #1557d614}
+.mc-hd{position:relative;padding:18px 18px 16px;background-color:#f1f6ff;background-image:var(--gridb);background-size:14px 14px;border-bottom:2px dashed #c3d7f7;box-shadow:inset 0 6px 0 var(--c)}
+.mc .code{display:inline-block;background:var(--navy);color:#fff;font:800 11.5px Montserrat,sans-serif;letter-spacing:1px;padding:4px 10px;border-radius:4px}
+.cr-b{position:absolute;top:14px;right:14px;width:52px;height:52px;border-radius:50%;background:linear-gradient(180deg,#1f63e6,#0f47b8);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 3px #fff,0 4px 10px #1557d655;line-height:1}
+.cr-b b{font:900 italic 20px Montserrat,sans-serif}
+.cr-b small{font:700 8.5px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.5px;margin-top:2px}
+.mc-hd h3{margin:12px 62px 0 0;font:800 18px/1.25 Montserrat,sans-serif;color:var(--navy)}
+.mc-hd .lns{margin-top:10px}
+.mc-bd{display:flex;flex-direction:column;gap:12px;padding:16px 18px 18px;flex:1}
+.mc-d{margin:0;font-size:14.5px;line-height:1.55;color:#24375c}
+.mc .meta{margin:0;font-size:13px;color:#4b5d80;background:#f4f8ff;border:1px solid #dde8fb;border-radius:10px;padding:8px 10px;line-height:1.45}
+.mc .meta span{display:block;font:800 10px Montserrat,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--royal);margin-bottom:2px}
+.mc .btn{align-self:stretch;justify-content:center;margin-top:auto}
+.mc .na{margin-top:auto;font-size:13px;color:#4b5d80;border:1.5px dashed #c3d7f7;border-radius:12px;padding:10px 12px;text-align:center}
+.mc:hover{transform:translateY(-3px);box-shadow:0 14px 28px #1557d626}
+.pp .av,.pp .av:has(img){width:140px;height:186px;overflow:hidden}
+.pp .av img{width:100%;height:100%;display:block}
+@media(max-width:600px){.pp .av,.pp .av:has(img){width:116px;height:154px}}
