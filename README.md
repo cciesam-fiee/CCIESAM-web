@@ -51,3 +51,9 @@ fotos/            imágenes del sitio
 - `segmentos`: rol de cada parte del sistema eléctrico y empresas de referencia (GEN, TRA, DIS, OPE, REG, FAB).
 - `convocatorias`: avisos abiertos. Campos: `empresa`, `segmento` (id), `puesto`, `para` (ciclo o egresado), `lugar`, `enlace`, `visto` (AAAA-MM-DD).
 - Una tarea programada de Claude revisa las fuentes cada 2 días y actualiza este archivo.
+
+## Investigación (`data/investigacion.json`)
+- `lineas`, `pasos`: textos de la sección.
+- `congresos`: `nombre`, `desc`, `inicio`/`fin` (AAAA-MM-DD), `lugar`, `cierre` (fecha límite de envío; vacío = por anunciar), `alcance`, `enlace`. El estado (abierto/cerrado) se calcula solo con la fecha de hoy.
+- `accesos`: bases de datos (`tipo`: "UNI" o "Libre").
+- `papers`: `titulo`, `autores`, `fuente`, `por_que`, `tema`, `enlace` (DOI), `abierto` (true si es de acceso abierto).

@@ -221,8 +221,9 @@ document.querySelectorAll('main section[id]').forEach((s) => spy.observe(s));
 
 /* ---------- Carga de datos ---------- */
 const get = (f) => fetch('data/' + f, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
-Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json', 'electivos.json', 'practicas.json'].map(get))
-  .then(([config, eventos, materiales, cursos, junta, malla, electivos, practicas]) => {
+Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json', 'electivos.json', 'practicas.json', 'investigacion.json'].map(get))
+  .then(([config, eventos, materiales, cursos, junta, malla, electivos, practicas, investigacion]) => {
+    try { renderInvestigacion(Array.isArray(investigacion) ? {} : investigacion); } catch (e) { console.error(e); }
     try { renderPracticas(Array.isArray(practicas) ? {} : practicas); } catch (e) { console.error(e); }
     D = { config: Array.isArray(config) ? {} : config, eventos, materiales, cursos, junta, electivos };
     EBY = Object.fromEntries(electivos.map((c) => [c.codigo, c]));
@@ -269,6 +270,37 @@ function renderPracticas(P) {
     segSel = segSel === b.dataset.sg ? '' : b.dataset.sg;
     segs(); lista();
   });
+}
+/* ---------- Investigación ---------- */
+function renderInvestigacion(I) {
+  if (!I.congresos) return;
+  const MESC = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'dic'];
+  const d = (s) => new Date(s + 'T12:00:00');
+  const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+  $('#inv-lin').innerHTML = (I.lineas || []).map((l, i) => `<div class="ln-c"><span>${String(i + 1).padStart(2, '0')}</span><b>${esc(l.nombre)}</b><p>${esc(l.desc)}</p></div>`).join('');
+  $('#inv-pasos').innerHTML = (I.pasos || []).map((p) => `<li><b>${esc(p.t)}</b><span>${esc(p.d)}</span></li>`).join('');
+  $('#inv-upd').textContent = I.actualizado ? `Revisado el ${fd(I.actualizado)}` : '';
+  $('#inv-cong').innerHTML = I.congresos.slice().sort((a, b) => a.inicio.localeCompare(b.inicio)).map((c) => {
+    const ini = d(c.inicio), fin = c.fin ? d(c.fin) : null;
+    let est;
+    if (!c.cierre) est = '<em class="st st-p">Convocatoria por anunciar</em>';
+    else if (d(c.cierre) < hoy) est = '<em class="st st-c">Recepción de papers cerrada</em>';
+    else est = `<em class="st st-a">Envíos hasta el ${fd(c.cierre)}</em>`;
+    const dia = c.aprox ? '—' : ini.getDate() + (fin && fin.getDate() !== ini.getDate() ? '–' + fin.getDate() : '');
+    return `<article class="cg">
+      <div class="cg-d"><b>${dia}</b><span>${MESC[ini.getMonth()]} ${ini.getFullYear()}</span></div>
+      <div class="cg-b"><span class="cg-t">${esc(c.alcance)} · ${esc(c.lugar)}</span><h4>${esc(c.nombre)}</h4><p>${esc(c.desc)}</p>${est}</div>
+      ${url(c.enlace) ? `<a class="btn ghost" href="${esc(url(c.enlace))}" target="_blank" rel="noopener">Sitio web</a>` : ''}</article>`;
+  }).join('');
+  $('#inv-acc').innerHTML = (I.accesos || []).map((a) => `<a class="ac ${a.tipo === 'UNI' ? 'ac-u' : 'ac-l'}" href="${esc(url(a.enlace))}" target="_blank" rel="noopener">
+      <span class="ac-t">${a.tipo === 'UNI' ? 'Con tu cuenta UNI' : 'Acceso libre'}</span><b>${esc(a.nombre)}</b><p>${esc(a.desc)}</p><small>${esc(a.como)}</small></a>`).join('');
+  const B = I.biblioteca || {};
+  $('#inv-bib').innerHTML = B.enlace ? `Las guías y videos de acceso están en la <a href="${esc(url(B.enlace))}" target="_blank" rel="noopener">${esc(B.nombre)}</a>. Si no puedes entrar, escribe a <a href="mailto:${esc(B.correo)}">${esc(B.correo)}</a>.` : '';
+  $('#inv-pap').innerHTML = (I.papers || []).map((p) => `<article class="pa">
+      <div class="pa-h"><span class="pa-tm">${esc(p.tema)}</span>${p.abierto ? '<span class="pa-oa">Acceso abierto</span>' : '<span class="pa-u">Con tu cuenta UNI</span>'}</div>
+      <h4>${esc(p.titulo)}</h4><span class="pa-a">${esc(p.autores)}</span><span class="pa-f">${esc(p.fuente)}</span>
+      <p>${esc(p.por_que)}</p>
+      <a class="btn" href="${esc(url(p.enlace))}" target="_blank" rel="noopener">Leer el paper</a></article>`).join('');
 }
 })();
 

@@ -1,0 +1,151 @@
+{
+  "actualizado": "2026-12-17",
+  "lineas": [
+    { "nombre": "Estabilidad y seguridad", "desc": "Contingencias N-1, estabilidad de tensión, transitoria y de frecuencia en el SEIN y sistemas de prueba IEEE." },
+    { "nombre": "FACTS y electrónica de potencia", "desc": "SVC, STATCOM, compensación reactiva, convertidores grid-forming y HVDC." },
+    { "nombre": "Renovables y redes inteligentes", "desc": "Integración solar y eólica, almacenamiento con baterías, microrredes y generación distribuida." },
+    { "nombre": "Líneas y alta tensión", "desc": "Conductores HTLS, flecha y ampacidad, aislamiento, sobretensiones y puesta a tierra." },
+    { "nombre": "Protección y calidad de energía", "desc": "Coordinación de relés, fallas, armónicos, flicker y huecos de tensión." },
+    { "nombre": "Mercados y regulación", "desc": "Despacho económico, costos marginales, tarifas y planificación de la expansión." }
+  ],
+  "pasos": [
+    { "t": "Elige un problema", "d": "Algo concreto y medible: \"¿qué contingencia es más severa en el sistema IEEE 14 barras?\" funciona mejor que \"estudiar la estabilidad\"." },
+    { "t": "Revisa la literatura", "d": "Lee 10 a 20 papers recientes en IEEE Xplore o Scopus para saber qué ya se hizo y qué falta." },
+    { "t": "Busca un asesor", "d": "Un docente de la FIEE que trabaje el tema. Su experiencia te ahorra meses y suele ser el autor de correspondencia." },
+    { "t": "Simula o mide", "d": "DIgSILENT, MATLAB/Simulink, PSS/E, Python (pandapower) o ensayos de laboratorio. Guarda tus datos y scripts." },
+    { "t": "Escribe el paper", "d": "Plantilla IEEE a doble columna, 4 a 6 páginas: introducción, método, resultados, conclusiones y referencias." },
+    { "t": "Envía y presenta", "d": "Elige un congreso indexado, responde a los revisores y presenta tu trabajo. Tu primer paper ya cuenta para tu CV." }
+  ],
+  "congresos": [
+    {
+      "nombre": "IEEE PES GTD Latin America 2027",
+      "desc": "Congreso regional de la IEEE Power & Energy Society sobre generación, transmisión y distribución.",
+      "inicio": "2027-03-08", "fin": "2027-03-10",
+      "lugar": "Colombia",
+      "cierre": "2026-11-01",
+      "alcance": "Latinoamérica",
+      "enlace": "https://gtdla27.ieee.org.co/"
+    },
+    {
+      "nombre": "AEEES 2027 · 9th Asia Energy and Electrical Engineering Symposium",
+      "desc": "Energía e ingeniería eléctrica. Los organizadores indican que las actas se publican en IEEE Xplore.",
+      "inicio": "2027-03-19", "fin": "2027-03-22",
+      "lugar": "Chengdu, China",
+      "cierre": "2027-02-05",
+      "alcance": "Internacional",
+      "enlace": "https://www.aeees.org/"
+    },
+    {
+      "nombre": "ACEEE 2027 · Asia Conference on Energy and Electrical Engineering",
+      "desc": "Operación, planificación, estabilidad y control de sistemas de potencia. Fechas tomadas de un agregador de congresos: confírmalas con los organizadores.",
+      "inicio": "2027-07-23", "fin": "",
+      "lugar": "Tianjin, China",
+      "cierre": "2027-02-25",
+      "alcance": "Internacional",
+      "enlace": "https://www.myhuiban.com/conference/4299"
+    },
+    {
+      "nombre": "IEEE PES General Meeting 2027",
+      "desc": "El congreso anual más grande de la IEEE Power & Energy Society.",
+      "inicio": "2027-07-25", "fin": "2027-07-29",
+      "lugar": "San Francisco, EE. UU.",
+      "cierre": "2026-11-10",
+      "alcance": "Internacional",
+      "enlace": "https://pes-gm.org/"
+    },
+    {
+      "nombre": "IEEE INTERCON 2027",
+      "desc": "Congreso de la Sección Perú del IEEE en electrónica, ingeniería eléctrica y computación. Suele realizarse en agosto; la sede y las fechas de 2027 aún no se anuncian.",
+      "inicio": "2027-08-01", "fin": "", "aprox": true,
+      "lugar": "sede por anunciar",
+      "cierre": "",
+      "alcance": "Perú",
+      "enlace": "https://intercon.org.pe/"
+    },
+    {
+      "nombre": "IEEE AEES 2027 · Advanced Electrical and Energy Systems",
+      "desc": "Sistemas eléctricos y energéticos avanzados.",
+      "inicio": "2027-10-22", "fin": "2027-10-24",
+      "lugar": "Yangzhou, China",
+      "cierre": "2027-06-05",
+      "alcance": "Internacional",
+      "enlace": "https://www.aees.org/"
+    }
+  ],
+  "accesos": [
+    { "nombre": "IEEE Xplore", "desc": "La base principal de la carrera: revistas, congresos y normas IEEE en texto completo.", "como": "Biblioteca Virtual UNI → acceso remoto (lookproxy) con tu cuenta UNI.", "enlace": "https://uni.lookproxy.com", "tipo": "UNI" },
+    { "nombre": "ScienceDirect", "desc": "Revistas de Elsevier como Electric Power Systems Research o IJEPES.", "como": "Crea una cuenta con tu correo institucional UNI y activa el acceso remoto.", "enlace": "https://www.sciencedirect.com/", "tipo": "UNI" },
+    { "nombre": "Scopus", "desc": "Para buscar, ver citas y saber qué revistas y congresos están indexados.", "como": "La misma cuenta de ScienceDirect con tu correo UNI.", "enlace": "https://www.scopus.com/", "tipo": "UNI" },
+    { "nombre": "Web of Science", "desc": "Índice de revistas de alto impacto con análisis de citas.", "como": "Biblioteca Virtual UNI → acceso remoto (lookproxy).", "enlace": "https://uni.lookproxy.com", "tipo": "UNI" },
+    { "nombre": "IOP Science", "desc": "Revistas del Institute of Physics: materiales, física aplicada y energía.", "como": "Desde la red o el WiFi de la UNI.", "enlace": "https://iopscience.iop.org/", "tipo": "UNI" },
+    { "nombre": "Google Académico", "desc": "Buscador general; muchas veces enlaza a la versión PDF libre del paper.", "como": "Libre. Busca el título exacto entre comillas.", "enlace": "https://scholar.google.com/", "tipo": "Libre" },
+    { "nombre": "arXiv · eess.SY", "desc": "Preprints de sistemas y control, incluidos sistemas de potencia.", "como": "Libre, sin cuenta.", "enlace": "https://arxiv.org/list/eess.SY/recent", "tipo": "Libre" },
+    { "nombre": "Repositorio UNI", "desc": "Tesis de la UNI: ideal para ver qué ya se investigó en la FIEE.", "como": "Libre.", "enlace": "https://repositorio.uni.edu.pe/", "tipo": "Libre" }
+  ],
+  "biblioteca": { "nombre": "Biblioteca Virtual UNI", "enlace": "https://www.bibliotecacentral.uni.edu.pe/base-datos.html", "correo": "bibliotecavirtual@uni.edu.pe" },
+  "papers": [
+    {
+      "titulo": "Definition and Classification of Power System Stability",
+      "autores": "Kundur, Paserba, Ajjarapu et al. (IEEE/CIGRE)",
+      "fuente": "IEEE Transactions on Power Systems, 2004",
+      "por_que": "El paper que ordenó los tipos de estabilidad (de ángulo, de tensión y de frecuencia). Es la base de cualquier curso de análisis de sistemas de potencia.",
+      "tema": "Estabilidad",
+      "enlace": "https://doi.org/10.1109/TPWRS.2004.825981",
+      "abierto": false
+    },
+    {
+      "titulo": "Definition and Classification of Power System Stability – Revisited & Extended",
+      "autores": "Hatziargyriou, Milanović, Rahmann et al.",
+      "fuente": "IEEE Transactions on Power Systems, 2021",
+      "por_que": "La actualización para redes con mucha solar y eólica: añade la estabilidad por convertidores y la de resonancia. De acceso abierto.",
+      "tema": "Estabilidad",
+      "enlace": "https://doi.org/10.1109/TPWRS.2020.3041774",
+      "abierto": true
+    },
+    {
+      "titulo": "Foundations and Challenges of Low-Inertia Systems",
+      "autores": "Milano, Dörfler, Hug, Hill, Verbič",
+      "fuente": "Power Systems Computation Conference (PSCC), 2018",
+      "por_que": "¿Qué pasa con la frecuencia cuando las centrales con turbinas giratorias dan paso a los inversores? Un repaso muy claro de los retos de la baja inercia.",
+      "tema": "Renovables",
+      "enlace": "https://ieeexplore.ieee.org/document/8450880",
+      "abierto": false
+    },
+    {
+      "titulo": "Achieving a 100% Renewable Grid",
+      "autores": "Kroposki, Johnson, Zhang, Gevorgian, Denholm, Hodge, Hannegan",
+      "fuente": "IEEE Power and Energy Magazine, 2017",
+      "por_que": "Muy fácil de leer: cómo operar una red con muy alta participación de energía solar y eólica, con ejemplos reales.",
+      "tema": "Renovables",
+      "enlace": "https://doi.org/10.1109/MPE.2016.2637122",
+      "abierto": false
+    },
+    {
+      "titulo": "Control of Power Converters in AC Microgrids",
+      "autores": "Rocabert, Luna, Blaabjerg, Rodríguez",
+      "fuente": "IEEE Transactions on Power Electronics, 2012",
+      "por_que": "Explica los convertidores grid-forming, grid-feeding y grid-supporting. Es de los papers más citados de microrredes.",
+      "tema": "Electrónica de potencia",
+      "enlace": "https://doi.org/10.1109/TPEL.2012.2199334",
+      "abierto": false
+    },
+    {
+      "titulo": "Causes of the 2003 Major Grid Blackouts in North America and Europe",
+      "autores": "Andersson, Donalek, Farmer, Hatziargyriou, Kamwa, Kundur et al.",
+      "fuente": "IEEE Transactions on Power Systems, 2005",
+      "por_que": "Cómo una falla pequeña termina en un apagón de millones de usuarios, y qué recomendaciones dejó. Ideal para entender las contingencias en cascada.",
+      "tema": "Seguridad",
+      "enlace": "https://doi.org/10.1109/TPWRS.2005.857942",
+      "abierto": false
+    },
+    {
+      "titulo": "Flexible AC Transmission",
+      "autores": "Narain G. Hingorani",
+      "fuente": "IEEE Spectrum, 1993",
+      "por_que": "El artículo que popularizó los FACTS (SVC, TCSC, STATCOM). Corto, sin ecuaciones pesadas y con la visión original del concepto.",
+      "tema": "FACTS",
+      "enlace": "https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=%22Flexible%20AC%20transmission%22%20Hingorani",
+      "abierto": false
+    }
+  ]
+}
