@@ -221,8 +221,12 @@ document.querySelectorAll('main section[id]').forEach((s) => spy.observe(s));
 
 /* ---------- Carga de datos ---------- */
 const get = (f) => fetch('data/' + f, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : [])).catch(() => []);
-Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json', 'electivos.json', 'practicas.json', 'investigacion.json'].map(get))
-  .then(([config, eventos, materiales, cursos, junta, malla, electivos, practicas, investigacion]) => {
+Promise.all(['config.json', 'eventos.json', 'materiales.json', 'cursos.json', 'junta.json', 'malla.json', 'electivos.json', 'practicas.json', 'investigacion.json', 'software.json'].map(get))
+  .then(([config, eventos, materiales, cursos, junta, malla, electivos, practicas, investigacion, software]) => {
+    try { renderSoftware(Array.isArray(software) ? {} : software); } catch (e) { console.error(e); }
+    const hoy0 = new Date().toISOString().slice(0, 10);
+    const rp = $('#ro-prac'); if (rp && practicas.convocatorias) rp.textContent = practicas.convocatorias.length;
+    const rc = $('#ro-cong'); if (rc && investigacion.congresos) rc.textContent = investigacion.congresos.filter((c) => (c.fin || c.inicio) >= hoy0).length;
     try { renderInvestigacion(Array.isArray(investigacion) ? {} : investigacion); } catch (e) { console.error(e); }
     try { renderPracticas(Array.isArray(practicas) ? {} : practicas); } catch (e) { console.error(e); }
     D = { config: Array.isArray(config) ? {} : config, eventos, materiales, cursos, junta, electivos };
@@ -301,6 +305,36 @@ function renderInvestigacion(I) {
       <h4>${esc(p.titulo)}</h4><span class="pa-a">${esc(p.autores)}</span><span class="pa-f">${esc(p.fuente)}</span>
       <p>${esc(p.por_que)}</p>
       <a class="btn" href="${esc(url(p.enlace))}" target="_blank" rel="noopener">Leer el paper</a></article>`).join('');
+}
+/* ---------- Software y herramientas ---------- */
+let swCat = '';
+function renderSoftware(W) {
+  const L = W.software || [];
+  if (!L.length) return;
+  const C = W.categorias || {};
+  const LIC = { LIB: ['Libre / gratis', 'lc-l'], EST: ['Gratis para estudiantes', 'lc-e'], COM: ['Comercial', 'lc-c'] };
+  const ini = (n) => n.replace(/[^A-Za-zÁÉÍÓÚ0-9 ]/g, ' ').split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join('').toUpperCase();
+  const draw = () => {
+    $('#sw-f').innerHTML = `<button class="chip" data-sw="" aria-pressed="${!swCat}">Todos</button>` +
+      Object.entries(C).map(([k, n]) => `<button class="chip" data-sw="${k}" aria-pressed="${swCat === k}">${esc(n)}</button>`).join('');
+    $('#sw').innerHTML = L.filter((x) => !swCat || x.cat === swCat).map((x) => {
+      const [lt, lc] = LIC[x.licencia] || ['', ''];
+      const arch = url(x.archivos);
+      return `<article class="swc" style="--sc:${esc(x.color || '#2f6fb8')}">
+        <div class="swc-h"><span class="swc-i">${esc(ini(x.nombre))}</span><div><h4>${esc(x.nombre)}</h4><span class="swc-c">${esc(C[x.cat] || '')}</span></div></div>
+        <p class="swc-u"><small>Se usa en</small>${esc(x.uso)}</p>
+        <p class="swc-l"><span class="lc ${lc}">${lt}</span>${esc(x.lic_txt)}</p>
+        <div class="swc-b">${url(x.web) ? `<a class="btn ghost" href="${esc(url(x.web))}" target="_blank" rel="noopener">Web oficial</a>` : ''}
+          ${arch ? `<a class="btn" href="${esc(arch)}" target="_blank" rel="noopener">Instalador y guía</a>` : '<span class="swc-p">Instalador y guía · próximamente</span>'}</div></article>`;
+    }).join('');
+  };
+  draw();
+  $('#sw-nota').textContent = W.nota || '';
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-sw]');
+    if (!b) return;
+    swCat = b.dataset.sw; draw();
+  });
 }
 })();
 

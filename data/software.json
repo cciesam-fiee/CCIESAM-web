@@ -1,0 +1,167 @@
+{
+  "actualizado": "2026-12-17",
+  "categorias": {
+    "CAL": "Cálculo y programación",
+    "POT": "Sistemas de potencia",
+    "TRA": "Transitorios y alta tensión",
+    "ELE": "Circuitos y electrónica de potencia",
+    "CAD": "Diseño, planos e iluminación"
+  },
+  "nota": "Solo compartimos instaladores oficiales o gratuitos y guías de instalación. Para software comercial usa la licencia de estudiante del fabricante o la de los laboratorios de la FIEE.",
+  "software": [
+    {
+      "nombre": "MATLAB / Simulink",
+      "cat": "CAL",
+      "uso": "Métodos numéricos, control, máquinas, electrónica de potencia y casi cualquier simulación del curso.",
+      "licencia": "COM",
+      "lic_txt": "Comercial. Hay licencia de estudiante de pago y algunas universidades tienen licencia campus.",
+      "web": "https://www.mathworks.com/products/matlab.html",
+      "color": "#e8711a",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "GNU Octave",
+      "cat": "CAL",
+      "uso": "Alternativa libre a MATLAB: abre la mayoría de scripts .m de los cursos.",
+      "licencia": "LIB",
+      "lic_txt": "Libre y gratuito.",
+      "web": "https://octave.org/",
+      "color": "#0790c0",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "Python + pandapower",
+      "cat": "CAL",
+      "uso": "Flujos de carga, análisis de datos y automatización de estudios con código abierto.",
+      "licencia": "LIB",
+      "lic_txt": "Libre y gratuito.",
+      "web": "https://www.pandapower.org/",
+      "color": "#3572a5",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "DIgSILENT PowerFactory",
+      "cat": "POT",
+      "uso": "El estándar en el sector: flujos de carga, cortocircuito, estabilidad y protecciones. Lo usan COES y las empresas.",
+      "licencia": "EST",
+      "lic_txt": "Comercial. DIgSILENT ofrece licencia de estudiante (PF4S), licencia gratuita para tesis (PF4T) y demo de 30 días.",
+      "web": "https://www.digsilent.de/en/software-editions-licensing.html",
+      "color": "#c0392b",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "ETAP",
+      "cat": "POT",
+      "uso": "Sistemas de potencia e industriales: cortocircuito, coordinación de protecciones, arco eléctrico y flujos.",
+      "licencia": "EST",
+      "lic_txt": "Comercial. Tiene Student Edition para estudiantes de universidades con programa ETAP Power Lab.",
+      "web": "https://etap.com/industries/academia",
+      "color": "#2e7d32",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "PSS®E Xplore",
+      "cat": "POT",
+      "uso": "Planificación de la transmisión: flujos, estabilidad y contingencias, con el software de Siemens.",
+      "licencia": "EST",
+      "lic_txt": "Versión académica de prueba de Siemens para redes de hasta 50 barras.",
+      "web": "https://www.siemens.com/en-us/products/pss-software/psse-explore-academic-users/",
+      "color": "#009999",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "PowerWorld Simulator",
+      "cat": "POT",
+      "uso": "Flujos de carga visuales y muy didácticos; ideal para los primeros cursos de sistemas de potencia.",
+      "licencia": "EST",
+      "lic_txt": "Comercial, con versión educativa gratuita limitada en número de barras.",
+      "web": "https://www.powerworld.com/download-purchase/demo-software",
+      "color": "#1f5fd6",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "ATP-EMTP + ATPDraw",
+      "cat": "TRA",
+      "uso": "Transitorios electromagnéticos: maniobras, descargas atmosféricas y coordinación de aislamiento en Alta Tensión.",
+      "licencia": "LIB",
+      "lic_txt": "ATPDraw es gratuito; ATP se obtiene gratis firmando la licencia de un grupo de usuarios de EMTP-ATP.",
+      "web": "https://www.atpdraw.net/",
+      "color": "#7b3fc4",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "PSCAD",
+      "cat": "TRA",
+      "uso": "Transitorios y electrónica de potencia en detalle: HVDC, FACTS y renovables.",
+      "licencia": "EST",
+      "lic_txt": "Comercial, con edición gratuita limitada.",
+      "web": "https://www.pscad.com/",
+      "color": "#8e44ad",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "PSIM",
+      "cat": "ELE",
+      "uso": "Electrónica de potencia: convertidores, inversores y control de motores.",
+      "licencia": "EST",
+      "lic_txt": "Edición de estudiante gratuita a través de Altair One.",
+      "web": "https://altair.com/students",
+      "color": "#d4a800",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "LTspice",
+      "cat": "ELE",
+      "uso": "Circuitos eléctricos y electrónicos: simulación SPICE rápida y sin límites.",
+      "licencia": "LIB",
+      "lic_txt": "Gratuito.",
+      "web": "https://www.analog.com/en/resources/design-tools-and-calculators/ltspice-simulator.html",
+      "color": "#1b75bc",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "AutoCAD",
+      "cat": "CAD",
+      "uso": "Planos eléctricos, diagramas unifilares e instalaciones; lo piden en casi todas las prácticas.",
+      "licencia": "EST",
+      "lic_txt": "Comercial. Autodesk da licencia educativa gratuita a estudiantes verificados.",
+      "web": "https://www.autodesk.com/education/edu-software/overview",
+      "color": "#d32f2f",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "AutoCAD Electrical",
+      "cat": "CAD",
+      "uso": "Esquemas de control, tableros y listados de cables con bibliotecas eléctricas.",
+      "licencia": "EST",
+      "lic_txt": "Incluido en la licencia educativa gratuita de Autodesk.",
+      "web": "https://www.autodesk.com/education/edu-software/overview",
+      "color": "#b71c1c",
+      "archivos": "",
+      "guia": ""
+    },
+    {
+      "nombre": "DIALux evo",
+      "cat": "CAD",
+      "uso": "Cálculo de iluminación interior y exterior para Luminotecnia e Instalaciones.",
+      "licencia": "LIB",
+      "lic_txt": "Gratuito.",
+      "web": "https://www.dialux.com/",
+      "color": "#f0a020",
+      "archivos": "",
+      "guia": ""
+    }
+  ]
+}

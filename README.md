@@ -57,3 +57,6 @@ fotos/            imágenes del sitio
 - `congresos`: `nombre`, `desc`, `inicio`/`fin` (AAAA-MM-DD), `lugar`, `cierre` (fecha límite de envío; vacío = por anunciar), `alcance`, `enlace`. El estado (abierto/cerrado) se calcula solo con la fecha de hoy.
 - `accesos`: bases de datos (`tipo`: "UNI" o "Libre").
 - `papers`: `titulo`, `autores`, `fuente`, `por_que`, `tema`, `enlace` (DOI), `abierto` (true si es de acceso abierto).
+
+## Software (`data/software.json`)
+Cada programa: `nombre`, `cat` (CAL, POT, TRA, ELE, CAD), `uso`, `licencia` (LIB = libre, EST = gratis para estudiantes, COM = comercial), `lic_txt`, `web` (sitio oficial), `color`, `archivos` (enlace a la carpeta de Drive con instalador y guía; vacío = "próximamente") y `guia`.
