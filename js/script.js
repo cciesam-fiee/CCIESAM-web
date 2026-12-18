@@ -107,12 +107,19 @@ const INFO = () => Object.fromEntries((D.cursos || []).map((c) => [String(c.codi
 function cursoCard(c, col, sub, linkFallback) {
   const x = INFO()[c.codigo] || {}, l = url(x.enlace) || linkFallback || '';
   const reqs = c.requisitos.map((r) => esc(BY[r]?.nombre || EBY[r]?.nombre || r));
-  return `<article class="mk" style="--c:${col}">
+  const n = esc(c.nombre), L = esc(l);
+  const IC_LINK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>';
+  const IC_OK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+  const IC_GO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M9 8h7v7"/></svg>';
+  return `<article class="mk${l ? ' has-l' : ''}" style="--c:${col}">
     <div class="mk-in">
-      <h3>${esc(c.nombre)}</h3>
+      <h3>${l ? `<a class="mk-lk" href="${L}"${ext(l)}>${n}</a>` : n}</h3>
       <div class="mk-ft">
         <div class="mk-rq"><span>Requisitos</span><div>${reqs.length ? reqs.map((r) => `<i>${r}</i>`).join('') : '<i class="none">Ninguno</i>'}</div></div>
-        ${l ? `<a class="mk-go" href="${esc(l)}"${ext(l)} aria-label="Archivos de ${esc(c.nombre)}">Archivos <b aria-hidden="true">→</b></a>` : '<span class="mk-na">En preparación</span>'}
+        ${l ? `<div class="mk-act">
+          <button type="button" class="mk-ic mk-cp" data-u="${L}" title="Copiar enlace" aria-label="Copiar enlace de ${n}">${IC_LINK}${IC_OK}</button>
+          <a class="mk-ic mk-op" href="${L}"${ext(l)} title="Abrir archivos" aria-label="Abrir archivos de ${n}">${IC_GO}</a>
+        </div>` : '<span class="mk-na">En preparación</span>'}
       </div>
     </div>
   </article>`;
@@ -369,4 +376,13 @@ function renderSoftware(W) {
 document.querySelectorAll('.tower .cond').forEach((p, i) => {
   const f = p.cloneNode(); f.setAttribute('class', 'flow'); f.style.animationDelay = `${-i * 0.37}s`;
   p.after(f);
+});
+
+/* copiar enlace de un curso */
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('.mk-cp'); if (!b) return;
+  e.preventDefault();
+  const u = new URL(b.dataset.u, location.href).href;
+  const done = () => { b.classList.add('ok'); b.title = 'Enlace copiado'; setTimeout(() => { b.classList.remove('ok'); b.title = 'Copiar enlace'; }, 1600); };
+  (navigator.clipboard ? navigator.clipboard.writeText(u) : Promise.reject()).then(done).catch(() => { window.prompt('Copia el enlace:', u); });
 });
