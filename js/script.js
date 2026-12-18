@@ -110,8 +110,10 @@ function cursoCard(c, col, sub, linkFallback) {
   return `<article class="mk" style="--c:${col}">
     <div class="mk-in">
       <h3>${esc(c.nombre)}</h3>
-      <div class="mk-rq">${reqs.length ? reqs.map((r) => `<i>${r}</i>`).join('') : '<i class="none">Sin requisitos</i>'}</div>
-      ${l ? `<a class="mk-go" href="${esc(l)}"${ext(l)}>Archivos <b aria-hidden="true">→</b></a>` : '<span class="mk-na">Archivos en preparación</span>'}
+      <div class="mk-ft">
+        <div class="mk-rq"><span>Requisitos</span><div>${reqs.length ? reqs.map((r) => `<i>${r}</i>`).join('') : '<i class="none">Ninguno</i>'}</div></div>
+        ${l ? `<a class="mk-go" href="${esc(l)}"${ext(l)} aria-label="Archivos de ${esc(c.nombre)}">Archivos <b aria-hidden="true">→</b></a>` : '<span class="mk-na">En preparación</span>'}
+      </div>
     </div>
   </article>`;
 }

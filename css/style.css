@@ -973,3 +973,12 @@ nav a[aria-current],nav a.on{color:#fff}
 .mk-go:hover b{transform:translateX(3px)}
 .mk-na{margin-top:auto;align-self:flex-end;font:400 .82rem "DM Sans",system-ui,sans-serif;color:#9aa6bf}
 @media (max-width:600px){.mk-in{min-height:0;gap:12px}.mk h3{font-size:1.3rem}}
+/* tarjeta compacta */
+.mk-in{min-height:0;padding:18px 18px 16px 24px;gap:12px}
+.mk h3{font-size:1.32rem}
+.mk-ft{display:flex;align-items:flex-end;gap:14px;margin-top:auto}
+.mk-rq{flex:1;display:block;min-width:0}
+.mk-rq>span{display:block;font:500 .66rem "DM Sans",system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#9aa6bf;margin-bottom:6px}
+.mk-rq>div{display:flex;flex-wrap:wrap;gap:6px}
+.mk-go,.mk-na{margin-top:0;flex:none}
+.mk-go b{width:32px;height:32px}
