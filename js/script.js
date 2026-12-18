@@ -106,18 +106,12 @@ function desde(k) {
 const INFO = () => Object.fromEntries((D.cursos || []).map((c) => [String(c.codigo || '').toUpperCase(), c]));
 function cursoCard(c, col, sub, linkFallback) {
   const x = INFO()[c.codigo] || {}, l = url(x.enlace) || linkFallback || '';
-  const req = c.requisitos.length ? 'Requiere: ' + c.requisitos.map((r) => esc(BY[r]?.nombre || EBY[r]?.nombre || r)).join(', ') : 'Sin prerrequisitos';
-  return `<article class="mc" style="--c:${col}">
-    <div class="mc-hd">
-      <span class="code">${c.codigo}</span>
-      <span class="cr-b" title="${c.creditos} crédito${c.creditos > 1 ? 's' : ''}"><b>${c.creditos}</b><small>créd.</small></span>
+  const reqs = c.requisitos.map((r) => esc(BY[r]?.nombre || EBY[r]?.nombre || r));
+  return `<article class="mk" style="--c:${col}">
+    <div class="mk-in">
       <h3>${esc(c.nombre)}</h3>
-      ${EBY[c.codigo] ? `<div class="lns">${lineasDe(c).map((k) => `<span class="ln" style="--lc:${LINEAS[k][1]}" title="${LINEAS[k][0]}">${LINEAS[k][2]}</span>`).join('')}</div>` : ''}
-    </div>
-    <div class="mc-bd">
-      ${x.descripcion ? `<p class="mc-d">${esc(x.descripcion)}</p>` : ''}
-      <p class="meta"><span>${c.requisitos.length ? 'Requisitos' : 'Requisitos'}</span>${sub ? sub + ' · ' : ''}${req.replace('Requiere: ', '')}</p>
-      ${l ? `<a class="btn" href="${esc(l)}"${ext(l)}>${url(x.enlace) ? 'Ver archivos' : 'Ver archivos del ciclo'} →</a>` : '<span class="na">Archivos en preparación · ¿tienes material? compártelo</span>'}
+      <div class="mk-rq">${reqs.length ? reqs.map((r) => `<i>${r}</i>`).join('') : '<i class="none">Sin requisitos</i>'}</div>
+      ${l ? `<a class="mk-go" href="${esc(l)}"${ext(l)}>Archivos <b aria-hidden="true">→</b></a>` : '<span class="mk-na">Archivos en preparación</span>'}
     </div>
   </article>`;
 }
