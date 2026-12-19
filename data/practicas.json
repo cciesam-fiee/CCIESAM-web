@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16",
+  "actualizado": "2026-12-19",
   "nota": "Prácticas preprofesionales = estudiantes. Prácticas profesionales = egresados (hasta 1 año después de egresar).",
   "segmentos": [
     {
@@ -7,53 +7,86 @@
       "nombre": "Generación",
       "rol": "Producen la energía en centrales hidroeléctricas, térmicas a gas, solares y eólicas, y la venden al sistema.",
       "trabajo": "Operación y mantenimiento de centrales, protección de generadores, proyectos renovables, comercialización.",
-      "empresas": ["ENGIE Energía Perú", "Kallpa Generación", "Statkraft Perú", "Electroperú"]
+      "empresas": [
+        "ENGIE Energía Perú",
+        "Kallpa Generación",
+        "Statkraft Perú",
+        "Electroperú"
+      ]
     },
     {
       "id": "TRA",
       "nombre": "Transmisión",
       "rol": "Llevan la energía en alta y extra alta tensión (138 a 500 kV) desde las centrales hasta las ciudades y grandes clientes.",
       "trabajo": "Subestaciones, líneas de transmisión, protección y control, mantenimiento en caliente, proyectos de ampliación.",
-      "empresas": ["ISA Energía", "Conelsur", "Redesur"]
+      "empresas": [
+        "ISA Energía",
+        "Conelsur",
+        "Redesur"
+      ]
     },
     {
       "id": "DIS",
       "nombre": "Distribución",
       "rol": "Reducen la tensión y llevan la energía en media y baja tensión hasta cada casa, comercio e industria.",
       "trabajo": "Redes MT/BT, SCADA y centros de control, atención de fallas, pérdidas, conexiones, calidad de suministro.",
-      "empresas": ["Luz del Sur", "Pluz Energía", "Grupo Distriluz"]
+      "empresas": [
+        "Luz del Sur",
+        "Pluz Energía",
+        "Grupo Distriluz"
+      ]
     },
     {
       "id": "OPE",
       "nombre": "Operación del sistema",
       "rol": "Coordinan en tiempo real que la generación y la demanda del SEIN estén en equilibrio al menor costo y con seguridad.",
       "trabajo": "Despacho económico, estudios de estabilidad y contingencias, programación de la operación, mercado mayorista.",
-      "empresas": ["COES SINAC"]
+      "empresas": [
+        "COES SINAC"
+      ]
     },
     {
       "id": "REG",
       "nombre": "Regulación y Estado",
       "rol": "Fijan tarifas, dictan normas y supervisan que las empresas cumplan con la calidad y la seguridad del servicio.",
       "trabajo": "Regulación tarifaria, fiscalización, normativa técnica, planificación energética.",
-      "empresas": ["Osinergmin", "Ministerio de Energía y Minas"]
+      "empresas": [
+        "Osinergmin",
+        "Ministerio de Energía y Minas"
+      ]
     },
     {
       "id": "FAB",
       "nombre": "Fabricantes, ingeniería y servicios",
       "rol": "Diseñan, fabrican, instalan y prueban los equipos y proyectos que usan todas las demás empresas.",
       "trabajo": "Automatización de subestaciones, protección y control, tableros, pruebas FAT/SAT, ventas técnicas, proyectos EPC.",
-      "empresas": ["Siemens", "ABB", "Schneider Electric", "SATEL Perú"]
+      "empresas": [
+        "Siemens",
+        "ABB",
+        "Schneider Electric",
+        "SATEL Perú",
+        "Tecsur"
+      ]
     }
   ],
   "convocatorias": [
     {
+      "empresa": "SATEL Perú",
+      "segmento": "FAB",
+      "puesto": "Practicante Eléctrico MT/BT",
+      "para": "9.º o 10.º ciclo, o egresado",
+      "lugar": "Lima",
+      "enlace": "https://satel.hiringroom.com/jobs/get_vacancy/6aa9645c442e9e23a93fc5b5",
+      "visto": "2026-12-19"
+    },
+    {
       "empresa": "Luz del Sur",
       "segmento": "DIS",
-      "puesto": "Practicante de Ingeniería Eléctrica – Distribución (fallas, SCADA)",
-      "para": "Último ciclo o egresado",
-      "lugar": "Lima",
-      "enlace": "https://www.bumeran.com.pe/empleos-busqueda-luz-del-sur.html",
-      "visto": "2026-12-16"
+      "puesto": "Practicante de Análisis de Fallas y Datos",
+      "para": "Último ciclo o egresado (Eléctrica, Mecánica Eléctrica, Electrónica)",
+      "lugar": "Lima (San Juan de Miraflores)",
+      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-analisis-fallas-datos-luz-del-sur-lima-71420.html",
+      "visto": "2026-12-19"
     },
     {
       "empresa": "Pluz Energía",
@@ -74,28 +107,49 @@
       "visto": "2026-12-16"
     },
     {
-      "empresa": "SATEL Perú",
+      "empresa": "Pluz Energía",
+      "segmento": "DIS",
+      "puesto": "Practicante Profesional de Inspecciones (control de pérdidas)",
+      "para": "Egresados (Eléctrica, Mecánica Eléctrica, Electrónica, Mecatrónica)",
+      "lugar": "Lima (San Miguel)",
+      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-inspecciones-pluz-energia-lima-72036.html",
+      "visto": "2026-12-19"
+    },
+    {
+      "empresa": "Tecsur",
       "segmento": "FAB",
-      "puesto": "Practicante Eléctrico MT/BT",
-      "para": "9.º o 10.º ciclo, o egresado",
-      "lugar": "Lima",
-      "enlace": "https://www.bumeran.com.pe/empleos-busqueda-practicante-electrica.html",
-      "visto": "2026-12-16"
+      "puesto": "Practicante Profesional de Ingeniería Eléctrica – Área Procesos",
+      "para": "Egresados o bachilleres (Eléctrica, Mecánica Eléctrica, Industrial)",
+      "lugar": "Lima (San Juan de Miraflores)",
+      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-ingenieria-electrica-area-procesos-tecsur-lima-70380.html",
+      "visto": "2026-12-19"
     },
     {
       "empresa": "Luz del Sur",
       "segmento": "DIS",
-      "puesto": "Practicante de Análisis de Datos – Emergencias BT",
-      "para": "Egresados (Eléctrica, Industrial, Estadística, Ciencia de Datos)",
-      "lugar": "Lima",
-      "enlace": "https://www.bumeran.com.pe/empleos/practicante-de-analisis-de-datos-emergencias-bt-luz-del-sur-s.a.a.-1118688214.html",
-      "visto": "2026-12-16"
+      "puesto": "Practicante de Atención de Emergencias Eléctricas (análisis de datos)",
+      "para": "Egresados (Electrónica, Industrial, Estadística, Ciencia de Datos o afines)",
+      "lugar": "Lima (Santiago de Surco)",
+      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-atencion-emergencias-electricas-soporte-gestion-informacion-luz-del-sur-lim-72008.html",
+      "visto": "2026-12-19"
     }
   ],
   "fuentes": [
-    { "nombre": "Bumeran · practicante eléctrica", "url": "https://www.bumeran.com.pe/empleos-busqueda-practicante-electrica.html" },
-    { "nombre": "practicas.pe · Ingeniería Eléctrica", "url": "https://www.practicas.pe/preprofesionales-para-ingenieria-electrica-111.html" },
-    { "nombre": "Portal de empleo de Pluz", "url": "https://trabajaenpluz.jobs.hr.cloud.sap/search/?q=&locale=es_ES" },
-    { "nombre": "Siemens · empleos en Lima", "url": "https://jobs.siemens.com/es_ES/externaljobs/SearchJobs/?search=Lima" }
+    {
+      "nombre": "Bumeran · practicante eléctrica",
+      "url": "https://www.bumeran.com.pe/empleos-busqueda-practicante-electrica.html"
+    },
+    {
+      "nombre": "practicas.pe · Ingeniería Eléctrica",
+      "url": "https://www.practicas.pe/preprofesionales-para-ingenieria-electrica-111.html"
+    },
+    {
+      "nombre": "Portal de empleo de Pluz",
+      "url": "https://trabajaenpluz.jobs.hr.cloud.sap/search/?q=&locale=es_ES"
+    },
+    {
+      "nombre": "Siemens · empleos en Lima",
+      "url": "https://jobs.siemens.com/es_ES/externaljobs/SearchJobs/?search=Lima"
+    }
   ]
 }
