@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21",
+  "actualizado": "2026-12-23",
   "nota": "Prácticas preprofesionales = estudiantes. Prácticas profesionales = egresados (hasta 1 año después de egresar).",
   "segmentos": [
     {
@@ -67,7 +67,8 @@
         "ABB",
         "Schneider Electric",
         "SATEL Perú",
-        "Tecsur"
+        "Tecsur",
+        "Hitachi Energy"
       ]
     }
   ],
@@ -88,7 +89,7 @@
       "para": "Último ciclo o egresado (Eléctrica, Mecánica Eléctrica, Electrónica)",
       "lugar": "Lima (San Juan de Miraflores)",
       "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-analisis-fallas-datos-luz-del-sur-lima-71420.html",
-      "visto": "2026-12-21"
+      "visto": "2026-12-23"
     },
     {
       "empresa": "Pluz Energía",
@@ -106,7 +107,7 @@
       "para": "10.º ciclo o egresado (Eléctrica, Mecánica Eléctrica, Energía, Industrial o afines)",
       "lugar": "Lima (San Borja, híbrido)",
       "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-residencial-fiscalizacion-pluz-energia-lima-71440.html",
-      "visto": "2026-12-21"
+      "visto": "2026-12-23"
     },
     {
       "empresa": "Pluz Energía",
@@ -115,7 +116,7 @@
       "para": "Egresados (Eléctrica, Mecánica Eléctrica, Electrónica, Mecatrónica)",
       "lugar": "Lima (San Miguel)",
       "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-inspecciones-pluz-energia-lima-72036.html",
-      "visto": "2026-12-21"
+      "visto": "2026-12-23"
     },
     {
       "empresa": "Pluz Energía",
@@ -124,7 +125,7 @@
       "para": "Recién egresados (Eléctrica, Mecánica Eléctrica)",
       "lugar": "Lima (San Miguel)",
       "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-pro-mantenimiento-electrico-pluz-energia-lima-71907.html",
-      "visto": "2026-12-21"
+      "visto": "2026-12-23"
     },
     {
       "empresa": "Pluz Energía",
@@ -151,7 +152,16 @@
       "para": "Egresados o bachilleres (Eléctrica, Mecánica Eléctrica, Industrial)",
       "lugar": "Lima (San Juan de Miraflores)",
       "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-ingenieria-electrica-area-procesos-tecsur-lima-70380.html",
-      "visto": "2026-12-21"
+      "visto": "2026-12-23"
+    },
+    {
+      "empresa": "Hitachi Energy",
+      "segmento": "FAB",
+      "puesto": "Trainee – Global Service Trainee Program (BU Service HUB LATAM, 12 meses)",
+      "para": "Egresados recientes (Mecánica, Eléctrica, Automatización, Electrónica); inglés avanzado",
+      "lugar": "Lima (Lurín o San Isidro, híbrido)",
+      "enlace": "https://www.hitachienergy.com/latam/es/careers/open-jobs/details/JID3-226445",
+      "visto": "2026-12-23"
     },
     {
       "empresa": "Luz del Sur",
@@ -160,7 +170,7 @@
       "para": "Egresados (Electrónica, Industrial, Estadística, Ciencia de Datos o afines)",
       "lugar": "Lima (Santiago de Surco)",
       "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-atencion-emergencias-electricas-soporte-gestion-informacion-luz-del-sur-lim-72008.html",
-      "visto": "2026-12-21"
+      "visto": "2026-12-23"
     },
     {
       "empresa": "EGEMSA",
@@ -169,16 +179,7 @@
       "para": "Egresados (Ingeniería Eléctrica)",
       "lugar": "Cusco",
       "enlace": "https://www.practicas.pe/oferta-convocatoria-032-practicante-departamento-mantenimiento-electrico-egemsa-cusco-72310.html",
-      "visto": "2026-12-21"
-    },
-    {
-      "empresa": "Electro Puno",
-      "segmento": "DIS",
-      "puesto": "Practicante Profesional – Operaciones y Mantenimiento Zonal Lampa (cierra 22/12)",
-      "para": "Egresados (Eléctrica, Mecánica Eléctrica, Energía y afines)",
-      "lugar": "Puno (Lampa)",
-      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-area-operaciones-mantenimiento-zonal-lampa-electro-puno-puno-72282.html",
-      "visto": "2026-12-21"
+      "visto": "2026-12-23"
     }
   ],
   "fuentes": [
