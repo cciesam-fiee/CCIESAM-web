@@ -104,6 +104,36 @@ function desde(k) {
   return SINCE[k];
 }
 const INFO = () => Object.fromEntries((D.cursos || []).map((c) => [String(c.codigo || '').toUpperCase(), c]));
+/* ---------- ilustración de fondo para cada curso ---------- */
+const CICON = [
+  [/Álgebra/, '<path d="M12 8H7v32h5M36 8h5v32h-5"/><path d="M15 17h4M27 17h4M15 31h4M27 31h4M21 24h6"/>'],
+  [/Cálculo|Ecuaciones|Numéric|Optimiz/, '<path d="M30 6c-6 0-6 6-7 18s-1 18-7 18"/><path d="M33 24c3 0 3-6 7-6M8 30c4 0 4 6 8 6"/>'],
+  [/Probab|Estadíst/, '<path d="M4 40c8 0 10-30 20-30s12 30 20 30"/><path d="M24 10v30M4 40h40"/>'],
+  [/Química/, '<path d="M19 6h10M21 6v13L10 38a3 3 0 0 0 3 4h22a3 3 0 0 0 3-4L27 19V6"/><path d="M15 30h18"/>'],
+  [/Dibujo/, '<path d="M24 6l-12 34M24 6l12 34M24 6v-2"/><circle cx="24" cy="10" r="3"/><path d="M14 30c6 4 14 4 20 0"/>'],
+  [/Electromagnet/, '<path d="M10 14v12a14 14 0 0 0 28 0V14"/><path d="M10 14h8v12a6 6 0 0 0 12 0V14h8"/><path d="M6 6c4 3 4 7 0 10M42 6c-4 3-4 7 0 10"/>'],
+  [/Física|Fundamentos de Electricidad/, '<ellipse cx="24" cy="24" rx="18" ry="7"/><ellipse cx="24" cy="24" rx="18" ry="7" transform="rotate(60 24 24)"/><ellipse cx="24" cy="24" rx="18" ry="7" transform="rotate(-60 24 24)"/><circle cx="24" cy="24" r="2.5"/>'],
+  [/Computación|Algoritmos|Programación|Computador|Aprendizaje|Protocolos|Visión|Información|Digital|Microcontrol/, '<path d="M16 14L6 24l10 10M32 14l10 10-10 10M27 10l-6 28"/>'],
+  [/Medidas/, '<path d="M8 34a16 16 0 0 1 32 0"/><path d="M24 34l9-12M12 34h24"/><path d="M11 26l3 2M24 18v3M37 26l-3 2"/>'],
+  [/Circuitos Eléctricos/, '<path d="M4 24h8l3-7 5 14 5-14 5 14 3-7h11"/><circle cx="4" cy="24" r="2"/><circle cx="44" cy="24" r="2"/>'],
+  [/Electrónic|Dispositivos/, '<path d="M8 24h12M20 14v20M20 20l12-8v-6M20 28l12 8v6"/><path d="M28 34l4 2-1-4"/>'],
+  [/Control|Automatiz|Instrumentación/, '<rect x="16" y="16" width="14" height="10"/><path d="M4 21h8M30 21h14M38 21v12H10V25"/><circle cx="12" cy="21" r="3"/>'],
+  [/Turbomáquinas|Térmic|Fluidos|Termodin/, '<path d="M24 6c6 8 10 13 10 19a10 10 0 0 1-20 0c0-6 4-11 10-19z"/><path d="M20 28a4 4 0 0 0 4 4"/>'],
+  [/Sólidos/, '<path d="M6 34h36M10 34V22h28v12M14 22l10-10 10 10"/>'],
+  [/Máquinas|Diseño de Máquinas/, '<circle cx="24" cy="24" r="14"/><path d="M17 30V18l7 9 7-9v12"/><path d="M24 4v6M24 38v6M4 24h6M38 24h6"/>'],
+  [/Renovables|Solar/, '<circle cx="24" cy="20" r="7"/><path d="M24 5v4M24 31v4M9 20h4M35 20h4M13 9l3 3M35 9l-3 3M8 42l6-8h20l6 8z"/>'],
+  [/Centrales|Generación Distribuida/, '<circle cx="24" cy="24" r="14"/><path d="M14 24c3-7 7-7 10 0s7 7 10 0"/>'],
+  [/Líneas|Alta Tensión|Aislamiento|Electrificación Rural|Arco/, '<path d="M24 4L16 44M24 4l8 40M12 14h24M10 24h28M19 24l10 10M29 24L19 34M17 44h14"/>'],
+  [/Subestaciones|Tableros|Instalaciones|Electrotecnia|Electricidad Industrial|Mantenimiento|Diseño Eléctrico/, '<rect x="10" y="6" width="28" height="36" rx="2"/><path d="M16 14h6M26 14h6M16 22h16M16 30l4-4 4 4 4-4 4 4"/>'],
+  [/Iluminación/, '<path d="M17 30c-3-3-5-6-5-10a12 12 0 0 1 24 0c0 4-2 7-5 10v4H17z"/><path d="M18 40h12M24 20l-3 6h6l-3 6"/>'],
+  [/Potencia|Fallas|Transitorios|Calidad|Compensación|Laboratorio de Sistemas/, '<path d="M4 24c4-12 8-12 12 0s8 12 12 0 8-12 12 0"/><path d="M26 4l-6 14h8l-6 14"/>'],
+  [/Biomédica/, '<path d="M4 26h10l4-10 6 20 5-14 3 4h12"/>'],
+  [/Economía|Mercados|Tarificación|Valuación|Proyectos|Gestión|Regulación|Legislación|Planeamiento|Tesis|Fin de Carrera/, '<path d="M6 40h36M10 40V30M18 40V22M26 40V26M34 40V14"/><path d="M8 24l10-8 8 4 12-10"/>'],
+  [/Realidad|Ética|Redacción|Idioma|Inglés|Metodología/, '<path d="M24 12c-5-4-12-4-18-2v28c6-2 13-2 18 2 5-4 12-4 18-2V10c-6-2-13-2-18 2zM24 12v28"/>'],
+  [/./, '<path d="M27 4L12 27h10l-3 17 17-25H25z"/>'],
+];
+const cIcon = (n) => `<svg class="mk-bg" viewBox="0 0 48 48" aria-hidden="true">${CICON.find(([r]) => r.test(n))[1]}</svg>`;
+
 function cursoCard(c, col, sub, linkFallback) {
   const x = INFO()[c.codigo] || {}, l = url(x.enlace) || linkFallback || '';
   const reqs = c.requisitos.map((r) => esc(BY[r]?.nombre || EBY[r]?.nombre || r));
@@ -112,6 +142,7 @@ function cursoCard(c, col, sub, linkFallback) {
   const IC_OK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   const IC_GO = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 16L16 8M9 8h7v7"/></svg>';
   return `<article class="mk${l ? ' has-l' : ''}" style="--c:${col}">
+    ${cIcon(c.nombre)}
     <div class="mk-in">
       <h3>${l ? `<a class="mk-lk" href="${L}"${ext(l)}>${n}</a>` : n}</h3>
       <div class="mk-ft">
@@ -147,7 +178,7 @@ function renderMateriales() {
     const n = i + 1;
     if (matCiclo && matCiclo !== n) return '';
     const cs = MALLA.filter((c) => c.ciclo === n), fl = url(by[n]?.enlace);
-    return `<div class="mat-c" style="--cc:${n === 9 ? '#c9cfd6' : bandas(n)[0]}"><div class="mat-h cyc-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>${resistor(n)}
+    return `<div class="mat-c" style="--cc:${n === 9 ? '#c9cfd6' : bandas(n)[0]}"><div class="mat-h cyc-h"><div><h3>${o} ciclo</h3><span>${cs.length} cursos · ${cs.reduce((s, c) => s + c.creditos, 0)} créditos</span></div>
       ${fl ? `<a class="btn ghost" href="${esc(fl)}"${ext(fl)}>Carpeta completa del ciclo</a>` : ''}</div>
       <div class="mcs">${cs.map((c) => cursoCard(c, AREAS[c.area][1], '', fl)).join('')}</div></div>`;
   }).join('') + (matCiclo === 0 ? electivosHTML('') : '');
