@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-27",
+  "actualizado": "2026-12-29",
   "nota": "Prácticas preprofesionales = estudiantes. Prácticas profesionales = egresados (hasta 1 año después de egresar).",
   "segmentos": [
     {
@@ -83,31 +83,31 @@
       "visto": "2026-12-27"
     },
     {
-      "empresa": "Luz del Sur",
-      "segmento": "DIS",
-      "puesto": "Practicante de Análisis de Fallas y Datos",
-      "para": "Último ciclo o egresado (Eléctrica, Mecánica Eléctrica, Electrónica)",
-      "lugar": "Lima (San Juan de Miraflores)",
-      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-analisis-fallas-datos-luz-del-sur-lima-71420.html",
-      "visto": "2026-12-27"
-    },
-    {
       "empresa": "Pluz Energía",
       "segmento": "DIS",
       "puesto": "Trainee Pluz + Energía 2027",
       "para": "10.º ciclo o recién egresado",
       "lugar": "Lima",
       "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-TRAINEE-PLUZ-%2B-ENERGIA-LIMA/1338589762/",
-      "visto": "2026-12-27"
+      "visto": "2026-12-29"
     },
     {
       "empresa": "Pluz Energía",
       "segmento": "DIS",
-      "puesto": "Practicante Profesional de Residencial y Fiscalización",
-      "para": "10.º ciclo o egresado (Eléctrica, Mecánica Eléctrica, Energía, Industrial o afines)",
-      "lugar": "Lima (San Borja, híbrido)",
-      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-residencial-fiscalizacion-pluz-energia-lima-71440.html",
-      "visto": "2026-12-27"
+      "puesto": "Practicante Profesional de Inspecciones",
+      "para": "Egresados (Eléctrica, Mecánica Eléctrica, Electrónica o Mecatrónica)",
+      "lugar": "Lima (San Miguel)",
+      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-inspecciones-pluz-energia-lima-72036.html",
+      "visto": "2026-12-29"
+    },
+    {
+      "empresa": "Tecsur",
+      "segmento": "FAB",
+      "puesto": "Practicante Profesional de Ingeniería Eléctrica (Área Procesos)",
+      "para": "Egresados o bachilleres (Eléctrica, Mecánica Eléctrica, Industrial o afines), sin prácticas profesionales previas",
+      "lugar": "Lima (San Juan de Miraflores)",
+      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-ingenieria-electrica-area-procesos-tecsur-lima-70380.html",
+      "visto": "2026-12-29"
     },
     {
       "empresa": "Pluz Energía",
@@ -116,7 +116,16 @@
       "para": "Egresados (Eléctrica, Mecánica Eléctrica, Mecatrónica, Industrial o afines)",
       "lugar": "Lima",
       "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-PRACTICANTE-PROFESIONAL-LIMA/1339088662/",
-      "visto": "2026-12-27"
+      "visto": "2026-12-29"
+    },
+    {
+      "empresa": "Pluz Energía",
+      "segmento": "DIS",
+      "puesto": "Practicante Profesional Comercial (Gerencia Comercial: análisis e indicadores)",
+      "para": "Egresados (Eléctrica, Industrial, Sistemas, Estadística, Administración o afines)",
+      "lugar": "Lima",
+      "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-PRACTICANTE-PROFESIONAL-COMERCIAL-LIMA/1338544562/",
+      "visto": "2026-12-29"
     },
     {
       "empresa": "Hitachi Energy",
