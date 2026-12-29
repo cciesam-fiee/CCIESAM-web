@@ -134,3 +134,19 @@ input::placeholder{color:#5f7296}
 .ac-t,.r-t b,.sg-w small{color:var(--cyan)!important}
 .lead,p,li,.meta,small{color:#b4c6ea}
 .pq a span,.brk-l{color:#b4c6ea!important}
+
+/* cajetín a todo lo ancho bajo la torre */
+.cajetin{width:100%!important;max-width:none!important;min-width:0!important;margin:14px 0 0!important;table-layout:auto}
+.cajetin td{padding:8px 12px!important;white-space:nowrap}
+.cajetin td.cj-p{white-space:normal;min-width:170px}
+#clk{font-variant-numeric:tabular-nums}
+.cajetin{table-layout:fixed;font-size:11.5px!important}
+.cajetin td{white-space:normal!important;padding:7px 9px!important;line-height:1.3}
+.cajetin td.cj-p{min-width:0;width:22%}
+.cajetin small{font-size:8.5px!important;letter-spacing:.6px}
+@media (max-width:1200px){
+  .cajetin,.cajetin tbody{display:block}
+  .cajetin tr{display:grid;grid-template-columns:repeat(4,1fr)}
+  .cajetin td{display:block;border-width:0 1px 1px 0!important}
+  .cajetin td.cj-p{width:auto;grid-column:span 2}
+}
