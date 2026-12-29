@@ -495,3 +495,42 @@ nav a.on,.nav a.on,nav a[aria-current]{color:#0b2a6b!important}
 .nz-tipo,.nz-x{background:#0b2a6b!important;color:#fff!important}
 #menu span{background:#0b2a6b!important}
 @media(max-width:900px){nav{background:#fff!important;border-bottom:1px solid #cfe2f3;box-shadow:0 10px 20px #0b2a6b14}}
+
+/* ===== más celeste ===== */
+.sec.soft:not(#_),#eventos.sec:not(#_){background-color:#e3f3fd!important}
+.hero{background-color:#e6f4fd!important}
+header,.hdr{border-bottom:2px solid #7fcdf3!important}
+.foot:not(#_),.ft:not(#_){background:#e3f3fd!important}
+.rot svg{background:#36a9e8!important;color:#fff!important}
+.rot b{background:#36a9e8!important;color:#fff!important}
+.head h2::before,.head h2::after{color:#36a9e8!important}
+/* tarjetas: cabecera/acento celeste */
+.mk:not(#_),.ln-c:not(#_),.pa:not(#_),.swc:not(#_),.sg:not(#_),.ac:not(#_){background:linear-gradient(180deg,#eaf6fe 0,#fff 46px)!important}
+.mk:hover,.ln-c:hover,.pa:hover,.swc:hover,.ac:hover,.cg:hover,.cv:hover,.seg .sg:hover{background:#d9effc!important}
+.mat-c:not(#_),.ruta:not(#_){background:#f2f9fe!important;border-color:#a9dcf6!important}
+.mat-h{border-bottom-color:#7fcdf3!important}
+.mk-rq i,.sg-e i,.pa-u,.pa-oa,.st,.lc{background:#dcf1fd!important;border-color:#a9dcf6!important;color:#0b4f86!important}
+.mk::before{background:#36a9e8!important}
+.mk-bg{stroke:#36a9e8!important;opacity:.22!important}
+/* chips y botones de ciclo sin seleccionar */
+.chip.cyc,#software .filters .chip,.filters.sub .chip{background:linear-gradient(180deg,#eaf6fe,#d4eefc)!important;color:#0b2a6b!important;box-shadow:inset 0 1px 0 #fff,0 4px 0 #9fd6f3,0 8px 14px #0b2a6b14!important}
+.chip.cyc:hover{box-shadow:inset 0 1px 0 #fff,0 5px 0 #9fd6f3,0 10px 18px #0b2a6b1a!important}
+.filters.sub:not(#_){background:#eaf6fe!important;border-color:#a9dcf6!important}
+/* plan: barras y suma */
+.rv-eq:not(#_){background:#e3f3fd}
+.rv-ob{background:#8fd0f4!important}
+.rv-bar:hover .rv-ob{background:#5dbbee!important}
+.rv-gap{border-color:#36a9e8!important;background:repeating-linear-gradient(135deg,transparent 0 6px,#36a9e833 6px 7px)!important}
+.rv-leg .k1{background:#8fd0f4!important}
+/* prácticas, pasos, junta */
+.pf-n circle,.pf-n path{fill:#e3f3fd!important;stroke:#1557d6!important}
+.pf-l path{stroke:#7fcdf3!important}.pf-dots path{stroke:#1557d6!important}
+.pasos li::before{background:#36a9e8!important;box-shadow:0 3px 0 #1580c9!important}
+.pasos::before{border-top-color:#7fcdf3!important}
+.pp:not(#_){background:linear-gradient(180deg,#dff1fd 0,#fff 90px)!important;border-color:#a9dcf6!important}
+.pp .av:not(#_){box-shadow:0 0 0 2px #36a9e8!important}
+.inv-n,.share:not(#_){background:#e3f3fd!important;border-left-color:#36a9e8!important}
+.cajetin:not(#_){background:#f2f9fe!important}
+.cajetin td{border-color:#a9dcf6!important}
+.soc a:not(#_){background:#e3f3fd!important;border-color:#a9dcf6!important;box-shadow:0 3px 0 #9fd6f3}
+.rot b{background:#1580c9!important}.rot svg{background:#1580c9!important}h1 .mark,.mark,.hero-text h1 span{color:#1588d0!important}.pasos li::before{background:#1580c9!important;box-shadow:0 3px 0 #0b5f99!important}
