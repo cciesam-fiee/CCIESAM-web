@@ -534,3 +534,16 @@ header,.hdr{border-bottom:2px solid #7fcdf3!important}
 .cajetin td{border-color:#a9dcf6!important}
 .soc a:not(#_){background:#e3f3fd!important;border-color:#a9dcf6!important;box-shadow:0 3px 0 #9fd6f3}
 .rot b{background:#1580c9!important}.rot svg{background:#1580c9!important}h1 .mark,.mark,.hero-text h1 span{color:#1588d0!important}.pasos li::before{background:#1580c9!important;box-shadow:0 3px 0 #0b5f99!important}
+
+/* cuadrícula en celeste más fuerte */
+.sec:not(#_),.sec:not(#_):nth-of-type(even),.soft:not(#_){
+  background-image:
+    radial-gradient(620px 380px at 0% 0%,#36a9e81f,transparent 70%),
+    radial-gradient(760px 460px at 100% 100%,#1557d614,transparent 70%),
+    linear-gradient(#36a9e840 1px,transparent 1px),linear-gradient(90deg,#36a9e840 1px,transparent 1px),
+    linear-gradient(#36a9e824 1px,transparent 1px),linear-gradient(90deg,#36a9e824 1px,transparent 1px)!important;
+  background-size:100% 100%,100% 100%,120px 120px,120px 120px,24px 24px,24px 24px!important;
+  background-position:0 0,0 0,center top,center top,center top,center top!important;
+  background-repeat:no-repeat,no-repeat,repeat,repeat,repeat,repeat!important;
+}
+.hero:not(#_){background-image:radial-gradient(900px 500px at 80% 20%,#36a9e826,transparent 60%),linear-gradient(#36a9e840 1px,transparent 1px),linear-gradient(90deg,#36a9e840 1px,transparent 1px),linear-gradient(#36a9e824 1px,transparent 1px),linear-gradient(90deg,#36a9e824 1px,transparent 1px)!important;background-size:100% 100%,120px 120px,120px 120px,24px 24px,24px 24px!important}
