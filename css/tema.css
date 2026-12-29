@@ -540,10 +540,10 @@ header,.hdr{border-bottom:2px solid #7fcdf3!important}
   background-image:
     radial-gradient(620px 380px at 0% 0%,#36a9e81f,transparent 70%),
     radial-gradient(760px 460px at 100% 100%,#1557d614,transparent 70%),
-    linear-gradient(#36a9e840 1px,transparent 1px),linear-gradient(90deg,#36a9e840 1px,transparent 1px),
-    linear-gradient(#36a9e824 1px,transparent 1px),linear-gradient(90deg,#36a9e824 1px,transparent 1px)!important;
+    linear-gradient(#36a9e88c 1px,transparent 1px),linear-gradient(90deg,#36a9e88c 1px,transparent 1px),
+    linear-gradient(#36a9e84d 1px,transparent 1px),linear-gradient(90deg,#36a9e84d 1px,transparent 1px)!important;
   background-size:100% 100%,100% 100%,120px 120px,120px 120px,24px 24px,24px 24px!important;
   background-position:0 0,0 0,center top,center top,center top,center top!important;
   background-repeat:no-repeat,no-repeat,repeat,repeat,repeat,repeat!important;
 }
-.hero:not(#_){background-image:radial-gradient(900px 500px at 80% 20%,#36a9e826,transparent 60%),linear-gradient(#36a9e840 1px,transparent 1px),linear-gradient(90deg,#36a9e840 1px,transparent 1px),linear-gradient(#36a9e824 1px,transparent 1px),linear-gradient(90deg,#36a9e824 1px,transparent 1px)!important;background-size:100% 100%,120px 120px,120px 120px,24px 24px,24px 24px!important}
+.hero:not(#_){background-image:radial-gradient(900px 500px at 80% 20%,#36a9e826,transparent 60%),linear-gradient(#36a9e88c 1px,transparent 1px),linear-gradient(90deg,#36a9e88c 1px,transparent 1px),linear-gradient(#36a9e84d 1px,transparent 1px),linear-gradient(90deg,#36a9e84d 1px,transparent 1px)!important;background-size:100% 100%,120px 120px,120px 120px,24px 24px,24px 24px!important}
