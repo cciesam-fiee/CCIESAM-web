@@ -237,3 +237,37 @@ input::placeholder{color:#5f7296}
 .mk:hover .mk-bg{opacity:.45;transform:rotate(-6deg) scale(1.05)}
 .mk-ft{gap:10px!important}
 .mk-na{font-size:.72rem!important;position:relative;z-index:2}
+
+/* ===== Materiales: sobrio (bordes rectos, Montserrat, paleta mate) ===== */
+.filters.sub{background:#0d2556!important;border:1px solid #2a4a85!important;border-radius:0!important;padding:14px!important;margin-top:4px!important}
+.filters.sub .chip{border-radius:0!important;background:#13306a!important;color:#d5e2f7!important;border:1px solid #2a4a85!important;box-shadow:none!important;font:600 .8rem Montserrat,sans-serif!important}
+.filters.sub .chip[aria-pressed="true"]{background:#e6eefc!important;color:#0b2a6b!important;border-color:#e6eefc!important}
+.filters.sub .chip i{border-radius:0!important}
+
+.mat-c:not(#_){border-radius:0!important;background:#0d2556!important;border:1px solid #2a4a85!important;box-shadow:none!important}
+.mat-c.elec-intro{padding:22px 26px!important}
+.mat-h h3{font:900 italic 1.45rem Montserrat,sans-serif!important;letter-spacing:.01em}
+.mat-h span{font:500 .82rem Montserrat,sans-serif!important;color:#9fb3d6!important}
+.mat-c .btn.ghost{border-radius:0!important}
+
+.mk:not(#_){border-radius:0!important;background:#122d63!important;border:1px solid #2a4a85!important;box-shadow:none!important}
+.mk::before{width:3px!important;background:color-mix(in srgb,var(--c) 55%,#9fb3d6)!important}
+.mk::after{display:none!important}
+.mk:hover{transform:none!important;border-color:#9fb3d6!important;background:#15346f!important}
+.mk h3,.mk-lk{font:700 .95rem/1.25 Montserrat,sans-serif!important;color:#f1f5fc!important;letter-spacing:0}
+.mk:hover h3{color:#fff!important}
+.mk-rq>span{font:600 .58rem Montserrat,sans-serif!important;letter-spacing:.14em!important;color:#8ea6cf!important}
+.mk-rq i{border-radius:0!important;background:#0d2556!important;border:1px solid #24427c;color:#c6d4ec!important;font:500 .7rem Montserrat,sans-serif!important}
+.mk-bg{stroke:#9fb3d6!important;opacity:.16!important;stroke-width:1.4}
+.mk:hover .mk-bg{opacity:.26!important;transform:none!important}
+.mk-ic{border-radius:0!important;background:#0b2a6b!important;box-shadow:none!important;border:1px solid #3d5f9c}
+.mk-ic:hover{background:#e6eefc!important;color:#0b2a6b!important}
+.mk-na{font:500 .7rem Montserrat,sans-serif!important;color:#8ea6cf!important}
+
+.chip.cyc{border-radius:0!important;font-family:Montserrat,sans-serif!important;background:linear-gradient(180deg,#16336f,#112a5c)!important;color:#d5e2f7!important}
+.chip.cyc[aria-pressed="true"]{background:linear-gradient(180deg,#f4f8ff,#d9e5f7)!important;color:#0b2a6b!important;box-shadow:inset 0 1px 0 #fff,0 4px 0 #8ea6cf,0 8px 14px #02102f88!important}
+.chip.cyc[aria-pressed="true"]:active{box-shadow:inset 0 1px 0 #fff,0 1px 0 #8ea6cf!important}
+.elec-intro .mat-h{border:0!important;margin:0!important;padding:0!important}
+.share{border-radius:0!important;background:#0d2556!important;border:1px solid #2a4a85!important;border-left:4px solid #e6eefc!important;box-shadow:none!important}
+.share .btn{border-radius:0!important;background:#e6eefc!important;color:#0b2a6b!important;box-shadow:none!important}
+.share .btn:hover{background:#fff!important}
