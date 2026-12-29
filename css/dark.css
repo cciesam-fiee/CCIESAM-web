@@ -345,3 +345,11 @@ input::placeholder{color:#5f7296}
   .rv-phase span{font-size:.58rem}
   .pq a{border-right:0!important;border-bottom:1px solid #2a4a85!important}
 }
+/* suma más compacta */
+.rv-eq>div{padding:14px 20px!important}
+.rv-eq b{font-size:1.75rem!important}
+.rv-eq span{margin-top:4px!important;font-size:.78rem!important}
+.rv-eq small{font-size:.7rem!important}
+.rv-eq i{width:34px!important;font-size:1.1rem!important}
+.ruta:not(#_){margin-top:8px}
+@media (max-width:900px){.rv-eq b{font-size:1.5rem!important}}
