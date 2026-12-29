@@ -1,158 +1,176 @@
 {
-  "actualizado": "2026-12-29",
-  "nota": "Prácticas preprofesionales = estudiantes. Prácticas profesionales = egresados (hasta 1 año después de egresar).",
-  "segmentos": [
-    {
-      "id": "GEN",
-      "nombre": "Generación",
-      "rol": "Producen la energía en centrales hidroeléctricas, térmicas a gas, solares y eólicas, y la venden al sistema.",
-      "trabajo": "Operación y mantenimiento de centrales, protección de generadores, proyectos renovables, comercialización.",
-      "empresas": [
-        "ENGIE Energía Perú",
-        "Kallpa Generación",
-        "Statkraft Perú",
-        "Electroperú",
-        "EGEMSA"
-      ]
-    },
-    {
-      "id": "TRA",
-      "nombre": "Transmisión",
-      "rol": "Llevan la energía en alta y extra alta tensión (138 a 500 kV) desde las centrales hasta las ciudades y grandes clientes.",
-      "trabajo": "Subestaciones, líneas de transmisión, protección y control, mantenimiento en caliente, proyectos de ampliación.",
-      "empresas": [
-        "ISA Energía",
-        "Conelsur",
-        "Redesur"
-      ]
-    },
-    {
-      "id": "DIS",
-      "nombre": "Distribución",
-      "rol": "Reducen la tensión y llevan la energía en media y baja tensión hasta cada casa, comercio e industria.",
-      "trabajo": "Redes MT/BT, SCADA y centros de control, atención de fallas, pérdidas, conexiones, calidad de suministro.",
-      "empresas": [
-        "Luz del Sur",
-        "Pluz Energía",
-        "Grupo Distriluz",
-        "Electro Puno"
-      ]
-    },
-    {
-      "id": "OPE",
-      "nombre": "Operación del sistema",
-      "rol": "Coordinan en tiempo real que la generación y la demanda del SEIN estén en equilibrio al menor costo y con seguridad.",
-      "trabajo": "Despacho económico, estudios de estabilidad y contingencias, programación de la operación, mercado mayorista.",
-      "empresas": [
-        "COES SINAC"
-      ]
-    },
-    {
-      "id": "REG",
-      "nombre": "Regulación y Estado",
-      "rol": "Fijan tarifas, dictan normas y supervisan que las empresas cumplan con la calidad y la seguridad del servicio.",
-      "trabajo": "Regulación tarifaria, fiscalización, normativa técnica, planificación energética.",
-      "empresas": [
-        "Osinergmin",
-        "Ministerio de Energía y Minas"
-      ]
-    },
-    {
-      "id": "FAB",
-      "nombre": "Fabricantes, ingeniería y servicios",
-      "rol": "Diseñan, fabrican, instalan y prueban los equipos y proyectos que usan todas las demás empresas.",
-      "trabajo": "Automatización de subestaciones, protección y control, tableros, pruebas FAT/SAT, ventas técnicas, proyectos EPC.",
-      "empresas": [
-        "Siemens",
-        "ABB",
-        "Schneider Electric",
-        "SATEL Perú",
-        "Tecsur",
-        "Hitachi Energy"
-      ]
-    }
-  ],
-  "convocatorias": [
-    {
-      "empresa": "SATEL Perú",
-      "segmento": "FAB",
-      "puesto": "Practicante Eléctrico MT/BT",
-      "para": "9.º o 10.º ciclo, o egresado",
-      "lugar": "Lima",
-      "enlace": "https://satel.hiringroom.com/jobs/get_vacancy/6aa9645c442e9e23a93fc5b5",
-      "visto": "2026-12-27"
-    },
-    {
-      "empresa": "Pluz Energía",
-      "segmento": "DIS",
-      "puesto": "Trainee Pluz + Energía 2027",
-      "para": "10.º ciclo o recién egresado",
-      "lugar": "Lima",
-      "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-TRAINEE-PLUZ-%2B-ENERGIA-LIMA/1338589762/",
-      "visto": "2026-12-29"
-    },
-    {
-      "empresa": "Pluz Energía",
-      "segmento": "DIS",
-      "puesto": "Practicante Profesional de Inspecciones",
-      "para": "Egresados (Eléctrica, Mecánica Eléctrica, Electrónica o Mecatrónica)",
-      "lugar": "Lima (San Miguel)",
-      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-inspecciones-pluz-energia-lima-72036.html",
-      "visto": "2026-12-29"
-    },
-    {
-      "empresa": "Tecsur",
-      "segmento": "FAB",
-      "puesto": "Practicante Profesional de Ingeniería Eléctrica (Área Procesos)",
-      "para": "Egresados o bachilleres (Eléctrica, Mecánica Eléctrica, Industrial o afines), sin prácticas profesionales previas",
-      "lugar": "Lima (San Juan de Miraflores)",
-      "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-ingenieria-electrica-area-procesos-tecsur-lima-70380.html",
-      "visto": "2026-12-29"
-    },
-    {
-      "empresa": "Pluz Energía",
-      "segmento": "DIS",
-      "puesto": "Practicante Profesional – Pluz Soluciones (gestión de proyectos y operaciones)",
-      "para": "Egresados (Eléctrica, Mecánica Eléctrica, Mecatrónica, Industrial o afines)",
-      "lugar": "Lima",
-      "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-PRACTICANTE-PROFESIONAL-LIMA/1339088662/",
-      "visto": "2026-12-29"
-    },
-    {
-      "empresa": "Pluz Energía",
-      "segmento": "DIS",
-      "puesto": "Practicante Profesional Comercial (Gerencia Comercial: análisis e indicadores)",
-      "para": "Egresados (Eléctrica, Industrial, Sistemas, Estadística, Administración o afines)",
-      "lugar": "Lima",
-      "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-PRACTICANTE-PROFESIONAL-COMERCIAL-LIMA/1338544562/",
-      "visto": "2026-12-29"
-    },
-    {
-      "empresa": "Hitachi Energy",
-      "segmento": "FAB",
-      "puesto": "Trainee – Global Service Trainee Program (BU Service HUB LATAM, 12 meses)",
-      "para": "Egresados recientes (Mecánica, Eléctrica, Automatización, Electrónica); inglés avanzado",
-      "lugar": "Lima (Lurín o San Isidro, híbrido)",
-      "enlace": "https://www.hitachienergy.com/latam/es/careers/open-jobs/details/JID3-226445",
-      "visto": "2026-12-27"
-    }
-  ],
-  "fuentes": [
-    {
-      "nombre": "Bumeran · practicante eléctrica",
-      "url": "https://www.bumeran.com.pe/empleos-busqueda-practicante-electrica.html"
-    },
-    {
-      "nombre": "practicas.pe · Ingeniería Eléctrica",
-      "url": "https://www.practicas.pe/preprofesionales-para-ingenieria-electrica-111.html"
-    },
-    {
-      "nombre": "Portal de empleo de Pluz",
-      "url": "https://trabajaenpluz.jobs.hr.cloud.sap/search/?q=&locale=es_ES"
-    },
-    {
-      "nombre": "Siemens · empleos en Lima",
-      "url": "https://jobs.siemens.com/es_ES/externaljobs/SearchJobs/?search=Lima"
-    }
-  ]
+ "actualizado": "2026-12-29",
+ "nota": "Prácticas preprofesionales = estudiantes. Prácticas profesionales = egresados (hasta 1 año después de egresar).",
+ "segmentos": [
+  {
+   "id": "GEN",
+   "nombre": "Generación",
+   "rol": "Producen la energía en centrales hidroeléctricas, térmicas a gas, solares y eólicas, y la venden al sistema.",
+   "trabajo": "Operación y mantenimiento de centrales, protección de generadores, proyectos renovables, comercialización.",
+   "empresas": [
+    "ENGIE Energía Perú",
+    "Kallpa Generación",
+    "Statkraft Perú",
+    "Electroperú",
+    "EGEMSA",
+    "Orygen (ex Enel Generación)",
+    "Fénix Power",
+    "Celepsa",
+    "Termochilca",
+    "EGASA",
+    "San Gabán"
+   ]
+  },
+  {
+   "id": "TRA",
+   "nombre": "Transmisión",
+   "rol": "Llevan la energía en alta y extra alta tensión (138 a 500 kV) desde las centrales hasta las ciudades y grandes clientes.",
+   "trabajo": "Subestaciones, líneas de transmisión, protección y control, mantenimiento en caliente, proyectos de ampliación.",
+   "empresas": [
+    "ISA Energía (REP, Transmantaro)",
+    "Conelsur",
+    "Redesur",
+    "ATN (Atlántica)",
+    "Acciona Energía"
+   ]
+  },
+  {
+   "id": "DIS",
+   "nombre": "Distribución",
+   "rol": "Reducen la tensión y llevan la energía en media y baja tensión hasta cada casa, comercio e industria.",
+   "trabajo": "Redes MT/BT, SCADA y centros de control, atención de fallas, pérdidas, conexiones, calidad de suministro.",
+   "empresas": [
+    "Luz del Sur",
+    "Pluz Energía",
+    "Grupo Distriluz",
+    "Electro Puno",
+    "Electro Sur Este",
+    "SEAL",
+    "Electro Dunas",
+    "Electro Oriente"
+   ]
+  },
+  {
+   "id": "OPE",
+   "nombre": "Operación del sistema",
+   "rol": "Coordinan en tiempo real que la generación y la demanda del SEIN estén en equilibrio al menor costo y con seguridad.",
+   "trabajo": "Despacho económico, estudios de estabilidad y contingencias, programación de la operación, mercado mayorista.",
+   "empresas": [
+    "COES SINAC"
+   ]
+  },
+  {
+   "id": "REG",
+   "nombre": "Regulación y Estado",
+   "rol": "Fijan tarifas, dictan normas y supervisan que las empresas cumplan con la calidad y la seguridad del servicio.",
+   "trabajo": "Regulación tarifaria, fiscalización, normativa técnica, planificación energética.",
+   "empresas": [
+    "Osinergmin",
+    "Ministerio de Energía y Minas",
+    "FONAFE",
+    "ProInversión"
+   ]
+  },
+  {
+   "id": "FAB",
+   "nombre": "Fabricantes, ingeniería y servicios",
+   "rol": "Diseñan, fabrican, instalan y prueban los equipos y proyectos que usan todas las demás empresas.",
+   "trabajo": "Automatización de subestaciones, protección y control, tableros, pruebas FAT/SAT, ventas técnicas, proyectos EPC.",
+   "empresas": [
+    "Siemens",
+    "ABB",
+    "Schneider Electric",
+    "SATEL Perú",
+    "Tecsur",
+    "Hitachi Energy",
+    "WEG",
+    "Delcrosa",
+    "Elecnor",
+    "Cobra Perú"
+   ]
+  }
+ ],
+ "convocatorias": [
+  {
+   "empresa": "SATEL Perú",
+   "segmento": "FAB",
+   "puesto": "Practicante Eléctrico MT/BT",
+   "para": "9.º o 10.º ciclo, o egresado",
+   "lugar": "Lima",
+   "enlace": "https://satel.hiringroom.com/jobs/get_vacancy/6aa9645c442e9e23a93fc5b5",
+   "visto": "2026-12-27"
+  },
+  {
+   "empresa": "Pluz Energía",
+   "segmento": "DIS",
+   "puesto": "Trainee Pluz + Energía 2027",
+   "para": "10.º ciclo o recién egresado",
+   "lugar": "Lima",
+   "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-TRAINEE-PLUZ-%2B-ENERGIA-LIMA/1338589762/",
+   "visto": "2026-12-29"
+  },
+  {
+   "empresa": "Pluz Energía",
+   "segmento": "DIS",
+   "puesto": "Practicante Profesional de Inspecciones",
+   "para": "Egresados (Eléctrica, Mecánica Eléctrica, Electrónica o Mecatrónica)",
+   "lugar": "Lima (San Miguel)",
+   "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-inspecciones-pluz-energia-lima-72036.html",
+   "visto": "2026-12-29"
+  },
+  {
+   "empresa": "Tecsur",
+   "segmento": "FAB",
+   "puesto": "Practicante Profesional de Ingeniería Eléctrica (Área Procesos)",
+   "para": "Egresados o bachilleres (Eléctrica, Mecánica Eléctrica, Industrial o afines), sin prácticas profesionales previas",
+   "lugar": "Lima (San Juan de Miraflores)",
+   "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-ingenieria-electrica-area-procesos-tecsur-lima-70380.html",
+   "visto": "2026-12-29"
+  },
+  {
+   "empresa": "Pluz Energía",
+   "segmento": "DIS",
+   "puesto": "Practicante Profesional – Pluz Soluciones (gestión de proyectos y operaciones)",
+   "para": "Egresados (Eléctrica, Mecánica Eléctrica, Mecatrónica, Industrial o afines)",
+   "lugar": "Lima",
+   "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-PRACTICANTE-PROFESIONAL-LIMA/1339088662/",
+   "visto": "2026-12-29"
+  },
+  {
+   "empresa": "Pluz Energía",
+   "segmento": "DIS",
+   "puesto": "Practicante Profesional Comercial (Gerencia Comercial: análisis e indicadores)",
+   "para": "Egresados (Eléctrica, Industrial, Sistemas, Estadística, Administración o afines)",
+   "lugar": "Lima",
+   "enlace": "https://trabajaenpluz.jobs.hr.cloud.sap/job/Lima-PRACTICANTE-PROFESIONAL-COMERCIAL-LIMA/1338544562/",
+   "visto": "2026-12-29"
+  },
+  {
+   "empresa": "Hitachi Energy",
+   "segmento": "FAB",
+   "puesto": "Trainee – Global Service Trainee Program (BU Service HUB LATAM, 12 meses)",
+   "para": "Egresados recientes (Mecánica, Eléctrica, Automatización, Electrónica); inglés avanzado",
+   "lugar": "Lima (Lurín o San Isidro, híbrido)",
+   "enlace": "https://www.hitachienergy.com/latam/es/careers/open-jobs/details/JID3-226445",
+   "visto": "2026-12-27"
+  }
+ ],
+ "fuentes": [
+  {
+   "nombre": "Bumeran · practicante eléctrica",
+   "url": "https://www.bumeran.com.pe/empleos-busqueda-practicante-electrica.html"
+  },
+  {
+   "nombre": "practicas.pe · Ingeniería Eléctrica",
+   "url": "https://www.practicas.pe/preprofesionales-para-ingenieria-electrica-111.html"
+  },
+  {
+   "nombre": "Portal de empleo de Pluz",
+   "url": "https://trabajaenpluz.jobs.hr.cloud.sap/search/?q=&locale=es_ES"
+  },
+  {
+   "nombre": "Siemens · empleos en Lima",
+   "url": "https://jobs.siemens.com/es_ES/externaljobs/SearchJobs/?search=Lima"
+  }
+ ]
 }
