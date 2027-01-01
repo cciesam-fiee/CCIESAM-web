@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31",
+ "actualizado": "2027-01-01",
  "nota": "Prácticas preprofesionales = estudiantes. Prácticas profesionales = egresados (hasta 1 año después de egresar).",
  "segmentos": [
   {
@@ -116,7 +116,7 @@
    "para": "10.º ciclo o egresado (Eléctrica, Mecánica Eléctrica, Energía, Industrial, Sistemas o afines)",
    "lugar": "Lima (San Borja)",
    "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-residencial-fiscalizacion-pluz-energia-lima-71440.html",
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   {
    "empresa": "Pluz Energía",
@@ -125,7 +125,16 @@
    "para": "Egresados (Eléctrica, Mecánica Eléctrica, Electrónica o Mecatrónica)",
    "lugar": "Lima (San Miguel)",
    "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-inspecciones-pluz-energia-lima-72036.html",
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
+  },
+  {
+   "empresa": "Pluz Energía",
+   "segmento": "DIS",
+   "puesto": "Practicante Profesional de Mantenimiento Eléctrico MT",
+   "para": "Recién egresados (Eléctrica o Mecánica Eléctrica)",
+   "lugar": "Lima (San Miguel)",
+   "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-pro-mantenimiento-electrico-pluz-energia-lima-71907.html",
+   "visto": "2027-01-01"
   },
   {
    "empresa": "Tecsur",
@@ -134,7 +143,7 @@
    "para": "Egresados o bachilleres (Eléctrica, Mecánica Eléctrica, Industrial o afines), sin prácticas profesionales previas",
    "lugar": "Lima (San Juan de Miraflores)",
    "enlace": "https://www.practicas.pe/oferta-convocatoria-practicante-profesional-ingenieria-electrica-area-procesos-tecsur-lima-70380.html",
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   },
   {
    "empresa": "Pluz Energía",
@@ -161,7 +170,7 @@
    "para": "Egresados recientes (Mecánica, Eléctrica, Automatización, Electrónica); inglés avanzado",
    "lugar": "Lima (Lurín o San Isidro, híbrido)",
    "enlace": "https://www.hitachienergy.com/latam/es/careers/open-jobs/details/JID3-226445",
-   "visto": "2026-12-31"
+   "visto": "2027-01-01"
   }
  ],
  "fuentes": [
