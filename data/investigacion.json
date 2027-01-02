@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17",
+  "actualizado": "2027-01-01",
   "lineas": [
     { "nombre": "Estabilidad y seguridad", "desc": "Contingencias N-1, estabilidad de tensión, transitoria y de frecuencia en el SEIN y sistemas de prueba IEEE." },
     { "nombre": "FACTS y electrónica de potencia", "desc": "SVC, STATCOM, compensación reactiva, convertidores grid-forming y HVDC." },
@@ -28,28 +28,19 @@
     },
     {
       "nombre": "AEEES 2027 · 9th Asia Energy and Electrical Engineering Symposium",
-      "desc": "Energía e ingeniería eléctrica. Los organizadores indican que las actas se publican en IEEE Xplore.",
+      "desc": "Energía e ingeniería eléctrica; envíos por EasyChair. Los organizadores indican que las actas se publican en IEEE Xplore.",
       "inicio": "2027-03-19", "fin": "2027-03-22",
       "lugar": "Chengdu, China",
-      "cierre": "2027-02-05",
+      "cierre": "2027-01-30",
       "alcance": "Internacional",
       "enlace": "https://www.aeees.org/"
-    },
-    {
-      "nombre": "ACEEE 2027 · Asia Conference on Energy and Electrical Engineering",
-      "desc": "Operación, planificación, estabilidad y control de sistemas de potencia. Fechas tomadas de un agregador de congresos: confírmalas con los organizadores.",
-      "inicio": "2027-07-23", "fin": "",
-      "lugar": "Tianjin, China",
-      "cierre": "2027-02-25",
-      "alcance": "Internacional",
-      "enlace": "https://www.myhuiban.com/conference/4299"
     },
     {
       "nombre": "IEEE PES General Meeting 2027",
       "desc": "El congreso anual más grande de la IEEE Power & Energy Society.",
       "inicio": "2027-07-25", "fin": "2027-07-29",
       "lugar": "San Francisco, EE. UU.",
-      "cierre": "2026-11-10",
+      "cierre": "2026-11-13",
       "alcance": "Internacional",
       "enlace": "https://pes-gm.org/"
     },
@@ -63,6 +54,24 @@
       "enlace": "https://intercon.org.pe/"
     },
     {
+      "nombre": "ACEEE 2027 · IEEE 10th Asia Conference on Energy and Electrical Engineering",
+      "desc": "Operación, planificación, estabilidad y control de sistemas de potencia, organizado con la Universidad de Tianjin; ediciones anteriores publicadas en IEEE Xplore.",
+      "inicio": "2027-08-13", "fin": "2027-08-15",
+      "lugar": "Tianjin, China",
+      "cierre": "2027-03-05",
+      "alcance": "Internacional",
+      "enlace": "https://www.aceee.net/"
+    },
+    {
+      "nombre": "IEEE PowerTech 2027",
+      "desc": "Congreso europeo insignia de la IEEE PES sobre sistemas eléctricos de potencia; confirma la fecha límite en la web oficial.",
+      "inicio": "2027-09-05", "fin": "2027-09-09",
+      "lugar": "Brujas, Bélgica",
+      "cierre": "2027-02-28",
+      "alcance": "Internacional",
+      "enlace": "https://powertech2027.com/"
+    },
+    {
       "nombre": "IEEE AEES 2027 · Advanced Electrical and Energy Systems",
       "desc": "Sistemas eléctricos y energéticos avanzados.",
       "inicio": "2027-10-22", "fin": "2027-10-24",
@@ -70,6 +79,24 @@
       "cierre": "2027-06-05",
       "alcance": "Internacional",
       "enlace": "https://www.aees.org/"
+    },
+    {
+      "nombre": "IEEE PES APPEEC 2027 · Asia-Pacific Power and Energy Engineering Conference",
+      "desc": "Congreso de la IEEE PES sobre ingeniería de potencia y energía, organizado por la Universidad de Sichuan; actas propuestas a IEEE Xplore e indexadas en Scopus.",
+      "inicio": "2027-10-22", "fin": "2027-10-25",
+      "lugar": "Chengdu, China",
+      "cierre": "2027-05-15",
+      "alcance": "Internacional",
+      "enlace": "https://attend.ieee.org/appeec-2027/"
+    },
+    {
+      "nombre": "COBEP / IEEE SPEC / ECCE-LAC 2027",
+      "desc": "Congreso brasileño de electrónica de potencia junto con el IEEE SPEC y el primer ECCE Latinoamérica y Caribe (IEEE PELS e IAS).",
+      "inicio": "2027-11-28", "fin": "2027-12-01",
+      "lugar": "Río de Janeiro, Brasil",
+      "cierre": "",
+      "alcance": "Latinoamérica",
+      "enlace": "https://cobep2027.softaliza.com.br/"
     }
   ],
   "accesos": [
